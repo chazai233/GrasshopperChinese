@@ -1,4 +1,5 @@
-param([switch]$CoreOnly)
+﻿# -Skip: types whose constructor blocks on a modal dialog outside Rhino. -Trace: log each type, to find such a type.
+param([switch]$CoreOnly, [string]$Skip = '', [string]$Trace = '')
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
 $system = 'C:\Program Files\Rhino 8\System'
@@ -9,15 +10,19 @@ foreach ($name in @('Eto.dll','RhinoCommon.dll','Mono.Cecil.dll','Rhino.UI.dll',
 $null = [Reflection.Assembly]::LoadFrom("$ghRoot\GH_IO.dll")
 $gh = [Reflection.Assembly]::LoadFrom("$ghRoot\Grasshopper.dll")
 $assemblies = @($gh)
-$nativeFiles = @('CurveComponents.gha','FieldComponents.gha','MathComponents.gha','SurfaceComponents.gha','TriangulationComponents.gha','VectorComponents.gha','XformComponents.gha','IOComponents.gha')
+foreach ($name in @('KangarooSolver.dll','Galapagos.dll')) { $null = [Reflection.Assembly]::LoadFrom("$ghRoot\Components\$name") }
+$nativeFiles = @('CurveComponents.gha','FieldComponents.gha','MathComponents.gha','SurfaceComponents.gha','TriangulationComponents.gha','VectorComponents.gha','XformComponents.gha','IOComponents.gha','Kangaroo2Component.gha','GalapagosComponents.gha','GhPython.gha')
 if (!$CoreOnly) { foreach ($name in $nativeFiles) { $assemblies += [Reflection.Assembly]::LoadFrom("$ghRoot\Components\$name") } }
 $rows = New-Object 'System.Collections.Generic.List[object]'
 $failures = New-Object 'System.Collections.Generic.List[object]'
+$skipped = @($Skip -split ',' | Where-Object { $_ })
 foreach ($assembly in $assemblies) {
     try { $types = $assembly.GetTypes() }
     catch [Reflection.ReflectionTypeLoadException] { $types = $_.Exception.Types | Where-Object { $_ } }
     foreach ($type in $types) {
         if ($type.IsAbstract -or !$type.IsPublic -or !$gh.GetType('Grasshopper.Kernel.IGH_DocumentObject').IsAssignableFrom($type) -or !$type.GetConstructor([Type[]]@())) { continue }
+        if ($skipped -contains $type.FullName) { $failures.Add(@{type=$type.FullName; error='Skipped: blocks outside Rhino.'}); continue }
+        if ($Trace) { Add-Content -LiteralPath $Trace -Value $type.FullName }
         try {
             $obj = [Activator]::CreateInstance($type)
             if (!$obj.Name -or !$obj.Category) { continue }

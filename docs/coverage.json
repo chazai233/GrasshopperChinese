@@ -1,7 +1,24 @@
 {
-  "scope": "Extracted Params metadata only; not all native tools or GUI coverage",
-  "params_records": 123,
-  "missing_params_names_or_descriptions": [],
-  "all_extracted_records": 178,
-  "note": "Core assembly export only; full catalog must be exported inside Rhino."
+  "scope": "Component names and descriptions from the exported native catalog; not parameter tooltips or GUI coverage",
+  "records": 1304,
+  "missing_names_or_descriptions": [],
+  "export_failures": [
+    "Grasshopper.Kernel.Special.GH_Scribble",
+    "Grasshopper.Kernel.Components.GH_CustomPreviewComponent",
+    "SurfaceComponents.AnalysisComponents.Component_AreaMoments",
+    "SurfaceComponents.AnalysisComponents.Component_AreaProperties",
+    "SurfaceComponents.AnalysisComponents.Component_VolumeMoments",
+    "SurfaceComponents.AnalysisComponents.Component_VolumeProperties",
+    "SurfaceComponents.MeshComponents.Component_MeshBox",
+    "SurfaceComponents.MeshComponents.Component_MeshBRep",
+    "VectorComponents.PointComponents.Component_PopulateBox",
+    "MassXForms.Component_ArrayBox",
+    "IOComponents.FileSystem.QueryDirectory",
+    "IOComponents.Rhinoceros.Viewports.Component_ViewportDisplay",
+    "IOComponents.Rhinoceros.Render.Component_SunPreview",
+    "IOComponents.Rhinoceros.Model.Component_ExportInstanceDefinition",
+    "Kangaroo2Component.KMeshMachine.RemeshByColour",
+    "Kangaroo2Component.KMeshMachine.remesher"
+  ],
+  "note": "Exported outside Rhino; the listed component types could not be instantiated and are not checked here."
 }

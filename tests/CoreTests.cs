@@ -18,7 +18,7 @@ class CoreTests
         Test("native assembly identification survives shadow-copy paths", delegate {
             Equal("True", NativeTools.Contains("Grasshopper").ToString());
             Equal("True", NativeTools.Contains("CurveComponents").ToString());
-            Equal("False", NativeTools.Contains("Kangaroo2Component").ToString());
+            Equal("True", NativeTools.Contains("Kangaroo2Component").ToString());
             Equal("False", NativeTools.Contains("GHChinese").ToString());
         });
         Test("Params slider name and description match; unknown descriptions fall back", delegate {
@@ -52,6 +52,17 @@ class CoreTests
         Test("default nickname translated but user nickname preserved", delegate {
             Equal("移动", DisplayText.Nickname("Move", "Move", "移动"));
             Equal("我的移动", DisplayText.Nickname("我的移动", "Move", "移动"));
+        });
+        Test("tooltip titles and data states translate around names", delegate {
+            Func<string, string> t = v => v == "Domain" ? "区间" : v == "Number" ? "数值" : null;
+            Equal("区间 (I)", TooltipText.Title("Domain (I)", t));
+            Equal("区间 (D)（列表）", TooltipText.Title("Domain (D) as list", t));
+            Equal(null, TooltipText.Title("My thing (x)", t));
+            Equal("空的“数值”参数", TooltipText.State("Empty Number parameter", t));
+            Equal("1 个本地定义值\r\n{0}", TooltipText.State("One locally defined value\u2026\r\n{0}", t));
+            Equal("从 2 个来源继承了 5 个值\n5", TooltipText.State("5 values inherited from 2 sources\u2026\n5", t));
+            Equal("在索引 1 处插入输入端参数", TooltipText.State("Insert an input parameter at index 1", t));
+            Equal(null, TooltipText.State("Some user data", t));
         });
         Console.WriteLine("Failures: " + failures); return failures == 0 ? 0 : 1;
     }

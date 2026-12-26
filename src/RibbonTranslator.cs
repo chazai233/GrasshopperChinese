@@ -29,9 +29,14 @@ namespace GrasshopperChinese
             { "Triangulation", "三角剖分" }, { "Mathematical", "数学相交" }, { "Physical", "实体相交" },
             { "Region", "区域" }, { "Affine", "仿射" }, { "Array", "阵列" }, { "Euclidean", "欧氏变换" },
             { "Morph", "形态变换" }, { "Colour", "颜色" }, { "Color", "颜色" }, { "Dimension", "标注" },
+            { "Annotations", "注释" }, { "Content", "内容" }, { "Dimensions", "标注" }, { "Drafting", "制图" },
+            { "Hatches", "填充图案" }, { "Model", "模型" }, { "Objects", "对象" }, { "Render", "渲染" },
+            { "Viewport", "视口" }, { "Viewports", "视口" }, { "Visibility", "可见性" }, { "Graphs", "图表" },
+            { "Shape", "形体" }, { "Special", "特殊" }, { "Streams", "数据流" }, { "Boolean", "布尔运算" }, { "Test", "测试" },
             { "Preview", "预览" }, { "Vector Display", "向量显示" }, { "Goals", "目标" },
             { "Main", "主要工具" }, { "Solver", "求解器" }, { "Utility", "实用工具" },
             { "Goals-Angle", "目标·角度" }, { "Goals-Co", "目标·共面共线" }, { "Goals-Curve", "目标·曲线" },
+            { "Goals-Col", "目标·碰撞" }, { "Goals-Lin", "目标·线性" },
             { "Goals-Length", "目标·长度" }, { "Goals-Mesh", "目标·网格" }, { "Goals-On", "目标·约束" },
             { "Goals-Pt", "目标·点" }, { "Goals-6dof", "目标·六自由度" }
         };
@@ -73,7 +78,8 @@ namespace GrasshopperChinese
         }
         public void ApplyPanel(GH_RibbonPanel panel, string category, bool enabled, bool bilingual)
         {
-            if (!categories.Contains(category)) return;
+            // Kangaroo2 ships with Rhino: translate its panel titles but keep the tab name.
+            if (!categories.Contains(category) && category != "Kangaroo2") return;
             PanelName n;
             if (!panels.TryGetValue(panel, out n)) { n = new PanelName { Value = panel.Name }; panels.Add(panel, n); }
             panel.Name = enabled ? Translate(n.Value, bilingual) : n.Value;

@@ -598,5 +598,5355 @@
     "name": "Contains a collection of object render attributes",
     "category": "description",
     "translation": "存储一组对象渲染属性数据。"
+  },
+  {
+    "name": "Add two complex numbers.",
+    "category": "description",
+    "translation": "将两个复数相加。"
+  },
+  {
+    "name": "Divide two complex numbers.",
+    "category": "description",
+    "translation": "将两个复数相除。"
+  },
+  {
+    "name": "Multiply two complex numbers.",
+    "category": "description",
+    "translation": "将两个复数相乘。"
+  },
+  {
+    "name": "Subtract two complex numbers.",
+    "category": "description",
+    "translation": "将两个复数相减。"
+  },
+  {
+    "name": "Compute the exponential of a complex number.",
+    "category": "description",
+    "translation": "计算复数的指数。"
+  },
+  {
+    "name": "Compute the natural logarithm of a complex number.",
+    "category": "description",
+    "translation": "计算复数的自然对数。"
+  },
+  {
+    "name": "Raise a complex number to a complex power.",
+    "category": "description",
+    "translation": "计算复数的复数次幂。"
+  },
+  {
+    "name": "Compute the square of a complex number.",
+    "category": "description",
+    "translation": "计算复数的平方。"
+  },
+  {
+    "name": "Compute the square-root of a complex number.",
+    "category": "description",
+    "translation": "计算复数的平方根。"
+  },
+  {
+    "name": "Compute the arc-cosine of a complex angle.",
+    "category": "description",
+    "translation": "计算复数角的反余弦。"
+  },
+  {
+    "name": "Compute the arc-sine of a complex angle.",
+    "category": "description",
+    "translation": "计算复数角的反正弦。"
+  },
+  {
+    "name": "Compute the arc-tangent of a complex angle.",
+    "category": "description",
+    "translation": "计算复数角的反正切。"
+  },
+  {
+    "name": "Compute the co-tangent of a complex angle.",
+    "category": "description",
+    "translation": "计算复数角的余切。"
+  },
+  {
+    "name": "Compute the co-secant of a complex angle.",
+    "category": "description",
+    "translation": "计算复数角的余割。"
+  },
+  {
+    "name": "Compute the cosine of a complex angle.",
+    "category": "description",
+    "translation": "计算复数角的余弦。"
+  },
+  {
+    "name": "Compute the secant of a complex angle.",
+    "category": "description",
+    "translation": "计算复数角的正割。"
+  },
+  {
+    "name": "Compute the sine of a complex angle.",
+    "category": "description",
+    "translation": "计算复数角的正弦。"
+  },
+  {
+    "name": "Compute the tangent of a complex angle.",
+    "category": "description",
+    "translation": "计算复数角的正切。"
+  },
+  {
+    "name": "Find the center point and radius of arcs and circles.",
+    "category": "description",
+    "translation": "求圆弧和圆的中心点与半径。"
+  },
+  {
+    "name": "Test if a curve is closed or periodic.",
+    "category": "description",
+    "translation": "检测曲线是否闭合或为周期曲线。"
+  },
+  {
+    "name": "This component is OBSOLETE. It has been replaced with a new version.",
+    "category": "description",
+    "translation": "此组件已弃用，已由新版本替代。"
+  },
+  {
+    "name": "Test a point for curve region containment.",
+    "category": "description",
+    "translation": "检测点与曲线区域的包含关系。"
+  },
+  {
+    "name": "Extract the nurbs control points of a curve.",
+    "category": "description",
+    "translation": "提取曲线的 NURBS 控制点。"
+  },
+  {
+    "name": "Extract the nurbs control points and knots of a curve.",
+    "category": "description",
+    "translation": "提取曲线的 NURBS 控制点和节点。"
+  },
+  {
+    "name": "Extract the nurbs control polygon of a curve.",
+    "category": "description",
+    "translation": "提取曲线的 NURBS 控制多边形。"
+  },
+  {
+    "name": "Evaluate the curvature of a curve at a specified parameter.",
+    "category": "description",
+    "translation": "计算曲线在指定参数处的曲率。"
+  },
+  {
+    "name": "Draws Rhino Curvature Graphs.",
+    "category": "description",
+    "translation": "绘制 Rhino 曲率梳图。"
+  },
+  {
+    "name": "Find the closest point on a curve.",
+    "category": "description",
+    "translation": "查找曲线上的最近点。"
+  },
+  {
+    "name": "Measure the depth of a curve.",
+    "category": "description",
+    "translation": "测量曲线的深度。"
+  },
+  {
+    "name": "Measure and set the curve domain",
+    "category": "description",
+    "translation": "测量并设置曲线区间。"
+  },
+  {
+    "name": "Retrieve the domain of a curve. This component is obsolete.",
+    "category": "description",
+    "translation": "获取曲线的区间。此组件已弃用。"
+  },
+  {
+    "name": "Get the curvature frame of a curve at a specified parameter.",
+    "category": "description",
+    "translation": "获取曲线在指定参数处的曲率标架。"
+  },
+  {
+    "name": "Get the point in the middle of a curve",
+    "category": "description",
+    "translation": "获取曲线中点。"
+  },
+  {
+    "name": "Find the object nearest to a curve.",
+    "category": "description",
+    "translation": "查找距曲线最近的对象。"
+  },
+  {
+    "name": "Find the pair of closest points between two curves.",
+    "category": "description",
+    "translation": "查找两条曲线间最近的一对点。"
+  },
+  {
+    "name": "Find on which side of a curve a point exists",
+    "category": "description",
+    "translation": "判断点位于曲线的哪一侧。"
+  },
+  {
+    "name": "Retrieve the base plane, radius and angle domain of an arc.",
+    "category": "description",
+    "translation": "获取圆弧的基准平面、半径和角度区间。"
+  },
+  {
+    "name": "Retrieve the base plane and side intervals of a rectangle.",
+    "category": "description",
+    "translation": "获取矩形的基准平面和边长区间。"
+  },
+  {
+    "name": "Evaluate the derivatives of a curve at a specified parameter.",
+    "category": "description",
+    "translation": "计算曲线在指定参数处的各阶导数。"
+  },
+  {
+    "name": "Find all discontinuities along a curve.",
+    "category": "description",
+    "translation": "查找曲线上的所有不连续点。"
+  },
+  {
+    "name": "Extract the end points of a curve.",
+    "category": "description",
+    "translation": "提取曲线的端点。"
+  },
+  {
+    "name": "Evaluate a curve at the specified parameter.",
+    "category": "description",
+    "translation": "计算曲线在指定参数处的值。"
+  },
+  {
+    "name": "Evaluate a curve at a certain factor along its length. Length factors can be supplied both in curve units and normalized units. Change the [N] parameter to toggle between the two modes.",
+    "category": "description",
+    "translation": "按长度比例在曲线上求值。长度值可使用曲线单位或归一化单位，修改 [N] 参数可在两种模式间切换。"
+  },
+  {
+    "name": "Find the extremes (highest and lowest points) on a curve.",
+    "category": "description",
+    "translation": "查找曲线上的极值点（最高点和最低点）。"
+  },
+  {
+    "name": "Get a horizontally aligned frame along a curve at a specified parameter.",
+    "category": "description",
+    "translation": "获取曲线在指定参数处的水平对齐标架。"
+  },
+  {
+    "name": "Measure the length of a curve.",
+    "category": "description",
+    "translation": "测量曲线长度。"
+  },
+  {
+    "name": "Measure the length of a curve subdomain.",
+    "category": "description",
+    "translation": "测量曲线子区间的长度。"
+  },
+  {
+    "name": "Measure the length of a curve to and from a parameter.",
+    "category": "description",
+    "translation": "测量指定参数之前和之后的曲线长度。"
+  },
+  {
+    "name": "Solve the perpendicular (zero-twisting) frame at a specified curve parameter.",
+    "category": "description",
+    "translation": "求解曲线指定参数处的垂直（零扭转）标架。"
+  },
+  {
+    "name": "Test a curve for planarity.",
+    "category": "description",
+    "translation": "检测曲线是否为平面曲线。"
+  },
+  {
+    "name": "Test a point for closed curve containment.",
+    "category": "description",
+    "translation": "检测点与闭合曲线的包含关系。"
+  },
+  {
+    "name": "Evaluates a curve at a specific location",
+    "category": "description",
+    "translation": "计算曲线在指定位置的值。"
+  },
+  {
+    "name": "Test a point for multiple closed curve containment.",
+    "category": "description",
+    "translation": "检测点与多条闭合曲线的包含关系。"
+  },
+  {
+    "name": "Find the center point (average) for a polyline.",
+    "category": "description",
+    "translation": "求多段线的中心点（平均点）。"
+  },
+  {
+    "name": "Finds the shortest and longest segments of a curve.",
+    "category": "description",
+    "translation": "查找曲线的最短和最长线段。"
+  },
+  {
+    "name": "Evaluate the torsion of a curve at a specified parameter.",
+    "category": "description",
+    "translation": "计算曲线在指定参数处的挠率。"
+  },
+  {
+    "name": "Create a set of Curve contours",
+    "category": "description",
+    "translation": "创建一组曲线等分线。"
+  },
+  {
+    "name": "Generate a number of equally spaced curve frames.",
+    "category": "description",
+    "translation": "生成一组等间距的曲线标架。"
+  },
+  {
+    "name": "Convert a curve to a dash pattern.",
+    "category": "description",
+    "translation": "将曲线转换为虚线样式。"
+  },
+  {
+    "name": "Divide a curve into segments with equal deviation",
+    "category": "description",
+    "translation": "按相等偏差分割曲线。"
+  },
+  {
+    "name": "Divide a curve into equal length segments",
+    "category": "description",
+    "translation": "将曲线分割为等长的若干段。"
+  },
+  {
+    "name": "Divide a curve with a preset distance between points",
+    "category": "description",
+    "translation": "按给定的点间距分割曲线。"
+  },
+  {
+    "name": "Divide a curve into segments with a preset length",
+    "category": "description",
+    "translation": "按给定长度将曲线分段。"
+  },
+  {
+    "name": "Generate a number of equally spaced, horizontally aligned curve frames.",
+    "category": "description",
+    "translation": "生成一组等间距、水平对齐的曲线标架。"
+  },
+  {
+    "name": "Generate a number of equally spaced, perpendicular frames along a curve.",
+    "category": "description",
+    "translation": "沿曲线生成一组等间距的垂直标架。"
+  },
+  {
+    "name": "Shatter a curve into segments.",
+    "category": "description",
+    "translation": "将曲线打断为多段。"
+  },
+  {
+    "name": "Create an arc defined by base plane, radius and angle domain.",
+    "category": "description",
+    "translation": "由基准平面、半径和角度区间创建圆弧。"
+  },
+  {
+    "name": "Create an arc through three points.",
+    "category": "description",
+    "translation": "通过三个点创建圆弧。"
+  },
+  {
+    "name": "Create an arc defined by start point, end point and a tangent vector.",
+    "category": "description",
+    "translation": "由起点、终点和切向量创建圆弧。"
+  },
+  {
+    "name": "Create a bi-arc based on endpoints and tangents.",
+    "category": "description",
+    "translation": "根据端点和切线创建双圆弧。"
+  },
+  {
+    "name": "Create a circle defined by base plane and radius.",
+    "category": "description",
+    "translation": "由基准平面和半径创建圆。"
+  },
+  {
+    "name": "Create a circle defined by three points.",
+    "category": "description",
+    "translation": "由三个点创建圆。"
+  },
+  {
+    "name": "Create a circle defined by center, normal and radius.",
+    "category": "description",
+    "translation": "由圆心、法向和半径创建圆。"
+  },
+  {
+    "name": "Fit a circle to a collection of points.",
+    "category": "description",
+    "translation": "对一组点拟合圆。"
+  },
+  {
+    "name": "Create a circle tangent to two curves.",
+    "category": "description",
+    "translation": "创建与两条曲线相切的圆。"
+  },
+  {
+    "name": "Create a circle tangent to three curves.",
+    "category": "description",
+    "translation": "创建与三条曲线相切的圆。"
+  },
+  {
+    "name": "Create an ellipse defined by base plane and two radii.",
+    "category": "description",
+    "translation": "由基准平面和两个半径创建椭圆。"
+  },
+  {
+    "name": "Fit a line to a collection of points.",
+    "category": "description",
+    "translation": "对一组点拟合直线。"
+  },
+  {
+    "name": "Create the incircle of a triangle.",
+    "category": "description",
+    "translation": "创建三角形的内切圆。"
+  },
+  {
+    "name": "Create the inscribed ellipse (Steiner ellipse) of a triangle.",
+    "category": "description",
+    "translation": "创建三角形的内切椭圆（Steiner 椭圆）。"
+  },
+  {
+    "name": "Create a line between two points.",
+    "category": "description",
+    "translation": "在两点之间创建直线段。"
+  },
+  {
+    "name": "Create a line between two planes.",
+    "category": "description",
+    "translation": "在两个平面之间创建直线。"
+  },
+  {
+    "name": "Create a line from four points.",
+    "category": "description",
+    "translation": "由四个点创建直线。"
+  },
+  {
+    "name": "Create a line segment defined by start point, tangent and length.}",
+    "category": "description",
+    "translation": "由起点、切向和长度创建线段。"
+  },
+  {
+    "name": "Create an arc based on another arc.",
+    "category": "description",
+    "translation": "基于另一条圆弧创建圆弧。"
+  },
+  {
+    "name": "Create a polygon with optional round edges.",
+    "category": "description",
+    "translation": "创建多边形，可选圆角。"
+  },
+  {
+    "name": "Create a polygon from a single edge.",
+    "category": "description",
+    "translation": "由一条边创建多边形。"
+  },
+  {
+    "name": "Create a rectangle on a plane",
+    "category": "description",
+    "translation": "在平面上创建矩形。"
+  },
+  {
+    "name": "Create a rectangle from a base plane and two points",
+    "category": "description",
+    "translation": "由基准平面和两个点创建矩形。"
+  },
+  {
+    "name": "Create a rectangle from three points",
+    "category": "description",
+    "translation": "由三个点创建矩形。"
+  },
+  {
+    "name": "Create tangent arcs between circles",
+    "category": "description",
+    "translation": "在圆之间创建相切圆弧。"
+  },
+  {
+    "name": "Create tangent lines between a point and a circle",
+    "category": "description",
+    "translation": "创建点与圆之间的切线。"
+  },
+  {
+    "name": "Create external tangent lines between circles",
+    "category": "description",
+    "translation": "创建两圆的外公切线。"
+  },
+  {
+    "name": "Create internal tangent lines between circles",
+    "category": "description",
+    "translation": "创建两圆的内公切线。"
+  },
+  {
+    "name": "Jam a two-by-four into a crooked room",
+    "category": "description",
+    "translation": "把一根二乘四木料硬塞进歪斜的房间。"
+  },
+  {
+    "name": "Construct a bezier span from endpoints and tangents.",
+    "category": "description",
+    "translation": "由端点和切线构造贝塞尔曲线段。"
+  },
+  {
+    "name": "Create a blend curve between two curves.",
+    "category": "description",
+    "translation": "在两条曲线之间创建混接曲线。"
+  },
+  {
+    "name": "Create a blend curve between two curves that intersects a point.",
+    "category": "description",
+    "translation": "在两条曲线之间创建通过指定点的混接曲线。"
+  },
+  {
+    "name": "Create a catenary chain between two points.",
+    "category": "description",
+    "translation": "在两点之间创建悬链线。"
+  },
+  {
+    "name": "Create a variable catenary chain between two points.",
+    "category": "description",
+    "translation": "在两点之间创建可变悬链线。"
+  },
+  {
+    "name": "Create tangent circles",
+    "category": "description",
+    "translation": "创建相切圆。"
+  },
+  {
+    "name": "Connect a sequence of curves.",
+    "category": "description",
+    "translation": "依次连接一组曲线。"
+  },
+  {
+    "name": "Create an interpolated curve through a set of points on a surface.",
+    "category": "description",
+    "translation": "通过曲面上的一组点创建内插曲线。"
+  },
+  {
+    "name": "Construct a surface geodesic between two points.",
+    "category": "description",
+    "translation": "构造曲面上两点间的测地线。"
+  },
+  {
+    "name": "Create an interpolated curve through a set of points.",
+    "category": "description",
+    "translation": "通过一组点创建内插曲线。"
+  },
+  {
+    "name": "Create an interpolated curve through a set of points with tangents.",
+    "category": "description",
+    "translation": "通过一组点并按给定切向创建内插曲线。"
+  },
+  {
+    "name": "Create {uv} isocurves on a surface.",
+    "category": "description",
+    "translation": "在曲面上创建 {uv} 结构线。"
+  },
+  {
+    "name": "Construct {uv} isocurves on a surface.",
+    "category": "description",
+    "translation": "在曲面上构造 {uv} 结构线。"
+  },
+  {
+    "name": "Construct an interpolated curve through a set of points with a kink angle threshold.",
+    "category": "description",
+    "translation": "通过一组点构造内插曲线，并按折角阈值保留尖角。"
+  },
+  {
+    "name": "Construct a nurbs curve knot vector.",
+    "category": "description",
+    "translation": "构造 NURBS 曲线的节点向量。"
+  },
+  {
+    "name": "Match two curves.",
+    "category": "description",
+    "translation": "匹配两条曲线。"
+  },
+  {
+    "name": "Construct a nurbs curve from control points.",
+    "category": "description",
+    "translation": "由控制点构造 NURBS 曲线。"
+  },
+  {
+    "name": "Construct a nurbs curve from control points, weights and knots.",
+    "category": "description",
+    "translation": "由控制点、权重和节点构造 NURBS 曲线。"
+  },
+  {
+    "name": "Create a polycurve consisting of arc and line segments.",
+    "category": "description",
+    "translation": "创建由圆弧段和直线段组成的复合曲线。"
+  },
+  {
+    "name": "Create a polyline connecting a number of points.",
+    "category": "description",
+    "translation": "创建连接多个点的多段线。"
+  },
+  {
+    "name": "Construct a curve from the sub-domain of a base curve.",
+    "category": "description",
+    "translation": "按基础曲线的子区间构造曲线。"
+  },
+  {
+    "name": "Create a polycurve consisting of arcs defined by center points.",
+    "category": "description",
+    "translation": "创建由中心点定义的圆弧所组成的复合曲线。"
+  },
+  {
+    "name": "Create a curve through a set of points with tangents.",
+    "category": "description",
+    "translation": "通过一组点并按切向创建曲线。"
+  },
+  {
+    "name": "Tween between two curves.",
+    "category": "description",
+    "translation": "在两条曲线之间生成中间曲线。"
+  },
+  {
+    "name": "Convert a curve to a polyline.",
+    "category": "description",
+    "translation": "将曲线转换为多段线。"
+  },
+  {
+    "name": "[OBSOLETE; Replaced by new Divide Component]",
+    "category": "description",
+    "translation": "[已弃用；已由新的分割组件替代]"
+  },
+  {
+    "name": "Explode a curve into smaller segments.",
+    "category": "description",
+    "translation": "将曲线分解为较小的线段。"
+  },
+  {
+    "name": "Extend a curve by a specified distance.",
+    "category": "description",
+    "translation": "将曲线延伸指定距离。"
+  },
+  {
+    "name": "Fillet a curve at a parameter.",
+    "category": "description",
+    "translation": "在指定参数处对曲线倒圆角。"
+  },
+  {
+    "name": "Fillet the sharp corners of a curve.",
+    "category": "description",
+    "translation": "对曲线的尖角倒圆角。"
+  },
+  {
+    "name": "Fillet the sharp corners of a curve by distance.",
+    "category": "description",
+    "translation": "按距离对曲线的尖角倒圆角。"
+  },
+  {
+    "name": "Fit a curve along another curve.",
+    "category": "description",
+    "translation": "使一条曲线沿另一条曲线拟合。"
+  },
+  {
+    "name": "Flip a curve using an optional guide curve.",
+    "category": "description",
+    "translation": "反转曲线方向，可指定引导曲线。"
+  },
+  {
+    "name": "Join as many curves as possible",
+    "category": "description",
+    "translation": "尽可能多地合并曲线。"
+  },
+  {
+    "name": "Offset a curve with a specified distance.",
+    "category": "description",
+    "translation": "按指定距离偏移曲线。"
+  },
+  {
+    "name": "Offset the control-points of a curve with a specified distance.",
+    "category": "description",
+    "translation": "按指定距离偏移曲线的控制点。"
+  },
+  {
+    "name": "Offset the control-points of a curve with a specified distance in 3D.",
+    "category": "description",
+    "translation": "按指定距离在三维空间中偏移曲线的控制点。"
+  },
+  {
+    "name": "Offset a 2D polyline",
+    "category": "description",
+    "translation": "偏移二维多段线。"
+  },
+  {
+    "name": "Offset a curve on a surface with a specified distance.",
+    "category": "description",
+    "translation": "按指定距离在曲面上偏移曲线。"
+  },
+  {
+    "name": "OBSOLETE_COMPONENT replaced by a New Perpendicular frame routine",
+    "category": "description",
+    "translation": "此组件已弃用，已由新的垂直标架程序替代。"
+  },
+  {
+    "name": "Collapse short segments in a polyline curve.",
+    "category": "description",
+    "translation": "折叠多段线中的短线段。"
+  },
+  {
+    "name": "Project a curve onto a Brep.",
+    "category": "description",
+    "translation": "将曲线投影到 Brep 上。"
+  },
+  {
+    "name": "Pull a curve onto a surface.",
+    "category": "description",
+    "translation": "将曲线拉回到曲面上。"
+  },
+  {
+    "name": "Rebuild a curve with a specific number of control-points.",
+    "category": "description",
+    "translation": "按指定控制点数重建曲线。"
+  },
+  {
+    "name": "Reduce a polyline by removing least significant vertices.",
+    "category": "description",
+    "translation": "删除影响最小的顶点以精简多段线。"
+  },
+  {
+    "name": "Adjust the seam of a closed curve.",
+    "category": "description",
+    "translation": "调整闭合曲线的接缝位置。"
+  },
+  {
+    "name": "Simplify a curve.",
+    "category": "description",
+    "translation": "简化曲线。"
+  },
+  {
+    "name": "Smooth the vertices of a polyline curve.",
+    "category": "description",
+    "translation": "平滑多段线的顶点。"
+  },
+  {
+    "name": "Perform colour addition.",
+    "category": "description",
+    "translation": "执行颜色加法。"
+  },
+  {
+    "name": "Create a colour from floating point {CMYK} channels.",
+    "category": "description",
+    "translation": "由浮点 {CMYK} 通道创建颜色。"
+  },
+  {
+    "name": "Create a colour from floating point {HSL} channels.",
+    "category": "description",
+    "translation": "由浮点 {HSL} 通道创建颜色。"
+  },
+  {
+    "name": "Create a colour from floating point {HSV} channels.",
+    "category": "description",
+    "translation": "由浮点 {HSV} 通道创建颜色。"
+  },
+  {
+    "name": "Create a colour from floating point {CIE L*ab} channels.",
+    "category": "description",
+    "translation": "由浮点 {CIE L*ab} 通道创建颜色。"
+  },
+  {
+    "name": "Create a colour from floating point {CIE LCH} channels.",
+    "category": "description",
+    "translation": "由浮点 {CIE LCH} 通道创建颜色。"
+  },
+  {
+    "name": "Create a colour from {RGB} channels.",
+    "category": "description",
+    "translation": "由 {RGB} 通道创建颜色。"
+  },
+  {
+    "name": "Create a colour from floating point {RGB} channels.",
+    "category": "description",
+    "translation": "由浮点 {RGB} 通道创建颜色。"
+  },
+  {
+    "name": "Create a colour from floating point {XYZ} channels (CIE 1931 spec).",
+    "category": "description",
+    "translation": "由浮点 {XYZ} 通道创建颜色（CIE 1931 标准）。"
+  },
+  {
+    "name": "Split a colour into floating point {AHSL} channels",
+    "category": "description",
+    "translation": "将颜色拆分为浮点 {AHSL} 通道。"
+  },
+  {
+    "name": "Split a colour into floating point {AHSV} channels",
+    "category": "description",
+    "translation": "将颜色拆分为浮点 {AHSV} 通道。"
+  },
+  {
+    "name": "Split a colour into floating point {ARGB} channels.",
+    "category": "description",
+    "translation": "将颜色拆分为浮点 {ARGB} 通道。"
+  },
+  {
+    "name": "Create a distance annotation between two points",
+    "category": "description",
+    "translation": "在两点之间创建距离标注。"
+  },
+  {
+    "name": "Create an angle annotation between points.",
+    "category": "description",
+    "translation": "在点之间创建角度标注。"
+  },
+  {
+    "name": "Create angle annotations for all mesh corners.",
+    "category": "description",
+    "translation": "为网格的所有角创建角度标注。"
+  },
+  {
+    "name": "Create an angle annotation based on an arc.",
+    "category": "description",
+    "translation": "基于圆弧创建角度标注。"
+  },
+  {
+    "name": "Create an angle annotation projected to a circle.",
+    "category": "description",
+    "translation": "创建投影到圆上的角度标注。"
+  },
+  {
+    "name": "Create a gradient hatch",
+    "category": "description",
+    "translation": "创建渐变填充。"
+  },
+  {
+    "name": "Create a distance annotation along a line.",
+    "category": "description",
+    "translation": "沿直线创建距离标注。"
+  },
+  {
+    "name": "Create a distance annotation between points, projected to a line.",
+    "category": "description",
+    "translation": "创建两点间投影到直线上的距离标注。"
+  },
+  {
+    "name": "Create a hidden line drawing from geometry",
+    "category": "description",
+    "translation": "由几何对象生成消隐线图。"
+  },
+  {
+    "name": "Define a parallel view for a Make2D solution",
+    "category": "description",
+    "translation": "定义用于二维投影的平行视图。"
+  },
+  {
+    "name": "Define a perspective view for a Make2D solution",
+    "category": "description",
+    "translation": "定义用于二维投影的透视视图。"
+  },
+  {
+    "name": "Import a Rhino view for a Make2D solution",
+    "category": "description",
+    "translation": "导入 Rhino 视图用于二维投影。"
+  },
+  {
+    "name": "Create a text annotation at a point",
+    "category": "description",
+    "translation": "在指定点创建文字标注。"
+  },
+  {
+    "name": "Create a patterned hatch",
+    "category": "description",
+    "translation": "创建图案填充。"
+  },
+  {
+    "name": "Create a distance annotation between multiple points, projected to a line.",
+    "category": "description",
+    "translation": "创建多点间投影到直线上的距离标注。"
+  },
+  {
+    "name": "Represents a list of text tags in a Rhino viewport",
+    "category": "description",
+    "translation": "表示 Rhino 视口中的一组文字标签。"
+  },
+  {
+    "name": "Represents a list of 3D text tags in a Rhino viewport",
+    "category": "description",
+    "translation": "表示 Rhino 视口中的一组三维文字标签。"
+  },
+  {
+    "name": "Bar graph representation of a set of numbers",
+    "category": "description",
+    "translation": "用条形图表示一组数值。"
+  },
+  {
+    "name": "Display a sequence of images",
+    "category": "description",
+    "translation": "显示一组图像。"
+  },
+  {
+    "name": "Display a legend consisting of Tags and Colours",
+    "category": "description",
+    "translation": "显示由标签和颜色组成的图例。"
+  },
+  {
+    "name": "Displays a set of text fragments as a pie chart",
+    "category": "description",
+    "translation": "以饼图显示一组文本片段。"
+  },
+  {
+    "name": "Display a set of y-values as a graph",
+    "category": "description",
+    "translation": "将一组 y 值显示为图表。"
+  },
+  {
+    "name": "Track a collection of numeric values over time",
+    "category": "description",
+    "translation": "随时间追踪一组数值。"
+  },
+  {
+    "name": "Draw a collection of points as a fuzzy cloud",
+    "category": "description",
+    "translation": "将一组点绘制为朦胧的点云。"
+  },
+  {
+    "name": "Create an OpenGL material.",
+    "category": "description",
+    "translation": "创建 OpenGL 材质。"
+  },
+  {
+    "name": "Custom Curve Preview",
+    "category": "description",
+    "translation": "自定义曲线预览。"
+  },
+  {
+    "name": "Deconstruct a display material (ie. shader) into its various attributes",
+    "category": "description",
+    "translation": "将显示材质（着色器）分解为各项属性。"
+  },
+  {
+    "name": "Draw a collection of coloured dots",
+    "category": "description",
+    "translation": "绘制一组彩色圆点。"
+  },
+  {
+    "name": "Advanced symbol display properties",
+    "category": "description",
+    "translation": "高级符号显示属性。"
+  },
+  {
+    "name": "Simple symbol display properties",
+    "category": "description",
+    "translation": "简单符号显示属性。"
+  },
+  {
+    "name": "Display symbols",
+    "category": "description",
+    "translation": "显示符号。"
+  },
+  {
+    "name": "Test crashing of GH",
+    "category": "description",
+    "translation": "测试 GH 崩溃。"
+  },
+  {
+    "name": "Displays the indices in lists of points",
+    "category": "description",
+    "translation": "显示点列表中各点的索引。"
+  },
+  {
+    "name": "Displays details about lists of points",
+    "category": "description",
+    "translation": "显示点列表的详细信息。"
+  },
+  {
+    "name": "Displays the order of a list of points",
+    "category": "description",
+    "translation": "显示点列表的顺序。"
+  },
+  {
+    "name": "Preview vectors in the viewport",
+    "category": "description",
+    "translation": "在视口中预览向量。"
+  },
+  {
+    "name": "Test new curve options",
+    "category": "description",
+    "translation": "测试新的曲线选项。"
+  },
+  {
+    "name": "Solve intersection events for a Brep and a line.",
+    "category": "description",
+    "translation": "求解 Brep 与直线的相交结果。"
+  },
+  {
+    "name": "Solve intersection events for a Brep and a plane (otherwise known as section).",
+    "category": "description",
+    "translation": "求解 Brep 与平面的相交结果（即截面）。"
+  },
+  {
+    "name": "Create a set of Brep or Mesh contours",
+    "category": "description",
+    "translation": "创建一组 Brep 或网格等高线。"
+  },
+  {
+    "name": "Solve intersection events for a curve and a line.",
+    "category": "description",
+    "translation": "求解曲线与直线的相交结果。"
+  },
+  {
+    "name": "Solve intersection events for a curve and a plane.",
+    "category": "description",
+    "translation": "求解曲线与平面的相交结果。"
+  },
+  {
+    "name": "Compute an isovist sampling at a location",
+    "category": "description",
+    "translation": "计算指定位置的等视域采样。"
+  },
+  {
+    "name": "Compute a single isovist sample at a location",
+    "category": "description",
+    "translation": "计算指定位置的单个等视域采样。"
+  },
+  {
+    "name": "Solve intersection events for two lines.",
+    "category": "description",
+    "translation": "求解两条直线的交点。"
+  },
+  {
+    "name": "Solve intersection event for a line and a plane.",
+    "category": "description",
+    "translation": "求解直线与平面的交点。"
+  },
+  {
+    "name": "Solve intersection events for a Mesh and a Plane (otherwise known as section).",
+    "category": "description",
+    "translation": "求解网格与平面的相交结果（即截面）。"
+  },
+  {
+    "name": "Intersect a mesh with a semi-infinite ray",
+    "category": "description",
+    "translation": "求网格与射线的交点。"
+  },
+  {
+    "name": "Create a bounded region from intersecting planes.",
+    "category": "description",
+    "translation": "由相交平面创建有界区域。"
+  },
+  {
+    "name": "Solve the intersection event of two planes.",
+    "category": "description",
+    "translation": "求解两个平面的相交结果。"
+  },
+  {
+    "name": "Solve the intersection events of three planes.",
+    "category": "description",
+    "translation": "求解三个平面的相交结果。"
+  },
+  {
+    "name": "Create a series of planar curves by intersecting planes with a cloud of points",
+    "category": "description",
+    "translation": "用一组平面与点云求交，生成一系列平面曲线。"
+  },
+  {
+    "name": "Create a planar section by intersecting a plane with a cloud of points",
+    "category": "description",
+    "translation": "用平面与点云求交生成平面截面。"
+  },
+  {
+    "name": "Solve intersection events for a surface and a line.",
+    "category": "description",
+    "translation": "求解曲面与直线的相交结果。"
+  },
+  {
+    "name": "Solve intersection events for two Breps.",
+    "category": "description",
+    "translation": "求解两个 Brep 的相交结果。"
+  },
+  {
+    "name": "Solve intersection events for a Brep and a curve.",
+    "category": "description",
+    "translation": "求解 Brep 与曲线的相交结果。"
+  },
+  {
+    "name": "Perform clash analysis on a set of shapes.",
+    "category": "description",
+    "translation": "对一组形体进行碰撞分析。"
+  },
+  {
+    "name": "Test for many|many collision between objects",
+    "category": "description",
+    "translation": "检测对象之间的多对多碰撞。"
+  },
+  {
+    "name": "Test for one|many collision between objects",
+    "category": "description",
+    "translation": "检测对象之间的一对多碰撞。"
+  },
+  {
+    "name": "Solve intersection events for two curves.",
+    "category": "description",
+    "translation": "求解两条曲线的相交结果。"
+  },
+  {
+    "name": "Solve all self intersection events for a curve.",
+    "category": "description",
+    "translation": "求解曲线的所有自交。"
+  },
+  {
+    "name": "Mesh Curve intersection",
+    "category": "description",
+    "translation": "求网格与曲线的交点。"
+  },
+  {
+    "name": "Mesh Mesh intersection",
+    "category": "description",
+    "translation": "求网格与网格的交线。"
+  },
+  {
+    "name": "Solve intersection events for multiple curves.",
+    "category": "description",
+    "translation": "求解多条曲线的相交结果。"
+  },
+  {
+    "name": "Split a surface with a bunch of curves.",
+    "category": "description",
+    "translation": "用一组曲线分割曲面。"
+  },
+  {
+    "name": "Solve intersection events for a surface and a curve.",
+    "category": "description",
+    "translation": "求解曲面与曲线的相交结果。"
+  },
+  {
+    "name": "Split a curve with a Brep.",
+    "category": "description",
+    "translation": "用 Brep 分割曲线。"
+  },
+  {
+    "name": "Split a curve with multiple Breps.",
+    "category": "description",
+    "translation": "用多个 Brep 分割曲线。"
+  },
+  {
+    "name": "Trim a curve with a Brep.",
+    "category": "description",
+    "translation": "用 Brep 修剪曲线。"
+  },
+  {
+    "name": "Trim a curve with multiple Breps.",
+    "category": "description",
+    "translation": "用多个 Brep 修剪曲线。"
+  },
+  {
+    "name": "Trim a curve with a region.",
+    "category": "description",
+    "translation": "用区域修剪曲线。"
+  },
+  {
+    "name": "Trim a curve with multiple regions.",
+    "category": "description",
+    "translation": "用多个区域修剪曲线。"
+  },
+  {
+    "name": "Create a closed polysurface from boundary surfaces",
+    "category": "description",
+    "translation": "由边界曲面创建封闭多重曲面。"
+  },
+  {
+    "name": "Add slits to a collection of intersecting boxes",
+    "category": "description",
+    "translation": "为一组相交的长方体添加插槽。"
+  },
+  {
+    "name": "Perform a solid difference on two sets of meshes",
+    "category": "description",
+    "translation": "对两组网格执行实体差集。"
+  },
+  {
+    "name": "Perform a solid intersection on a set of meshes",
+    "category": "description",
+    "translation": "对一组网格执行实体交集。"
+  },
+  {
+    "name": "Mesh Mesh split",
+    "category": "description",
+    "translation": "网格之间相互分割。"
+  },
+  {
+    "name": "Perform a solid union on a set of meshes",
+    "category": "description",
+    "translation": "对一组网格执行实体并集。"
+  },
+  {
+    "name": "Difference between two sets of planar closed curves (regions)",
+    "category": "description",
+    "translation": "两组平面闭合曲线（区域）的差集。"
+  },
+  {
+    "name": "Intersection between two sets of planar closed curves (regions)",
+    "category": "description",
+    "translation": "两组平面闭合曲线（区域）的交集。"
+  },
+  {
+    "name": "Add slits to a collection of intersecting planar regions",
+    "category": "description",
+    "translation": "为一组相交的平面区域添加插槽。"
+  },
+  {
+    "name": "Union of a set of planar closed curves (regions)",
+    "category": "description",
+    "translation": "一组平面闭合曲线（区域）的并集。"
+  },
+  {
+    "name": "Perform a solid difference on two Brep sets.",
+    "category": "description",
+    "translation": "对两组 Brep 执行实体差集。"
+  },
+  {
+    "name": "Perform a solid intersection on two Brep sets.",
+    "category": "description",
+    "translation": "对两组 Brep 执行实体交集。"
+  },
+  {
+    "name": "Perform a solid union on a set of Breps.",
+    "category": "description",
+    "translation": "对一组 Brep 执行实体并集。"
+  },
+  {
+    "name": "Split one brep with another.",
+    "category": "description",
+    "translation": "用一个 Brep 分割另一个。"
+  },
+  {
+    "name": "Split one brep with a bunch of others.",
+    "category": "description",
+    "translation": "用一组 Brep 分割一个 Brep。"
+  },
+  {
+    "name": "Cut holes into a shape with a set of solid cutters.",
+    "category": "description",
+    "translation": "用一组实体切割器在形体上开孔。"
+  },
+  {
+    "name": "Perform boolean conjunction (AND gate).",
+    "category": "description",
+    "translation": "执行布尔与运算（与门）。"
+  },
+  {
+    "name": "Perform ternary boolean conjunction (AND gate).",
+    "category": "description",
+    "translation": "执行三元布尔与运算（与门）。"
+  },
+  {
+    "name": "Perform boolean disjunction (OR gate).",
+    "category": "description",
+    "translation": "执行布尔或运算（或门）。"
+  },
+  {
+    "name": "Perform ternary boolean disjunction (Or gate).",
+    "category": "description",
+    "translation": "执行三元布尔或运算（或门）。"
+  },
+  {
+    "name": "Create a numeric domain which encompasses a list of numbers.",
+    "category": "description",
+    "translation": "创建包含一组数值的数值区间。"
+  },
+  {
+    "name": "Create a numeric two-dimensional domain which encompasses a list of coordinates.",
+    "category": "description",
+    "translation": "创建包含一组坐标的二维数值区间。"
+  },
+  {
+    "name": "Create consecutive domains from a list of numbers",
+    "category": "description",
+    "translation": "由一组数值创建连续区间。"
+  },
+  {
+    "name": "Create a numeric domain from two numeric extremes.",
+    "category": "description",
+    "translation": "由两个数值极值创建数值区间。"
+  },
+  {
+    "name": "Create a two-dimensional domain from two simple domains.",
+    "category": "description",
+    "translation": "由两个一维区间创建二维区间。"
+  },
+  {
+    "name": "Create a two-dimensinal domain from four numbers.",
+    "category": "description",
+    "translation": "由四个数值创建二维区间。"
+  },
+  {
+    "name": "Deconstruct a numeric domain into its component parts.",
+    "category": "description",
+    "translation": "将数值区间分解为各组成部分。"
+  },
+  {
+    "name": "Deconstruct a two-dimensional domain into its component parts",
+    "category": "description",
+    "translation": "将二维区间分解为各组成部分。"
+  },
+  {
+    "name": "Deconstruct a two-dimensional domain into four numbers",
+    "category": "description",
+    "translation": "将二维区间分解为四个数值。"
+  },
+  {
+    "name": "Divide a domain into equal segments.",
+    "category": "description",
+    "translation": "将区间等分为若干段。"
+  },
+  {
+    "name": "Divides a two-dimensional domain into equal segments.",
+    "category": "description",
+    "translation": "将二维区间等分为若干段。"
+  },
+  {
+    "name": "Find the first domain that contains a specific value",
+    "category": "description",
+    "translation": "查找第一个包含指定值的区间。"
+  },
+  {
+    "name": "Test a numeric value to see if it is included in the domain",
+    "category": "description",
+    "translation": "检测数值是否包含在区间内。"
+  },
+  {
+    "name": "Remap numbers into a new numeric domain",
+    "category": "description",
+    "translation": "将数值重映射到新的数值区间。"
+  },
+  {
+    "name": "Construct a matrix from initial values",
+    "category": "description",
+    "translation": "由初始值构造矩阵。"
+  },
+  {
+    "name": "Deconstruct a matrix into its component parts",
+    "category": "description",
+    "translation": "将矩阵分解为各组成部分。"
+  },
+  {
+    "name": "Display a matrix",
+    "category": "description",
+    "translation": "显示矩阵。"
+  },
+  {
+    "name": "Invert a matrix",
+    "category": "description",
+    "translation": "求矩阵的逆。"
+  },
+  {
+    "name": "Swap two columns in a matrix",
+    "category": "description",
+    "translation": "交换矩阵中的两列。"
+  },
+  {
+    "name": "Swap two rows in a matrix",
+    "category": "description",
+    "translation": "交换矩阵中的两行。"
+  },
+  {
+    "name": "Transpose a matrix (swap rows and columns)",
+    "category": "description",
+    "translation": "转置矩阵（行列互换）。"
+  },
+  {
+    "name": "Compute the absolute of a value.",
+    "category": "description",
+    "translation": "计算数值的绝对值。"
+  },
+  {
+    "name": "Mathematical addition",
+    "category": "description",
+    "translation": "数学加法。"
+  },
+  {
+    "name": "Mathematical division",
+    "category": "description",
+    "translation": "数学除法。"
+  },
+  {
+    "name": "Test for (in)equality of two numbers",
+    "category": "description",
+    "translation": "检测两个数是否相等（或不相等）。"
+  },
+  {
+    "name": "Returns the factorial of an integer.",
+    "category": "description",
+    "translation": "返回整数的阶乘。"
+  },
+  {
+    "name": "Calculates the majority vote among three booleans.",
+    "category": "description",
+    "translation": "计算三个布尔值的多数表决结果。"
+  },
+  {
+    "name": "Perform boolean alternative denial (NAND gate).",
+    "category": "description",
+    "translation": "执行布尔与非运算（NAND 门）。"
+  },
+  {
+    "name": "Perform boolean joint denial (NOR gate).",
+    "category": "description",
+    "translation": "执行布尔或非运算（NOR 门）。"
+  },
+  {
+    "name": "Perform boolean negation (NOT gate).",
+    "category": "description",
+    "translation": "执行布尔非运算（NOT 门）。"
+  },
+  {
+    "name": "Perform boolean biconditional (XNOR gate).",
+    "category": "description",
+    "translation": "执行布尔同或运算（XNOR 门）。"
+  },
+  {
+    "name": "Perform boolean exclusive disjunction (XOR gate).",
+    "category": "description",
+    "translation": "执行布尔异或运算（XOR 门）。"
+  },
+  {
+    "name": "Mathematical integer division",
+    "category": "description",
+    "translation": "数学整数除法。"
+  },
+  {
+    "name": "Larger than (or equal to)",
+    "category": "description",
+    "translation": "大于（或等于）。"
+  },
+  {
+    "name": "Perform mass addition of a list of items",
+    "category": "description",
+    "translation": "对列表项进行批量累加。"
+  },
+  {
+    "name": "Perform mass multiplication of a list of items",
+    "category": "description",
+    "translation": "对列表项进行批量累乘。"
+  },
+  {
+    "name": "Perform mass multiplication of a list of numbers",
+    "category": "description",
+    "translation": "对列表中的数值进行批量累乘。"
+  },
+  {
+    "name": "Divides two numbers and returns only the remainder.",
+    "category": "description",
+    "translation": "两数相除，仅返回余数。"
+  },
+  {
+    "name": "Mathematical multiplication",
+    "category": "description",
+    "translation": "数学乘法。"
+  },
+  {
+    "name": "Compute the negative of a value.",
+    "category": "description",
+    "translation": "计算数值的相反数。"
+  },
+  {
+    "name": "Raise a value to a power.",
+    "category": "description",
+    "translation": "计算数值的乘方。"
+  },
+  {
+    "name": "Compute relative differences for a list of data",
+    "category": "description",
+    "translation": "计算一组数据的相对差值。"
+  },
+  {
+    "name": "Perform serial addition until a goal has been reached",
+    "category": "description",
+    "translation": "进行级数累加，直到达到目标值。"
+  },
+  {
+    "name": "Test for similarity of two numbers",
+    "category": "description",
+    "translation": "检测两个数是否近似。"
+  },
+  {
+    "name": "Smaller than (or equal to)",
+    "category": "description",
+    "translation": "小于（或等于）。"
+  },
+  {
+    "name": "Mathematical subtraction",
+    "category": "description",
+    "translation": "数学减法。"
+  },
+  {
+    "name": "Compute the cube of a value",
+    "category": "description",
+    "translation": "计算数值的立方。"
+  },
+  {
+    "name": "Compute the cube root of a value",
+    "category": "description",
+    "translation": "计算数值的立方根。"
+  },
+  {
+    "name": "Return the N-base logarithm of a number.",
+    "category": "description",
+    "translation": "返回数值以 N 为底的对数。"
+  },
+  {
+    "name": "Compute the Base-10 logarithm of a value.",
+    "category": "description",
+    "translation": "计算数值以 10 为底的对数。"
+  },
+  {
+    "name": "Compute the natural logarithm of a value.",
+    "category": "description",
+    "translation": "计算数值的自然对数。"
+  },
+  {
+    "name": "Compute one over x.",
+    "category": "description",
+    "translation": "计算 x 的倒数。"
+  },
+  {
+    "name": "Raise 10 to the power of N.",
+    "category": "description",
+    "translation": "计算 10 的 N 次幂。"
+  },
+  {
+    "name": "Raise 2 to the power of N.",
+    "category": "description",
+    "translation": "计算 2 的 N 次幂。"
+  },
+  {
+    "name": "Raise E to the power of N.",
+    "category": "description",
+    "translation": "计算 e 的 N 次幂。"
+  },
+  {
+    "name": "Compute the square of a value",
+    "category": "description",
+    "translation": "计算数值的平方。"
+  },
+  {
+    "name": "Compute the square root of a value",
+    "category": "description",
+    "translation": "计算数值的平方根。"
+  },
+  {
+    "name": "Evaluate an expression",
+    "category": "description",
+    "translation": "计算表达式。"
+  },
+  {
+    "name": "Evaluate an expression with a flexible number of variables.",
+    "category": "description",
+    "translation": "计算变量数量可变的表达式。"
+  },
+  {
+    "name": "A function of four variables a, b, c and d",
+    "category": "description",
+    "translation": "含四个变量 a、b、c、d 的函数。"
+  },
+  {
+    "name": "A function of a single variable x (OBSOLETE)",
+    "category": "description",
+    "translation": "单变量 x 的函数（已弃用）。"
+  },
+  {
+    "name": "A function of two variables x and y",
+    "category": "description",
+    "translation": "含两个变量 x、y 的函数。"
+  },
+  {
+    "name": "A function of three variables x, y and z",
+    "category": "description",
+    "translation": "含三个变量 x、y、z 的函数。"
+  },
+  {
+    "name": "A function of a single variable; {x}.",
+    "category": "description",
+    "translation": "单变量函数：{x}。"
+  },
+  {
+    "name": "A function of two variables; {x,y}",
+    "category": "description",
+    "translation": "双变量函数：{x,y}。"
+  },
+  {
+    "name": "A function of three variables; {x,y,z}.",
+    "category": "description",
+    "translation": "三变量函数：{x,y,z}。"
+  },
+  {
+    "name": "A function of four variables; {a,b,c,d}.",
+    "category": "description",
+    "translation": "四变量函数：{a,b,c,d}。"
+  },
+  {
+    "name": "A function of five variables; {a,b,c,d,x}.",
+    "category": "description",
+    "translation": "五变量函数：{a,b,c,d,x}。"
+  },
+  {
+    "name": "A function of six variables; {a,b,c,d,x,y}.",
+    "category": "description",
+    "translation": "六变量函数：{a,b,c,d,x,y}。"
+  },
+  {
+    "name": "A function of seven variables; {a,b,c,d,x,y,z}.",
+    "category": "description",
+    "translation": "七变量函数：{a,b,c,d,x,y,z}。"
+  },
+  {
+    "name": "A function of eight variables; {a,b,c,d,w,x,y,z}.",
+    "category": "description",
+    "translation": "八变量函数：{a,b,c,d,w,x,y,z}。"
+  },
+  {
+    "name": "Contains a collection of script-friendly data",
+    "category": "description",
+    "translation": "存储一组适合脚本使用的数据。"
+  },
+  {
+    "name": "Expression component with a variable amount of input parameters.",
+    "category": "description",
+    "translation": "输入参数数量可变的表达式组件。"
+  },
+  {
+    "name": "Combine a pure date and a pure time into a single date",
+    "category": "description",
+    "translation": "将单独的日期和时间合并为一个日期时间。"
+  },
+  {
+    "name": "Construct a date and time instance.",
+    "category": "description",
+    "translation": "构造日期时间实例。"
+  },
+  {
+    "name": "Construct a date using a specific calendar",
+    "category": "description",
+    "translation": "使用指定历法构造日期。"
+  },
+  {
+    "name": "Construct a time instance from smooth components",
+    "category": "description",
+    "translation": "由平滑分量构造时间实例。"
+  },
+  {
+    "name": "Construct a time instance",
+    "category": "description",
+    "translation": "构造时间实例。"
+  },
+  {
+    "name": "Create a range of successive dates or times",
+    "category": "description",
+    "translation": "创建一系列连续的日期或时间。"
+  },
+  {
+    "name": "Deconstruct a date into years, months, days, hours, minutes and seconds",
+    "category": "description",
+    "translation": "将日期分解为年、月、日、时、分、秒。"
+  },
+  {
+    "name": "Interpolate between two dates or times.",
+    "category": "description",
+    "translation": "在两个日期或时间之间插值。"
+  },
+  {
+    "name": "Compute the angle whose cosine is the specified value.",
+    "category": "description",
+    "translation": "计算余弦为指定值的角。"
+  },
+  {
+    "name": "Compute the angle whose sine is the specified value.",
+    "category": "description",
+    "translation": "计算正弦为指定值的角。"
+  },
+  {
+    "name": "Compute the angle whose tangent is the specified value.",
+    "category": "description",
+    "translation": "计算正切为指定值的角。"
+  },
+  {
+    "name": "Generate the triangle centroid from medians.",
+    "category": "description",
+    "translation": "由中线求三角形重心。"
+  },
+  {
+    "name": "Generate the triangle circumcentre from perpendicular bisectors.",
+    "category": "description",
+    "translation": "由垂直平分线求三角形外心。"
+  },
+  {
+    "name": "Compute the co-secant (reciprocal of the Sine) of an angle.",
+    "category": "description",
+    "translation": "计算角的余割（正弦的倒数）。"
+  },
+  {
+    "name": "Compute the co-tangent (reciprocal of the Tangent) of an angle.",
+    "category": "description",
+    "translation": "计算角的余切（正切的倒数）。"
+  },
+  {
+    "name": "Compute the cosine of a value",
+    "category": "description",
+    "translation": "计算数值的余弦。"
+  },
+  {
+    "name": "Convert an angle specified in radians to degrees",
+    "category": "description",
+    "translation": "将弧度值转换为角度值。"
+  },
+  {
+    "name": "Generate the triangle incentre from angle bisectors.",
+    "category": "description",
+    "translation": "由角平分线求三角形内心。"
+  },
+  {
+    "name": "Generate the triangle orthocentre from altitudes.",
+    "category": "description",
+    "translation": "由高线求三角形垂心。"
+  },
+  {
+    "name": "Convert an angle specified in degrees to radians",
+    "category": "description",
+    "translation": "将角度值转换为弧度值。"
+  },
+  {
+    "name": "Right triangle trigonometry",
+    "category": "description",
+    "translation": "直角三角形的三角函数解算。"
+  },
+  {
+    "name": "Compute the secant (reciprocal of the Cosine) of an angle.",
+    "category": "description",
+    "translation": "计算角的正割（余弦的倒数）。"
+  },
+  {
+    "name": "Compute the sinc (Sinus Cardinalis) of a value.",
+    "category": "description",
+    "translation": "计算数值的 sinc 函数值。"
+  },
+  {
+    "name": "Compute the sine of a value",
+    "category": "description",
+    "translation": "计算数值的正弦。"
+  },
+  {
+    "name": "Compute the tangent of a value",
+    "category": "description",
+    "translation": "计算数值的正切。"
+  },
+  {
+    "name": "Generic triangle trigonometry",
+    "category": "description",
+    "translation": "一般三角形解算。"
+  },
+  {
+    "name": "Solve the arithmetic average for a set of items",
+    "category": "description",
+    "translation": "求一组数据项的算术平均值。"
+  },
+  {
+    "name": "Blur a list of numbers by averaging neighbours",
+    "category": "description",
+    "translation": "通过与相邻值取平均来模糊一组数值。"
+  },
+  {
+    "name": "Restrict a number between two numeric extremes.",
+    "category": "description",
+    "translation": "将数值限制在两个极值之间。"
+  },
+  {
+    "name": "Get the argument of a Complex number",
+    "category": "description",
+    "translation": "获取复数的辐角。"
+  },
+  {
+    "name": "Extract the Real and Imaginary components from a complex number",
+    "category": "description",
+    "translation": "提取复数的实部和虚部。"
+  },
+  {
+    "name": "Create the conjugate of a Complex number",
+    "category": "description",
+    "translation": "生成复数的共轭复数。"
+  },
+  {
+    "name": "Get the modulus of a Complex number",
+    "category": "description",
+    "translation": "获取复数的模。"
+  },
+  {
+    "name": "Create a complex number from a Real and an Imaginary component",
+    "category": "description",
+    "translation": "由实部和虚部创建复数。"
+  },
+  {
+    "name": "Returns a factor of double precision floating point epsilon.",
+    "category": "description",
+    "translation": "返回双精度浮点极小量（epsilon）的倍数。"
+  },
+  {
+    "name": "Find the extremes in a list of values",
+    "category": "description",
+    "translation": "查找一组数值中的极值。"
+  },
+  {
+    "name": "Returns a factor of the golden ratio (Phi).",
+    "category": "description",
+    "translation": "返回黄金比例（Phi）的倍数。"
+  },
+  {
+    "name": "Interpolate a collection of data.",
+    "category": "description",
+    "translation": "对一组数据进行插值。"
+  },
+  {
+    "name": "Return the greater of two items.",
+    "category": "description",
+    "translation": "返回两项中的较大者。"
+  },
+  {
+    "name": "Return the lesser of two items.",
+    "category": "description",
+    "translation": "返回两项中的较小者。"
+  },
+  {
+    "name": "Returns a factor of the natural number (e).",
+    "category": "description",
+    "translation": "返回自然常数（e）的倍数。"
+  },
+  {
+    "name": "Returns a factor of Pi.",
+    "category": "description",
+    "translation": "返回圆周率（Pi）的倍数。"
+  },
+  {
+    "name": "Round a floating point value.",
+    "category": "description",
+    "translation": "对浮点数取整。"
+  },
+  {
+    "name": "Smooth out changing numbers over time",
+    "category": "description",
+    "translation": "使随时间变化的数值过渡平滑。"
+  },
+  {
+    "name": "Perform truncation of numerical extremes",
+    "category": "description",
+    "translation": "截去数值的两端极值。"
+  },
+  {
+    "name": "Solve the arithmetic weighted average for a set of items",
+    "category": "description",
+    "translation": "求一组数据项的加权算术平均值。"
+  },
+  {
+    "name": "Deconstruct a mesh face into its four corner indices.",
+    "category": "description",
+    "translation": "将网格面分解为四个角点索引。"
+  },
+  {
+    "name": "Deconstruct a mesh into its component parts.",
+    "category": "description",
+    "translation": "将网格分解为各组成部分。"
+  },
+  {
+    "name": "Convert all mesh faces to polylines",
+    "category": "description",
+    "translation": "将所有网格面转换为多段线。"
+  },
+  {
+    "name": "Solve the circumscribed circles for all mesh faces",
+    "category": "description",
+    "translation": "求所有网格面的外接圆。"
+  },
+  {
+    "name": "Extract the normals and center points of all faces in a mesh",
+    "category": "description",
+    "translation": "提取网格中所有面的法线和中心点。"
+  },
+  {
+    "name": "Finds the closest point on a mesh",
+    "category": "description",
+    "translation": "查找网格上的最近点。"
+  },
+  {
+    "name": "Validate the depth of a mesh.",
+    "category": "description",
+    "translation": "检验网格的深度。"
+  },
+  {
+    "name": "Get all the edges of a mesh",
+    "category": "description",
+    "translation": "获取网格的所有边。"
+  },
+  {
+    "name": "Evaluate a mesh at a given parameter",
+    "category": "description",
+    "translation": "计算网格在指定参数处的值。"
+  },
+  {
+    "name": "Test a point for Mesh inclusion",
+    "category": "description",
+    "translation": "检测点与网格的包含关系。"
+  },
+  {
+    "name": "Construct a mesh from vertices, faces and optional colours.",
+    "category": "description",
+    "translation": "由顶点、面和可选颜色构造网格。"
+  },
+  {
+    "name": "Assign a repeating colour pattern to a mesh object.",
+    "category": "description",
+    "translation": "为网格对象赋予重复的颜色图案。"
+  },
+  {
+    "name": "Create a mesh plane.",
+    "category": "description",
+    "translation": "创建网格平面。"
+  },
+  {
+    "name": "Create a mesh quad.",
+    "category": "description",
+    "translation": "创建四边形网格面。"
+  },
+  {
+    "name": "Create a mesh sphere.",
+    "category": "description",
+    "translation": "创建网格球体。"
+  },
+  {
+    "name": "Create a mesh sphere from square patches.",
+    "category": "description",
+    "translation": "由正方形面片创建网格球体。"
+  },
+  {
+    "name": "Assign colours to a mesh based on spray points.",
+    "category": "description",
+    "translation": "根据喷洒点为网格赋色。"
+  },
+  {
+    "name": "Create a mesh triangle.",
+    "category": "description",
+    "translation": "创建三角形网格面。"
+  },
+  {
+    "name": "Compute the planar, convex hull for a collection of points",
+    "category": "description",
+    "translation": "计算一组点的平面凸包。"
+  },
+  {
+    "name": "Compute the non planar, convex hull for a collection of points",
+    "category": "description",
+    "translation": "计算一组点的非平面（三维）凸包。"
+  },
+  {
+    "name": "Delaunay connectivity",
+    "category": "description",
+    "translation": "Delaunay 连接关系。"
+  },
+  {
+    "name": "Delaunay triangulation",
+    "category": "description",
+    "translation": "Delaunay 三角剖分。"
+  },
+  {
+    "name": "Create a facetted dome",
+    "category": "description",
+    "translation": "创建刻面穹顶。"
+  },
+  {
+    "name": "2D Metaball isocurve through point",
+    "category": "description",
+    "translation": "过指定点的二维元球等值线。"
+  },
+  {
+    "name": "2D Metaball isosurface by threshold",
+    "category": "description",
+    "translation": "按阈值生成二维元球等值线。"
+  },
+  {
+    "name": "2D Metaball isosurface by threshold and custom charge values",
+    "category": "description",
+    "translation": "按阈值和自定义电荷值生成二维元球等值线。"
+  },
+  {
+    "name": "A three-dimensional oc-tree structure",
+    "category": "description",
+    "translation": "三维八叉树结构。"
+  },
+  {
+    "name": "Search for two-dimensional proximity within a point list",
+    "category": "description",
+    "translation": "在点列表中进行二维邻近搜索。"
+  },
+  {
+    "name": "Search for three-dimensional proximity within a point list",
+    "category": "description",
+    "translation": "在点列表中进行三维邻近搜索。"
+  },
+  {
+    "name": "Perform quad-remeshing on a shape.",
+    "category": "description",
+    "translation": "对形体进行四边面网格重构。"
+  },
+  {
+    "name": "Create setting for Quad-remeshing.",
+    "category": "description",
+    "translation": "创建四边面网格重构设置。"
+  },
+  {
+    "name": "A two-dimensional quadtree structure",
+    "category": "description",
+    "translation": "二维四叉树结构。"
+  },
+  {
+    "name": "A collection of Quad-Remeshing settings",
+    "category": "description",
+    "translation": "一组四边面网格重构设置。"
+  },
+  {
+    "name": "ShrinkWrap a mesh or point cloud object",
+    "category": "description",
+    "translation": "对网格或点云对象进行收缩包裹。"
+  },
+  {
+    "name": "Substrate algorithm inspired by Jared Tarbell (Complexification.net)",
+    "category": "description",
+    "translation": "灵感来自 Jared Tarbell（Complexification.net）的基底分割算法。"
+  },
+  {
+    "name": "Planar voronoi diagram for a collection of points",
+    "category": "description",
+    "translation": "一组点的平面 Voronoi 图。"
+  },
+  {
+    "name": "Volumetric voronoi diagram for a collection of points",
+    "category": "description",
+    "translation": "一组点的三维 Voronoi 图。"
+  },
+  {
+    "name": "Compute a single 3D Voronoi cell",
+    "category": "description",
+    "translation": "计算单个三维 Voronoi 单元。"
+  },
+  {
+    "name": "Compute a custom set of nested voronoi diagrams.",
+    "category": "description",
+    "translation": "计算自定义的嵌套 Voronoi 图组。"
+  },
+  {
+    "name": "Align nearby vertices in a mesh",
+    "category": "description",
+    "translation": "对齐网格中邻近的顶点。"
+  },
+  {
+    "name": "Blur the colours on a mesh",
+    "category": "description",
+    "translation": "模糊网格上的颜色。"
+  },
+  {
+    "name": "Cull faces from a mesh",
+    "category": "description",
+    "translation": "从网格中剔除面。"
+  },
+  {
+    "name": "Cull vertices from a mesh",
+    "category": "description",
+    "translation": "从网格中剔除顶点。"
+  },
+  {
+    "name": "Delete faces from a mesh",
+    "category": "description",
+    "translation": "删除网格中的面。"
+  },
+  {
+    "name": "Delete vertices from a mesh",
+    "category": "description",
+    "translation": "删除网格中的顶点。"
+  },
+  {
+    "name": "Split a mesh into disjoint pieces.",
+    "category": "description",
+    "translation": "将网格拆分为互不相连的部分。"
+  },
+  {
+    "name": "Solve mesh exposure for a collection of energy rays and obstructions.",
+    "category": "description",
+    "translation": "针对一组能量射线和遮挡物求解网格曝光。"
+  },
+  {
+    "name": "Flip the normal vectors of a mesh",
+    "category": "description",
+    "translation": "翻转网格的法向量。"
+  },
+  {
+    "name": "Join a set of meshes into a single mesh",
+    "category": "description",
+    "translation": "将一组网格合并为单个网格。"
+  },
+  {
+    "name": "Compute the shadow outline for a mesh object",
+    "category": "description",
+    "translation": "计算网格对象的阴影轮廓。"
+  },
+  {
+    "name": "Split a mesh with an infinite plane.",
+    "category": "description",
+    "translation": "用无限平面分割网格。"
+  },
+  {
+    "name": "Create a Surface UV mesh",
+    "category": "description",
+    "translation": "创建曲面 UV 网格。"
+  },
+  {
+    "name": "Solve occlusion for a collection of view rays and obstructions.",
+    "category": "description",
+    "translation": "针对一组视线和遮挡物求解遮挡情况。"
+  },
+  {
+    "name": "Quadrangulate as many triangles as possible in a mesh",
+    "category": "description",
+    "translation": "将网格中尽可能多的三角面合并为四边面。"
+  },
+  {
+    "name": "Represents custom mesh settings.",
+    "category": "description",
+    "translation": "表示自定义网格设置。"
+  },
+  {
+    "name": "Represents 'Smooth & slower' mesh settings.",
+    "category": "description",
+    "translation": "表示“平滑但较慢”的网格设置。"
+  },
+  {
+    "name": "Represents 'Jagged & faster' mesh settings.",
+    "category": "description",
+    "translation": "表示“粗糙但较快”的网格设置。"
+  },
+  {
+    "name": "Create a mesh that represents a Brep as simply as possible",
+    "category": "description",
+    "translation": "以尽可能简单的网格表示 Brep。"
+  },
+  {
+    "name": "Smooth the vertices of a mesh",
+    "category": "description",
+    "translation": "平滑网格的顶点。"
+  },
+  {
+    "name": "Triangulate all quads in a mesh",
+    "category": "description",
+    "translation": "将网格中的所有四边面三角化。"
+  },
+  {
+    "name": "Unify the normals of a mesh",
+    "category": "description",
+    "translation": "统一网格的法线。"
+  },
+  {
+    "name": "Unweld (split) creases in a mesh",
+    "category": "description",
+    "translation": "解焊（分离）网格中的折痕。"
+  },
+  {
+    "name": "Weld (merge) creases in a mesh",
+    "category": "description",
+    "translation": "焊接（合并）网格中的折痕。"
+  },
+  {
+    "name": "Contains a collection of atoms",
+    "category": "description",
+    "translation": "存储一组原子数据。"
+  },
+  {
+    "name": "Contains a collection of mesh points",
+    "category": "description",
+    "translation": "存储一组网格点数据。"
+  },
+  {
+    "name": "Contains a collection of twisted boxes",
+    "category": "description",
+    "translation": "存储一组扭曲长方体数据。"
+  },
+  {
+    "name": "Get detailed information for an atom",
+    "category": "description",
+    "translation": "获取原子的详细信息。"
+  },
+  {
+    "name": "Represents a calendar",
+    "category": "description",
+    "translation": "表示日历。"
+  },
+  {
+    "name": "Represents a 24 hour clock",
+    "category": "description",
+    "translation": "表示 24 小时制时钟。"
+  },
+  {
+    "name": "A previewable image uri.",
+    "category": "description",
+    "translation": "可预览的图像 URI。"
+  },
+  {
+    "name": "Import geometry into a RhinoDoc",
+    "category": "description",
+    "translation": "将几何对象导入 Rhino 文档。"
+  },
+  {
+    "name": "Import point coordinates from generic text files.",
+    "category": "description",
+    "translation": "从通用文本文件导入点坐标。"
+  },
+  {
+    "name": "Import image data from bmp, jpg or png files.",
+    "category": "description",
+    "translation": "从 bmp、jpg 或 png 文件导入图像数据。"
+  },
+  {
+    "name": "Import data from Protein Data Bank *.pdb files.",
+    "category": "description",
+    "translation": "从蛋白质数据库 *.pdb 文件导入数据。"
+  },
+  {
+    "name": "Import data from GIS *.shp files.",
+    "category": "description",
+    "translation": "从 GIS *.shp 文件导入数据。"
+  },
+  {
+    "name": "Retrieve some details about referenced Rhino objects.",
+    "category": "description",
+    "translation": "获取所引用 Rhino 对象的部分详细信息。"
+  },
+  {
+    "name": "Symbol display properties",
+    "category": "description",
+    "translation": "符号显示属性。"
+  },
+  {
+    "name": "Contains a collection of model actions",
+    "category": "description",
+    "translation": "存储一组模型操作。"
+  },
+  {
+    "name": "Content for baking at the end of the GrasshopperPlayer command or with Hops and Rhino.Compute.",
+    "category": "description",
+    "translation": "在 GrasshopperPlayer 命令结束时，或配合 Hops 与 Rhino.Compute 烘焙的内容。"
+  },
+  {
+    "name": "Textual data to print at the end of the GrasshopperPlayer command.",
+    "category": "description",
+    "translation": "在 GrasshopperPlayer 命令结束时输出的文本数据。"
+  },
+  {
+    "name": "Read a bunch of data from a file.",
+    "category": "description",
+    "translation": "从文件读取数据。"
+  },
+  {
+    "name": "Write a bunch of data to a file.",
+    "category": "description",
+    "translation": "将数据写入文件。"
+  },
+  {
+    "name": "Conditionally block data on its way through the document.",
+    "category": "description",
+    "translation": "按条件阻止数据在文档中向下传递。"
+  },
+  {
+    "name": "A textual expression",
+    "category": "description",
+    "translation": "文本表达式。"
+  },
+  {
+    "name": "Contextual boolean input.",
+    "category": "description",
+    "translation": "上下文布尔值输入。"
+  },
+  {
+    "name": "Contextual generic data input.",
+    "category": "description",
+    "translation": "上下文通用数据输入。"
+  },
+  {
+    "name": "Contextual file path input.",
+    "category": "description",
+    "translation": "上下文文件路径输入。"
+  },
+  {
+    "name": "Contextual geometry input.",
+    "category": "description",
+    "translation": "上下文几何输入。"
+  },
+  {
+    "name": "Contextual integer input.",
+    "category": "description",
+    "translation": "上下文整数输入。"
+  },
+  {
+    "name": "Contextual line input.",
+    "category": "description",
+    "translation": "上下文直线输入。"
+  },
+  {
+    "name": "Contextual numeric input.",
+    "category": "description",
+    "translation": "上下文数值输入。"
+  },
+  {
+    "name": "Contextual object input.",
+    "category": "description",
+    "translation": "上下文对象输入。"
+  },
+  {
+    "name": "Contextual plane input.",
+    "category": "description",
+    "translation": "上下文平面输入。"
+  },
+  {
+    "name": "Contextual point input.",
+    "category": "description",
+    "translation": "上下文点输入。"
+  },
+  {
+    "name": "Contextual text input.",
+    "category": "description",
+    "translation": "上下文文本输入。"
+  },
+  {
+    "name": "We're sorry but LolCat images are no longer available",
+    "category": "description",
+    "translation": "很抱歉，LolCat 图片已不再提供。"
+  },
+  {
+    "name": "An expression variant",
+    "category": "description",
+    "translation": "表达式变体。"
+  },
+  {
+    "name": "Aligned Dimension",
+    "category": "description",
+    "translation": "对齐标注。"
+  },
+  {
+    "name": "Angle Dimension From Arcs",
+    "category": "description",
+    "translation": "由圆弧生成的角度标注。"
+  },
+  {
+    "name": "Angle Dimension From Lines",
+    "category": "description",
+    "translation": "由直线生成的角度标注。"
+  },
+  {
+    "name": "Angle Dimension",
+    "category": "description",
+    "translation": "角度标注。"
+  },
+  {
+    "name": "Annotation Style Arrow Settings",
+    "category": "description",
+    "translation": "标注样式的箭头设置。"
+  },
+  {
+    "name": "Annotation Style Dimension Settings",
+    "category": "description",
+    "translation": "标注样式的尺寸设置。"
+  },
+  {
+    "name": "Annotation Dot",
+    "category": "description",
+    "translation": "注释点。"
+  },
+  {
+    "name": "Annotation Style Leader Settings",
+    "category": "description",
+    "translation": "标注样式的引线设置。"
+  },
+  {
+    "name": "Annotation Style",
+    "category": "description",
+    "translation": "标注样式。"
+  },
+  {
+    "name": "Get-Set annotation style and overridden attributes",
+    "category": "description",
+    "translation": "读取或设置标注样式及覆盖属性。"
+  },
+  {
+    "name": "Manage annotation text attributes",
+    "category": "description",
+    "translation": "管理标注文字属性。"
+  },
+  {
+    "name": "Annotation Style Text Settings",
+    "category": "description",
+    "translation": "标注样式的文字设置。"
+  },
+  {
+    "name": "Annotation Style Tolerance Settings",
+    "category": "description",
+    "translation": "标注样式的公差设置。"
+  },
+  {
+    "name": "Annotation Style Units Settings",
+    "category": "description",
+    "translation": "标注样式的单位设置。"
+  },
+  {
+    "name": "Centermark",
+    "category": "description",
+    "translation": "中心标记。"
+  },
+  {
+    "name": "Get the annotation text with the text field expressions evaluated",
+    "category": "description",
+    "translation": "获取文本字段表达式解析后的标注文字。"
+  },
+  {
+    "name": "Leader",
+    "category": "description",
+    "translation": "引线。"
+  },
+  {
+    "name": "Linear Dimension",
+    "category": "description",
+    "translation": "线性标注。"
+  },
+  {
+    "name": "Typography Font",
+    "category": "description",
+    "translation": "排版字体。"
+  },
+  {
+    "name": "Ordinate Dimension",
+    "category": "description",
+    "translation": "坐标标注。"
+  },
+  {
+    "name": "Query a Rhino document for all available annotation styles",
+    "category": "description",
+    "translation": "查询 Rhino 文档中所有可用的标注样式。"
+  },
+  {
+    "name": "Query for all available fonts",
+    "category": "description",
+    "translation": "查询所有可用字体。"
+  },
+  {
+    "name": "Radial Dimension",
+    "category": "description",
+    "translation": "半径标注。"
+  },
+  {
+    "name": "Text Entity",
+    "category": "description",
+    "translation": "文字对象。"
+  },
+  {
+    "name": "Create a filter that determines if a piece of text occurs within another text",
+    "category": "description",
+    "translation": "创建过滤器，判断一段文本是否出现在另一段文本中。"
+  },
+  {
+    "name": "Push or Pull content to and from a Rhino model",
+    "category": "description",
+    "translation": "将内容写入 Rhino 模型，或从中读取。"
+  },
+  {
+    "name": "Retrieve some details about model content identity.",
+    "category": "description",
+    "translation": "获取模型内容标识的详细信息。"
+  },
+  {
+    "name": "Get or set some information about Rhino content elements.",
+    "category": "description",
+    "translation": "获取或设置 Rhino 内容元素的信息。"
+  },
+  {
+    "name": "Performs a unit conversion on input Data",
+    "category": "description",
+    "translation": "对输入数据执行单位换算。"
+  },
+  {
+    "name": "Duplicates input content with a new identity.\r\nClears the current content Id and optionally lets you set a new parent and name.",
+    "category": "description",
+    "translation": "以新的标识复制输入内容。\r\n清除当前内容 Id，并可选择设置新的父级和名称。"
+  },
+  {
+    "name": "Create a filter that determines if a value is equal to another",
+    "category": "description",
+    "translation": "创建过滤器，判断值是否等于另一个值。"
+  },
+  {
+    "name": "Evaluates fields expressions of a text.",
+    "category": "description",
+    "translation": "解析文本中的字段表达式。"
+  },
+  {
+    "name": "Separate content by filter condition",
+    "category": "description",
+    "translation": "按过滤条件分离内容。"
+  },
+  {
+    "name": "Create a filter that determines if a value is greater than another",
+    "category": "description",
+    "translation": "创建过滤器，判断值是否大于另一个值。"
+  },
+  {
+    "name": "Group content by key",
+    "category": "description",
+    "translation": "按键对内容分组。"
+  },
+  {
+    "name": "Import a model from file",
+    "category": "description",
+    "translation": "从文件导入模型。"
+  },
+  {
+    "name": "Combine multiple filters together into an intersection which returns true only if all input filters evaluate to true.",
+    "category": "description",
+    "translation": "将多个过滤器按交集组合，仅当所有输入过滤器结果为真时返回真。"
+  },
+  {
+    "name": "Create a filter that determines if a value is less than another",
+    "category": "description",
+    "translation": "创建过滤器，判断值是否小于另一个值。"
+  },
+  {
+    "name": "Combine two filters together using a logical AND operator",
+    "category": "description",
+    "translation": "使用逻辑与运算符组合两个过滤器。"
+  },
+  {
+    "name": "Create a filter as the logical NOT of another.",
+    "category": "description",
+    "translation": "创建对另一过滤器取逻辑非的过滤器。"
+  },
+  {
+    "name": "Combine two filters together using a logical OR operator.",
+    "category": "description",
+    "translation": "使用逻辑或运算符组合两个过滤器。"
+  },
+  {
+    "name": "Create a filter that determines if a text value matches a pattern.",
+    "category": "description",
+    "translation": "创建过滤器，判断文本值是否匹配某个模式。"
+  },
+  {
+    "name": "Order content by key",
+    "category": "description",
+    "translation": "按键对内容排序。"
+  },
+  {
+    "name": "Build a field expression which can be used as a text field on annotations or as a user text value.",
+    "category": "description",
+    "translation": "构建字段表达式，可用作标注中的文本字段或用户文本值。"
+  },
+  {
+    "name": "Combine multiple filters together into a union which returns true if at least one input filter evaluates to true.",
+    "category": "description",
+    "translation": "将多个过滤器按并集组合，只要有一个输入过滤器结果为真即返回真。"
+  },
+  {
+    "name": "Unit System",
+    "category": "description",
+    "translation": "单位制。"
+  },
+  {
+    "name": "Modify the key/value pair text collection of a model element.",
+    "category": "description",
+    "translation": "修改模型元素的键值对文本集合。"
+  },
+  {
+    "name": "Colour Gradient",
+    "category": "description",
+    "translation": "颜色渐变。"
+  },
+  {
+    "name": "Get or set the scale factor for annotations, linetypes, and/or hatch patterns.",
+    "category": "description",
+    "translation": "获取或设置标注、线型和/或填充图案的缩放比例。"
+  },
+  {
+    "name": "Export hatch patterns to a file.",
+    "category": "description",
+    "translation": "将填充图案导出到文件。"
+  },
+  {
+    "name": "Gradient Colour Stop",
+    "category": "description",
+    "translation": "渐变色标。"
+  },
+  {
+    "name": "Import Hatch Pattern",
+    "category": "description",
+    "translation": "导入填充图案。"
+  },
+  {
+    "name": "Model Hatch",
+    "category": "description",
+    "translation": "模型填充。"
+  },
+  {
+    "name": "Hatch Line",
+    "category": "description",
+    "translation": "填充线。"
+  },
+  {
+    "name": "Model Hatch Pattern",
+    "category": "description",
+    "translation": "模型填充图案。"
+  },
+  {
+    "name": "Model Linetype",
+    "category": "description",
+    "translation": "模型线型。"
+  },
+  {
+    "name": "Query a Rhino document for all available hatch patterns",
+    "category": "description",
+    "translation": "查询 Rhino 文档中所有可用的填充图案。"
+  },
+  {
+    "name": "Query a Rhino document for all available linetypes",
+    "category": "description",
+    "translation": "查询 Rhino 文档中所有可用的线型。"
+  },
+  {
+    "name": "Explode Object",
+    "category": "description",
+    "translation": "分解对象。"
+  },
+  {
+    "name": "Defines layer visibility for model viewports and new details.",
+    "category": "description",
+    "translation": "定义模型视口和新建细节视图的图层可见性。"
+  },
+  {
+    "name": "Import a file and create a new block definition.",
+    "category": "description",
+    "translation": "导入文件并创建新的块定义。"
+  },
+  {
+    "name": "Block Definition",
+    "category": "description",
+    "translation": "块定义。"
+  },
+  {
+    "name": "Block Instance",
+    "category": "description",
+    "translation": "块实例。"
+  },
+  {
+    "name": "Associates a model location and orientation with a latitude, longitude, and elevation value on Earth.",
+    "category": "description",
+    "translation": "将模型中的位置和方向与地球上的纬度、经度和高程关联。"
+  },
+  {
+    "name": "Model Layer",
+    "category": "description",
+    "translation": "模型图层。"
+  },
+  {
+    "name": "Query a Rhino document for all available block definitions",
+    "category": "description",
+    "translation": "查询 Rhino 文档中所有可用的块定义。"
+  },
+  {
+    "name": "Query a Rhino document for all available layers",
+    "category": "description",
+    "translation": "查询 Rhino 文档中所有可用的图层。"
+  },
+  {
+    "name": "Query a Rhino document for its location on earth",
+    "category": "description",
+    "translation": "查询 Rhino 文档的地球位置。"
+  },
+  {
+    "name": "Object display attributes",
+    "category": "description",
+    "translation": "对象显示属性。"
+  },
+  {
+    "name": "Object display colour attributes",
+    "category": "description",
+    "translation": "对象显示颜色属性。"
+  },
+  {
+    "name": "Object drafting attributes",
+    "category": "description",
+    "translation": "对象制图属性。"
+  },
+  {
+    "name": "Model Object",
+    "category": "description",
+    "translation": "模型对象。"
+  },
+  {
+    "name": "Contains a collection of object display colours",
+    "category": "description",
+    "translation": "存储一组对象显示颜色数据。"
+  },
+  {
+    "name": "Object linetype attributes",
+    "category": "description",
+    "translation": "对象线型属性。"
+  },
+  {
+    "name": "Object print colour attributes",
+    "category": "description",
+    "translation": "对象打印颜色属性。"
+  },
+  {
+    "name": "Object print width attributes",
+    "category": "description",
+    "translation": "对象打印线宽属性。"
+  },
+  {
+    "name": "Query a Rhino document for all available model objects",
+    "category": "description",
+    "translation": "查询 Rhino 文档中所有可用的模型对象。"
+  },
+  {
+    "name": "Object render attributes",
+    "category": "description",
+    "translation": "对象渲染属性。"
+  },
+  {
+    "name": "Object render material attributes",
+    "category": "description",
+    "translation": "对象渲染材质属性。"
+  },
+  {
+    "name": "Per viewport overrides.",
+    "category": "description",
+    "translation": "逐视口覆盖设置。"
+  },
+  {
+    "name": "Object visibility attributes",
+    "category": "description",
+    "translation": "对象可见性属性。"
+  },
+  {
+    "name": "Contains a collection of object display modes",
+    "category": "description",
+    "translation": "存储一组对象显示模式数据。"
+  },
+  {
+    "name": "Contains a collection of object linetypes",
+    "category": "description",
+    "translation": "存储一组对象线型数据。"
+  },
+  {
+    "name": "Contains a collection of object materials",
+    "category": "description",
+    "translation": "存储一组对象材质数据。"
+  },
+  {
+    "name": "Contains a collection of object print colours",
+    "category": "description",
+    "translation": "存储一组对象打印颜色数据。"
+  },
+  {
+    "name": "Contains a collection of object print widths",
+    "category": "description",
+    "translation": "存储一组对象打印线宽数据。"
+  },
+  {
+    "name": "Directional Light",
+    "category": "description",
+    "translation": "平行光。"
+  },
+  {
+    "name": "Import Model Environment",
+    "category": "description",
+    "translation": "导入模型环境。"
+  },
+  {
+    "name": "Import Model Material",
+    "category": "description",
+    "translation": "导入模型材质。"
+  },
+  {
+    "name": "Modify or inspect the attributes of a light.",
+    "category": "description",
+    "translation": "修改或查看灯光属性。"
+  },
+  {
+    "name": "Linear Light",
+    "category": "description",
+    "translation": "线状光。"
+  },
+  {
+    "name": "Model Basic Environment",
+    "category": "description",
+    "translation": "模型基本环境。"
+  },
+  {
+    "name": "Model Material",
+    "category": "description",
+    "translation": "模型材质。"
+  },
+  {
+    "name": "Point Light",
+    "category": "description",
+    "translation": "点光源。"
+  },
+  {
+    "name": "Query a Rhino document for all available render environments",
+    "category": "description",
+    "translation": "查询 Rhino 文档中所有可用的渲染环境。"
+  },
+  {
+    "name": "Query a Rhino document for all available lights",
+    "category": "description",
+    "translation": "查询 Rhino 文档中所有可用的灯光。"
+  },
+  {
+    "name": "Query a Rhino document for all available render materials",
+    "category": "description",
+    "translation": "查询 Rhino 文档中所有可用的渲染材质。"
+  },
+  {
+    "name": "Query a Rhino document for all available render textures",
+    "category": "description",
+    "translation": "查询 Rhino 文档中所有可用的渲染纹理。"
+  },
+  {
+    "name": "Query a Rhino document for its render options",
+    "category": "description",
+    "translation": "查询 Rhino 文档的渲染选项。"
+  },
+  {
+    "name": "Rectangular Light",
+    "category": "description",
+    "translation": "矩形光。"
+  },
+  {
+    "name": "The Rhino skylight",
+    "category": "description",
+    "translation": "Rhino 天光。"
+  },
+  {
+    "name": "Spotlight",
+    "category": "description",
+    "translation": "聚光灯。"
+  },
+  {
+    "name": "Sun from Earth anchor point and date/time.",
+    "category": "description",
+    "translation": "由地球锚点和日期时间确定的太阳。"
+  },
+  {
+    "name": "Sun from North angle, azimuth, and altitude values.",
+    "category": "description",
+    "translation": "由正北角、方位角和高度角确定的太阳。"
+  },
+  {
+    "name": "Model View",
+    "category": "description",
+    "translation": "模型视图。"
+  },
+  {
+    "name": "Model Viewport",
+    "category": "description",
+    "translation": "模型视口。"
+  },
+  {
+    "name": "Query a Rhino document for all available layout viewports",
+    "category": "description",
+    "translation": "查询 Rhino 文档中所有可用的布局视口。"
+  },
+  {
+    "name": "Query a Rhino document for all available named views",
+    "category": "description",
+    "translation": "查询 Rhino 文档中所有可用的已命名视图。"
+  },
+  {
+    "name": "Query a Rhino document for all available viewports",
+    "category": "description",
+    "translation": "查询 Rhino 文档中所有可用的视口。"
+  },
+  {
+    "name": "Zoom view to show all objects",
+    "category": "description",
+    "translation": "缩放视图以显示全部对象。"
+  },
+  {
+    "name": "Add two numbers.",
+    "category": "description",
+    "translation": "将两个数相加。"
+  },
+  {
+    "name": "Divide two numbers.",
+    "category": "description",
+    "translation": "将两个数相除。"
+  },
+  {
+    "name": "Divide two numbers and return only the remainder.",
+    "category": "description",
+    "translation": "两数相除，仅返回余数。"
+  },
+  {
+    "name": "Multiply two numbers.",
+    "category": "description",
+    "translation": "将两个数相乘。"
+  },
+  {
+    "name": "Subtract two numbers.",
+    "category": "description",
+    "translation": "将两个数相减。"
+  },
+  {
+    "name": "Compute the Base-10 logarithm of a number.",
+    "category": "description",
+    "translation": "计算数值以 10 为底的对数。"
+  },
+  {
+    "name": "Compute the natural logarithm of a number.",
+    "category": "description",
+    "translation": "计算数值的自然对数。"
+  },
+  {
+    "name": "Raise a number to a power.",
+    "category": "description",
+    "translation": "计算数值的乘方。"
+  },
+  {
+    "name": "Raise e to the power of N.",
+    "category": "description",
+    "translation": "计算 e 的 N 次幂。"
+  },
+  {
+    "name": "Compute the angle whose cosine is the specified number.",
+    "category": "description",
+    "translation": "计算余弦为指定数值的角。"
+  },
+  {
+    "name": "Compute the angle whose sine is the specified number.",
+    "category": "description",
+    "translation": "计算正弦为指定数值的角。"
+  },
+  {
+    "name": "Compute the angle whose tangent is the specified number.",
+    "category": "description",
+    "translation": "计算正切为指定数值的角。"
+  },
+  {
+    "name": "Compute the cosine of an angle.",
+    "category": "description",
+    "translation": "计算角的余弦。"
+  },
+  {
+    "name": "Compute the sinc (Sinus Cardinalis) of an angle.",
+    "category": "description",
+    "translation": "计算角的 sinc 函数值。"
+  },
+  {
+    "name": "Compute the sine of an angle.",
+    "category": "description",
+    "translation": "计算角的正弦。"
+  },
+  {
+    "name": "Compute the tangent of an angle.",
+    "category": "description",
+    "translation": "计算角的正切。"
+  },
+  {
+    "name": "Perform mass addition of a list of numbers",
+    "category": "description",
+    "translation": "对一组数值进行批量累加。"
+  },
+  {
+    "name": "Find the larger of two numbers.",
+    "category": "description",
+    "translation": "求两个数中的较大值。"
+  },
+  {
+    "name": "Solves statistical means and averages for a set of numbers",
+    "category": "description",
+    "translation": "求解一组数值的统计均值和平均值。"
+  },
+  {
+    "name": "Find the lower of two numbers",
+    "category": "description",
+    "translation": "求两个数中的较小值。"
+  },
+  {
+    "name": "Combine non-null items out of several inputs",
+    "category": "description",
+    "translation": "合并多个输入中的非空项。"
+  },
+  {
+    "name": "Cross Reference data from multiple lists",
+    "category": "description",
+    "translation": "对多个列表的数据进行交叉引用。"
+  },
+  {
+    "name": "Dispatch the items in a list into two target lists.",
+    "category": "description",
+    "translation": "将列表中的项分流到两个目标列表。"
+  },
+  {
+    "name": "Insert a collection of items into a list.",
+    "category": "description",
+    "translation": "将一组项插入列表。"
+  },
+  {
+    "name": "Retrieve the index of a certain item in a list.",
+    "category": "description",
+    "translation": "获取某项在列表中的索引。"
+  },
+  {
+    "name": "Retrieve a specific item from a list.",
+    "category": "description",
+    "translation": "从列表中提取指定项。"
+  },
+  {
+    "name": "Measure the length of a list.",
+    "category": "description",
+    "translation": "测量列表长度。"
+  },
+  {
+    "name": "This component is obsolete. It has been replaced with a new ITEM component",
+    "category": "description",
+    "translation": "此组件已弃用，已由新的列表项组件替代。"
+  },
+  {
+    "name": "Grow a collection of lists to the longest length amongst them",
+    "category": "description",
+    "translation": "将一组列表补齐到其中最长列表的长度。"
+  },
+  {
+    "name": "Test a data item for null or invalidity",
+    "category": "description",
+    "translation": "检测数据项是否为空或无效。"
+  },
+  {
+    "name": "Partition a list into sub-lists",
+    "category": "description",
+    "translation": "将列表分段为多个子列表。"
+  },
+  {
+    "name": "Pick and choose from a set of input lists.",
+    "category": "description",
+    "translation": "从一组输入列表中按模式挑选。"
+  },
+  {
+    "name": "Pick and choose from a set of input data.",
+    "category": "description",
+    "translation": "从一组输入数据中按模式挑选。"
+  },
+  {
+    "name": "Replace certain items in a list.",
+    "category": "description",
+    "translation": "替换列表中的某些项。"
+  },
+  {
+    "name": "Replace nulls or invalid data with other data",
+    "category": "description",
+    "translation": "用其他数据替换空值或无效数据。"
+  },
+  {
+    "name": "Reverse the order of a list.",
+    "category": "description",
+    "translation": "反转列表顺序。"
+  },
+  {
+    "name": "Offset all items in a list.",
+    "category": "description",
+    "translation": "将列表中所有项整体偏移。"
+  },
+  {
+    "name": "Shrink a collection of lists to the shortest length amongst them",
+    "category": "description",
+    "translation": "将一组列表截短到其中最短列表的长度。"
+  },
+  {
+    "name": "Sift elements in a list using a repeating index pattern.",
+    "category": "description",
+    "translation": "按重复的索引模式筛分列表元素。"
+  },
+  {
+    "name": "Sort a list of numeric keys.",
+    "category": "description",
+    "translation": "对一组数值键排序。"
+  },
+  {
+    "name": "Split a list into separate parts.",
+    "category": "description",
+    "translation": "将列表拆分为几部分。"
+  },
+  {
+    "name": "Extract a subset from a list.",
+    "category": "description",
+    "translation": "从列表中提取子集。"
+  },
+  {
+    "name": "Weave a set of input streams using a custom pattern.",
+    "category": "description",
+    "translation": "按自定义模式编织一组输入数据流。"
+  },
+  {
+    "name": "Weave a set of input data using a custom pattern.",
+    "category": "description",
+    "translation": "按自定义模式编织一组输入数据。"
+  },
+  {
+    "name": "Create a sequence of textual characters.",
+    "category": "description",
+    "translation": "创建文本字符序列。"
+  },
+  {
+    "name": "Cull (remove) indexed elements from a list.",
+    "category": "description",
+    "translation": "从列表中剔除指定索引的元素。"
+  },
+  {
+    "name": "Cull (remove) every Nth element in a list.",
+    "category": "description",
+    "translation": "从列表中每隔 N 项剔除一个元素。"
+  },
+  {
+    "name": "Cull (remove) elements in a list using a repeating bit mask.",
+    "category": "description",
+    "translation": "按重复的布尔掩码剔除列表元素。"
+  },
+  {
+    "name": "Duplicate data a predefined number of times.",
+    "category": "description",
+    "translation": "将数据复制指定的次数。"
+  },
+  {
+    "name": "Duplicates some data a number of times",
+    "category": "description",
+    "translation": "将某些数据复制若干次。"
+  },
+  {
+    "name": "Creates a Fibonacci sequence.",
+    "category": "description",
+    "translation": "创建斐波那契数列。"
+  },
+  {
+    "name": "Randomly shuffles a list of values.",
+    "category": "description",
+    "translation": "随机打乱一组值的顺序。"
+  },
+  {
+    "name": "Generate a list of pseudo random numbers.",
+    "category": "description",
+    "translation": "生成一组伪随机数。"
+  },
+  {
+    "name": "Randomly remove N items from a list",
+    "category": "description",
+    "translation": "从列表中随机删除 N 项。"
+  },
+  {
+    "name": "Generate random data between extremes.",
+    "category": "description",
+    "translation": "在两个极值之间生成随机数据。"
+  },
+  {
+    "name": "Create a range of numbers.",
+    "category": "description",
+    "translation": "创建一组范围内的数值。"
+  },
+  {
+    "name": "Repeat a pattern until it reaches a certain length.",
+    "category": "description",
+    "translation": "重复某一模式直到达到指定长度。"
+  },
+  {
+    "name": "Generate a sequence of numbers",
+    "category": "description",
+    "translation": "生成一组数值序列。"
+  },
+  {
+    "name": "Create a series of numbers.",
+    "category": "description",
+    "translation": "创建等差数列。"
+  },
+  {
+    "name": "This component is OBSOLETE. It has been replaced",
+    "category": "description",
+    "translation": "此组件已弃用，已被替代。"
+  },
+  {
+    "name": "Duplicate individual items in a list of data",
+    "category": "description",
+    "translation": "复制数据列表中的各个项。"
+  },
+  {
+    "name": "Create the Carthesian product for two sets of identical cardinality.",
+    "category": "description",
+    "translation": "创建两个等势集合的笛卡尔积。"
+  },
+  {
+    "name": "Creates the valid set from a list of items (a valid set only contains distinct elements).",
+    "category": "description",
+    "translation": "由列表项创建有效集合（有效集合只包含互不相同的元素）。"
+  },
+  {
+    "name": "Delete consecutive similar members in a set.",
+    "category": "description",
+    "translation": "删除集合中连续的相似成员。"
+  },
+  {
+    "name": "Test whether two sets are disjoint.",
+    "category": "description",
+    "translation": "检测两个集合是否不相交。"
+  },
+  {
+    "name": "Find the most similar member in a set.",
+    "category": "description",
+    "translation": "查找集合中最相似的成员。"
+  },
+  {
+    "name": "Extract an item from a collection using a key-value match",
+    "category": "description",
+    "translation": "按键值匹配从集合中提取项。"
+  },
+  {
+    "name": "Find the occurences of a specific member in a set.",
+    "category": "description",
+    "translation": "查找特定成员在集合中出现的位置。"
+  },
+  {
+    "name": "Replace members in a set.",
+    "category": "description",
+    "translation": "替换集合中的成员。"
+  },
+  {
+    "name": "Create the difference of two sets (the collection of objects present in A but not in B).",
+    "category": "description",
+    "translation": "求两个集合的差集（在 A 中但不在 B 中的对象）。"
+  },
+  {
+    "name": "Create the symmetric difference of two sets (the collection of objects present in A or B but not both).",
+    "category": "description",
+    "translation": "求两个集合的对称差集（在 A 或 B 中但不同时在两者中的对象）。"
+  },
+  {
+    "name": "Creates the intersection of two sets (the collection of unique objects present in both sets).",
+    "category": "description",
+    "translation": "求两个集合的交集（同时存在于两个集合中的不重复对象）。"
+  },
+  {
+    "name": "Determine majority member presence amongst three sets.",
+    "category": "description",
+    "translation": "确定三个集合中占多数的成员。"
+  },
+  {
+    "name": "Creates the union of two sets (the collection of unique objects present in either set).",
+    "category": "description",
+    "translation": "求两个集合的并集（任一集合中的不重复对象）。"
+  },
+  {
+    "name": "Test two sets for inclusion.",
+    "category": "description",
+    "translation": "检测两个集合的包含关系。"
+  },
+  {
+    "name": "Separate the items in a list with a custom filter.",
+    "category": "description",
+    "translation": "用自定义过滤器分离列表项。"
+  },
+  {
+    "name": "Break text into individual characters",
+    "category": "description",
+    "translation": "将文本拆分为单个字符。"
+  },
+  {
+    "name": "Concatenate two fragments of text",
+    "category": "description",
+    "translation": "连接两段文本。"
+  },
+  {
+    "name": "Concatenate some fragments of text",
+    "category": "description",
+    "translation": "连接多段文本。"
+  },
+  {
+    "name": "Format some text using placeholders and formatting tags",
+    "category": "description",
+    "translation": "使用占位符和格式标记格式化文本。"
+  },
+  {
+    "name": "Format some data using placeholders and formatting tags",
+    "category": "description",
+    "translation": "使用占位符和格式标记格式化数据。"
+  },
+  {
+    "name": "Match a text against a pattern",
+    "category": "description",
+    "translation": "将文本与模式进行匹配。"
+  },
+  {
+    "name": "Replace all occurences of a specific text fragment with another",
+    "category": "description",
+    "translation": "将指定文本片段的所有匹配项替换为另一文本。"
+  },
+  {
+    "name": "Sort a collection of text fragments",
+    "category": "description",
+    "translation": "对一组文本片段排序。"
+  },
+  {
+    "name": "Change the CaSiNg of a piece of text",
+    "category": "description",
+    "translation": "更改文本的大小写。"
+  },
+  {
+    "name": "Compute the Levenshtein distance between two fragments of text.",
+    "category": "description",
+    "translation": "计算两段文本之间的 Levenshtein 编辑距离。"
+  },
+  {
+    "name": "Extract a fragment (subset) of some text",
+    "category": "description",
+    "translation": "提取文本的一个片段（子集）。"
+  },
+  {
+    "name": "Join a collection of text fragments into one",
+    "category": "description",
+    "translation": "将一组文本片段合并为一个。"
+  },
+  {
+    "name": "Get the length (character count) of some text",
+    "category": "description",
+    "translation": "获取文本长度（字符数）。"
+  },
+  {
+    "name": "Create a collection of textual symbols aligned on a surface.",
+    "category": "description",
+    "translation": "创建在曲面上对齐排列的一组文字符号。"
+  },
+  {
+    "name": "Split some text into fragments using separators",
+    "category": "description",
+    "translation": "按分隔符将文本分割为片段。"
+  },
+  {
+    "name": "Remove whitespace characters from the start and end of some text.",
+    "category": "description",
+    "translation": "删除文本首尾的空白字符。"
+  },
+  {
+    "name": "Remove all null and invalid entries from a Data Tree.",
+    "category": "description",
+    "translation": "删除数据树中所有空项和无效项。"
+  },
+  {
+    "name": "Removed all null and invalid items from a data tree.",
+    "category": "description",
+    "translation": "删除数据树中所有空项和无效项。"
+  },
+  {
+    "name": "Construct a data tree branch path.",
+    "category": "description",
+    "translation": "构造数据树分支路径。"
+  },
+  {
+    "name": "Deconstruct a data tree path into individual integers.",
+    "category": "description",
+    "translation": "将数据树路径分解为各个整数。"
+  },
+  {
+    "name": "Flatten and combine a collection of data streams",
+    "category": "description",
+    "translation": "拍平并组合一组数据流。"
+  },
+  {
+    "name": "Extract all the branches from a tree",
+    "category": "description",
+    "translation": "提取树中的所有分支。"
+  },
+  {
+    "name": "Removes all branching information from a data tree.",
+    "category": "description",
+    "translation": "删除数据树的全部分支信息。"
+  },
+  {
+    "name": "Flatten a data tree by removing all branching information.",
+    "category": "description",
+    "translation": "删除全部分支信息以拍平数据树。"
+  },
+  {
+    "name": "Flip a matrix-like data tree by swapping rows and columns.",
+    "category": "description",
+    "translation": "交换行和列，翻转类似矩阵的数据树。"
+  },
+  {
+    "name": "Graft a tree by adding an extra branch for every data item.",
+    "category": "description",
+    "translation": "为每个数据项增加一个分支，对树进行嫁接。"
+  },
+  {
+    "name": "Graft a data tree by adding an extra branch for every item.",
+    "category": "description",
+    "translation": "为每一项增加一个分支，对数据树进行嫁接。"
+  },
+  {
+    "name": "Match one data tree with another.",
+    "category": "description",
+    "translation": "使一棵数据树与另一棵匹配。"
+  },
+  {
+    "name": "Merge two streams into one.",
+    "category": "description",
+    "translation": "将两个数据流合并为一个。"
+  },
+  {
+    "name": "Merge a bunch of data streams",
+    "category": "description",
+    "translation": "合并多个数据流。"
+  },
+  {
+    "name": "Merge three streams into one.",
+    "category": "description",
+    "translation": "将三个数据流合并为一个。"
+  },
+  {
+    "name": "Merge four streams into one.",
+    "category": "description",
+    "translation": "将四个数据流合并为一个。"
+  },
+  {
+    "name": "Merge five streams into one.",
+    "category": "description",
+    "translation": "将五个数据流合并为一个。"
+  },
+  {
+    "name": "Merge six streams into one.",
+    "category": "description",
+    "translation": "将六个数据流合并为一个。"
+  },
+  {
+    "name": "Merge eight streams into one.",
+    "category": "description",
+    "translation": "将八个数据流合并为一个。"
+  },
+  {
+    "name": "Merge ten streams into one.",
+    "category": "description",
+    "translation": "将十个数据流合并为一个。"
+  },
+  {
+    "name": "Merge multiple input streams into one",
+    "category": "description",
+    "translation": "将多个输入流合并为一个。"
+  },
+  {
+    "name": "Test all items in a data tree for null.",
+    "category": "description",
+    "translation": "检测数据树中的所有项是否为空。"
+  },
+  {
+    "name": "Compare a path to a mask pattern",
+    "category": "description",
+    "translation": "将路径与掩码模式进行比较。"
+  },
+  {
+    "name": "Perform lexical operations on data trees.",
+    "category": "description",
+    "translation": "对数据树执行词法规则操作。"
+  },
+  {
+    "name": "Remove small branches from a Data Tree.",
+    "category": "description",
+    "translation": "从数据树中删除小分支。"
+  },
+  {
+    "name": "Retrieve a relative item combo from a data tree",
+    "category": "description",
+    "translation": "从一棵数据树中获取相对项组合。"
+  },
+  {
+    "name": "Retrieve a relative item combo from two data trees",
+    "category": "description",
+    "translation": "从两棵数据树中获取相对项组合。"
+  },
+  {
+    "name": "Find & replace paths in a data tree",
+    "category": "description",
+    "translation": "在数据树中查找并替换路径。"
+  },
+  {
+    "name": "Shift the indices in all data tree paths",
+    "category": "description",
+    "translation": "偏移所有数据树路径中的索引。"
+  },
+  {
+    "name": "Simplify a tree by removing the overlap shared amongst all branches.",
+    "category": "description",
+    "translation": "去除所有分支共有的重叠部分以简化树。"
+  },
+  {
+    "name": "Simplify a data tree by removing the overlap shared amongst all branches.",
+    "category": "description",
+    "translation": "去除所有分支共有的重叠部分以简化数据树。"
+  },
+  {
+    "name": "Split a data tree into two parts using path masks.",
+    "category": "description",
+    "translation": "使用路径掩码将数据树分成两部分。"
+  },
+  {
+    "name": "Filters a collection of input streams",
+    "category": "description",
+    "translation": "对一组输入流进行筛选。"
+  },
+  {
+    "name": "Redirects a stream into specific outputs.",
+    "category": "description",
+    "translation": "将数据流导向指定的输出端。"
+  },
+  {
+    "name": "Retrieve a specific branch from a data tree.",
+    "category": "description",
+    "translation": "从数据树中提取指定分支。"
+  },
+  {
+    "name": "Retrieve a specific item from a data tree.",
+    "category": "description",
+    "translation": "从数据树中提取指定项。"
+  },
+  {
+    "name": "Get some statistics regarding a data tree.",
+    "category": "description",
+    "translation": "获取数据树的统计信息。"
+  },
+  {
+    "name": "Reduce the complexity of a tree by merging the outermost branches.",
+    "category": "description",
+    "translation": "合并最外层分支以降低树的复杂度。"
+  },
+  {
+    "name": "Unflatten a data tree by moving items back into branches.",
+    "category": "description",
+    "translation": "将数据项移回分支，还原数据树。"
+  },
+  {
+    "name": "Solve area properties for breps, meshes and planar closed curves.",
+    "category": "description",
+    "translation": "求解 Brep、网格和平面闭合曲线的面积属性。"
+  },
+  {
+    "name": "Solve area moments for breps, meshes and planar closed curves.",
+    "category": "description",
+    "translation": "求解 Brep、网格和平面闭合曲线的面积矩。"
+  },
+  {
+    "name": "Extract all 8 corners of a box.",
+    "category": "description",
+    "translation": "提取长方体的全部 8 个角点。"
+  },
+  {
+    "name": "Get some properties of a box",
+    "category": "description",
+    "translation": "获取长方体的部分属性。"
+  },
+  {
+    "name": "Solve Brep area properties.",
+    "category": "description",
+    "translation": "求解 Brep 的面积属性。"
+  },
+  {
+    "name": "Solve Brep area moments.",
+    "category": "description",
+    "translation": "求解 Brep 的面积矩。"
+  },
+  {
+    "name": "Find the closest point on a brep",
+    "category": "description",
+    "translation": "查找 Brep 上的最近点。"
+  },
+  {
+    "name": "Extract the edge curves of a brep.",
+    "category": "description",
+    "translation": "提取 Brep 的边缘曲线。"
+  },
+  {
+    "name": "Get and display the topology of a brep.",
+    "category": "description",
+    "translation": "获取并显示 Brep 的拓扑结构。"
+  },
+  {
+    "name": "Solve Brep volume properties.",
+    "category": "description",
+    "translation": "求解 Brep 的体积属性。"
+  },
+  {
+    "name": "Solve Brep volume moments.",
+    "category": "description",
+    "translation": "求解 Brep 的体积矩。"
+  },
+  {
+    "name": "Extract the wireframe curves of a brep.",
+    "category": "description",
+    "translation": "提取 Brep 的线框曲线。"
+  },
+  {
+    "name": "Deconstruct a box into its constituent parts.",
+    "category": "description",
+    "translation": "将长方体分解为各组成部分。"
+  },
+  {
+    "name": "Deconstruct a brep into its constituent parts.",
+    "category": "description",
+    "translation": "将 Brep 分解为各组成部分。"
+  },
+  {
+    "name": "Get the approximate dimensions of a surface",
+    "category": "description",
+    "translation": "获取曲面的近似尺寸。"
+  },
+  {
+    "name": "Evaluate a box in normalised {UVW} space.",
+    "category": "description",
+    "translation": "在归一化的 {UVW} 空间中对长方体求值。"
+  },
+  {
+    "name": "Evaluate local surface properties at a {uv} coordinate.",
+    "category": "description",
+    "translation": "求解曲面在 {uv} 坐标处的局部属性。"
+  },
+  {
+    "name": "Test whether a surface is planar",
+    "category": "description",
+    "translation": "检测曲面是否为平面。"
+  },
+  {
+    "name": "Calculate the principal osculating circles of a surface at a {uv} coordinate.",
+    "category": "description",
+    "translation": "计算曲面在 {uv} 坐标处的主密切圆。"
+  },
+  {
+    "name": "Test whether a point is inside a closed brep",
+    "category": "description",
+    "translation": "检测点是否位于封闭 Brep 内部。"
+  },
+  {
+    "name": "Test whether a point is inside a collection of closed breps",
+    "category": "description",
+    "translation": "检测点是否位于一组封闭 Brep 内部。"
+  },
+  {
+    "name": "Test whether a {uv} coordinate is inside the trimmed portion of a surface",
+    "category": "description",
+    "translation": "检测 {uv} 坐标是否位于曲面的修剪范围内。"
+  },
+  {
+    "name": "Evaluate the principal curvature of a surface at a {uv} coordinate.",
+    "category": "description",
+    "translation": "求解曲面在 {uv} 坐标处的主曲率。"
+  },
+  {
+    "name": "Tests whether a shape is inside a brep",
+    "category": "description",
+    "translation": "检测某个形体是否位于 Brep 内部。"
+  },
+  {
+    "name": "Find the closest point on a surface.",
+    "category": "description",
+    "translation": "查找曲面上的最近点。"
+  },
+  {
+    "name": "Evaluate the surface curvature at a {uv} coordinate.",
+    "category": "description",
+    "translation": "求解曲面在 {uv} 坐标处的曲率。"
+  },
+  {
+    "name": "Compute the inflection curves for a surface",
+    "category": "description",
+    "translation": "计算曲面的拐点曲线。"
+  },
+  {
+    "name": "Get the control-points of a Nurbs Surface",
+    "category": "description",
+    "translation": "获取 NURBS 曲面的控制点。"
+  },
+  {
+    "name": "Solve volume properties for closed breps and meshes.",
+    "category": "description",
+    "translation": "求解封闭 Brep 和网格的体积属性。"
+  },
+  {
+    "name": "Create a surface connecting three or four corner points.",
+    "category": "description",
+    "translation": "连接三个或四个角点创建曲面。"
+  },
+  {
+    "name": "Create planar surfaces from a collection of boundary edge curves.",
+    "category": "description",
+    "translation": "由一组边界边缘曲线创建平面曲面。"
+  },
+  {
+    "name": "Create a loft through curve control points.",
+    "category": "description",
+    "translation": "以曲线控制点创建放样。"
+  },
+  {
+    "name": "Create a surface from two, three or four edge curves.",
+    "category": "description",
+    "translation": "由两条、三条或四条边缘曲线创建曲面。"
+  },
+  {
+    "name": "Extrude points, curves and surfaces along a vector.",
+    "category": "description",
+    "translation": "沿向量挤出点、曲线和曲面。"
+  },
+  {
+    "name": "Extrude curves and surfaces along a curve.",
+    "category": "description",
+    "translation": "沿曲线挤出曲线和曲面。"
+  },
+  {
+    "name": "Extrude a planar polyline at angles",
+    "category": "description",
+    "translation": "按角度挤出平面多段线。"
+  },
+  {
+    "name": "Extrude curves and surfaces along a straight path.",
+    "category": "description",
+    "translation": "沿直线路径挤出曲线和曲面。"
+  },
+  {
+    "name": "Extrude curves and surfaces to a point.",
+    "category": "description",
+    "translation": "将曲线和曲面挤出到一点。"
+  },
+  {
+    "name": "Create a loft fitted through a set of curves.",
+    "category": "description",
+    "translation": "创建拟合通过一组曲线的放样。"
+  },
+  {
+    "name": "Create a fragmented patch from a polyline boundary",
+    "category": "description",
+    "translation": "由多段线边界创建碎面补片。"
+  },
+  {
+    "name": "Create a lofted surface through a set of section curves.",
+    "category": "description",
+    "translation": "通过一组断面曲线创建放样曲面。"
+  },
+  {
+    "name": "Create loft options from atomic inputs",
+    "category": "description",
+    "translation": "由基本输入创建放样选项。"
+  },
+  {
+    "name": "Create a surface from curve networks",
+    "category": "description",
+    "translation": "由曲线网络创建曲面。"
+  },
+  {
+    "name": "Create a patch surface",
+    "category": "description",
+    "translation": "创建嵌面曲面。"
+  },
+  {
+    "name": "Create a pipe surface around a rail curve.",
+    "category": "description",
+    "translation": "沿路径曲线创建圆管曲面。"
+  },
+  {
+    "name": "Create a pipe surface with variable radii around a rail curve.",
+    "category": "description",
+    "translation": "沿路径曲线创建可变半径的圆管曲面。"
+  },
+  {
+    "name": "Create a surface of revolution using a sweep rail.",
+    "category": "description",
+    "translation": "使用扫掠路径创建旋转曲面。"
+  },
+  {
+    "name": "Create a surface of revolution.",
+    "category": "description",
+    "translation": "创建旋转曲面。"
+  },
+  {
+    "name": "Create a surface between two curves.",
+    "category": "description",
+    "translation": "在两条曲线之间创建曲面。"
+  },
+  {
+    "name": "Create a sum surface from two edge curves.",
+    "category": "description",
+    "translation": "由两条边缘曲线创建加总曲面。"
+  },
+  {
+    "name": "Create a nurbs surface from a grid of points.",
+    "category": "description",
+    "translation": "由点阵创建 NURBS 曲面。"
+  },
+  {
+    "name": "Create a sweep surface with one rail curve.",
+    "category": "description",
+    "translation": "使用一条路径曲线创建扫掠曲面。"
+  },
+  {
+    "name": "Create a sweep surface with two rail curves.",
+    "category": "description",
+    "translation": "使用两条路径曲线创建扫掠曲面。"
+  },
+  {
+    "name": "Solve world oriented geometry bounding boxes.",
+    "category": "description",
+    "translation": "求解按世界坐标系定向的几何包围盒。"
+  },
+  {
+    "name": "Solve oriented geometry bounding boxes.",
+    "category": "description",
+    "translation": "求解定向几何包围盒。"
+  },
+  {
+    "name": "Create a box defined by two points.",
+    "category": "description",
+    "translation": "创建由两点定义的长方体。"
+  },
+  {
+    "name": "Create a box defined by a rectangle and a height.",
+    "category": "description",
+    "translation": "创建由矩形和高度定义的长方体。"
+  },
+  {
+    "name": "Create a box centered on a plane.",
+    "category": "description",
+    "translation": "创建以平面为中心的长方体。"
+  },
+  {
+    "name": "Create a conical surface",
+    "category": "description",
+    "translation": "创建圆锥曲面。"
+  },
+  {
+    "name": "This component is obsolete and has been replaced by another Cone component.",
+    "category": "description",
+    "translation": "此组件已弃用，已由另一个圆锥组件替代。"
+  },
+  {
+    "name": "Create a cylindrical surface.",
+    "category": "description",
+    "translation": "创建圆柱曲面。"
+  },
+  {
+    "name": "Create a box defined by a base plane and size domains.",
+    "category": "description",
+    "translation": "创建由基准平面和尺寸区间定义的长方体。"
+  },
+  {
+    "name": "Create a plane surface",
+    "category": "description",
+    "translation": "创建平面曲面。"
+  },
+  {
+    "name": "Fit a rectangular surface through a Box.",
+    "category": "description",
+    "translation": "通过长方体拟合矩形曲面。"
+  },
+  {
+    "name": "Make a rectangular surface that is larger than a given shape.",
+    "category": "description",
+    "translation": "创建大于给定形体的矩形曲面。"
+  },
+  {
+    "name": "Create a spherical brep made from quad nurbs patches.",
+    "category": "description",
+    "translation": "创建由四边形 NURBS 面片组成的球形 Brep。"
+  },
+  {
+    "name": "Create a spherical surface.",
+    "category": "description",
+    "translation": "创建球面。"
+  },
+  {
+    "name": "Create a spherical surface from 4 points.",
+    "category": "description",
+    "translation": "由 4 个点创建球面。"
+  },
+  {
+    "name": "Fit a sphere to a 3D collection of points",
+    "category": "description",
+    "translation": "将球体拟合到一组三维点。"
+  },
+  {
+    "name": "Get the approximation mesh of a SubD.",
+    "category": "description",
+    "translation": "获取 SubD 的近似网格。"
+  },
+  {
+    "name": "Set the sharpness of SubD edges.",
+    "category": "description",
+    "translation": "设置 SubD 边缘的锐度。"
+  },
+  {
+    "name": "Create a subdivision box",
+    "category": "description",
+    "translation": "创建细分长方体。"
+  },
+  {
+    "name": "Extract the control polygon from a SubD.",
+    "category": "description",
+    "translation": "从 SubD 提取控制多边形。"
+  },
+  {
+    "name": "Extract the sharpness of every edge of a SubD.",
+    "category": "description",
+    "translation": "提取 SubD 每条边缘的锐度。"
+  },
+  {
+    "name": "Set the edge tags of a SubD shape.",
+    "category": "description",
+    "translation": "设置 SubD 形体的边缘标记。"
+  },
+  {
+    "name": "Extract all edge data from a SubD.",
+    "category": "description",
+    "translation": "从 SubD 提取全部边缘数据。"
+  },
+  {
+    "name": "Extract all face data from a SubD.",
+    "category": "description",
+    "translation": "从 SubD 提取全部面数据。"
+  },
+  {
+    "name": "Convert a subdivision surface into an equivalent polysurface made from NURBS faces.",
+    "category": "description",
+    "translation": "将细分曲面转换为等效的 NURBS 多重曲面。"
+  },
+  {
+    "name": "Set the vertex tags of a SubD shape.",
+    "category": "description",
+    "translation": "设置 SubD 形体的顶点标记。"
+  },
+  {
+    "name": "Extract all vertex data from a SubD.",
+    "category": "description",
+    "translation": "从 SubD 提取全部顶点数据。"
+  },
+  {
+    "name": "Create a SubD from a control mesh",
+    "category": "description",
+    "translation": "由控制网格创建 SubD。"
+  },
+  {
+    "name": "Join a number of Breps together",
+    "category": "description",
+    "translation": "将多个 Brep 组合在一起。"
+  },
+  {
+    "name": "Cap all planar holes in a Brep.",
+    "category": "description",
+    "translation": "为 Brep 中的所有平面洞口加盖。"
+  },
+  {
+    "name": "Cap as many holes as possible in a Brep.",
+    "category": "description",
+    "translation": "尽可能多地为 Brep 中的洞口加盖。"
+  },
+  {
+    "name": "Select closed edges.",
+    "category": "description",
+    "translation": "选取闭合边缘。"
+  },
+  {
+    "name": "Select concave or convex brep edges.",
+    "category": "description",
+    "translation": "选取 Brep 的凹边或凸边。"
+  },
+  {
+    "name": "Copy UV trim data from one surface to another.",
+    "category": "description",
+    "translation": "将 UV 修剪数据从一个曲面复制到另一个曲面。"
+  },
+  {
+    "name": "Generate a grid of {uv} points on a surface.",
+    "category": "description",
+    "translation": "在曲面上生成 {uv} 点网格。"
+  },
+  {
+    "name": "Select brep edges based on edge direction",
+    "category": "description",
+    "translation": "按边缘方向选取 Brep 边缘。"
+  },
+  {
+    "name": "Select all brep edges that delineate certain faces",
+    "category": "description",
+    "translation": "选取界定特定面的所有 Brep 边缘。"
+  },
+  {
+    "name": "Select brep edges based on length",
+    "category": "description",
+    "translation": "按长度选取 Brep 边缘。"
+  },
+  {
+    "name": "Select brep edges based on linearity",
+    "category": "description",
+    "translation": "按直线度选取 Brep 边缘。"
+  },
+  {
+    "name": "Select brep edges based on point coincidence",
+    "category": "description",
+    "translation": "按点重合情况选取 Brep 边缘。"
+  },
+  {
+    "name": "Fillet some edges of a brep.",
+    "category": "description",
+    "translation": "对 Brep 的部分边缘倒圆角。"
+  },
+  {
+    "name": "Flip the normals of a surface based on local or remote geometry",
+    "category": "description",
+    "translation": "根据局部或远处的几何体翻转曲面法线。"
+  },
+  {
+    "name": "Extract an isoparametric subset of a surface.",
+    "category": "description",
+    "translation": "提取曲面的等参子集。"
+  },
+  {
+    "name": "Contains a collection of lofting options",
+    "category": "description",
+    "translation": "包含一组放样选项。"
+  },
+  {
+    "name": "Merge all adjacent co-planar faces in a brep",
+    "category": "description",
+    "translation": "合并 Brep 中所有相邻的共面面。"
+  },
+  {
+    "name": "Offset a surface by a fixed amount.",
+    "category": "description",
+    "translation": "按固定距离偏移曲面。"
+  },
+  {
+    "name": "Offset a surface by moving the control points.",
+    "category": "description",
+    "translation": "通过移动控制点偏移曲面。"
+  },
+  {
+    "name": "Retrim a surface based on 3D trim data from another surface.",
+    "category": "description",
+    "translation": "基于另一曲面的三维修剪数据重新修剪曲面。"
+  },
+  {
+    "name": "Reverse directions of surface parameterization (U, V, and W)",
+    "category": "description",
+    "translation": "反转曲面参数化方向（U、V 和 W）。"
+  },
+  {
+    "name": "Generate a grid of {uv} frames on a surface",
+    "category": "description",
+    "translation": "在曲面上生成 {uv} 坐标框架网格。"
+  },
+  {
+    "name": "Transpose surface parameterization (swap U and V)",
+    "category": "description",
+    "translation": "转置曲面参数化（交换 U 和 V）。"
+  },
+  {
+    "name": "Remove all trim curves from a surface.",
+    "category": "description",
+    "translation": "移除曲面上的所有修剪曲线。"
+  },
+  {
+    "name": "Transform geometry from one box into another.",
+    "category": "description",
+    "translation": "将几何体从一个长方体变换到另一个长方体。"
+  },
+  {
+    "name": "Camera Obscura (point mirror) transformation.",
+    "category": "description",
+    "translation": "暗箱成像（点镜像）变换。"
+  },
+  {
+    "name": "Orient an object using directional constraints only.",
+    "category": "description",
+    "translation": "仅使用方向约束为对象定向。"
+  },
+  {
+    "name": "Project an object onto a plane.",
+    "category": "description",
+    "translation": "将对象投影到平面上。"
+  },
+  {
+    "name": "Project an object onto a plane along a direction.",
+    "category": "description",
+    "translation": "沿指定方向将对象投影到平面上。"
+  },
+  {
+    "name": "Transform geometry from one rectangle into another.",
+    "category": "description",
+    "translation": "将几何体从一个矩形变换到另一个矩形。"
+  },
+  {
+    "name": "Scale an object uniformly in all directions.",
+    "category": "description",
+    "translation": "在所有方向上等比缩放对象。"
+  },
+  {
+    "name": "Scale an object with non-uniform factors.",
+    "category": "description",
+    "translation": "按非一致比例缩放对象。"
+  },
+  {
+    "name": "Shear an object based on a shearing vector.",
+    "category": "description",
+    "translation": "按剪切向量剪切对象。"
+  },
+  {
+    "name": "Shear an object based on tilt angles.",
+    "category": "description",
+    "translation": "按倾斜角度剪切对象。"
+  },
+  {
+    "name": "Transform geometry from one triangle into another.",
+    "category": "description",
+    "translation": "将几何体从一个三角形变换到另一个三角形。"
+  },
+  {
+    "name": "Create an array of geometry along a curve.",
+    "category": "description",
+    "translation": "沿曲线创建几何体阵列。"
+  },
+  {
+    "name": "Apply a kaleidoscope transformation to an object.",
+    "category": "description",
+    "translation": "对对象应用万花筒变换。"
+  },
+  {
+    "name": "Create a linear array of geometry.",
+    "category": "description",
+    "translation": "创建几何体的线性阵列。"
+  },
+  {
+    "name": "Create a polar array of geometry.",
+    "category": "description",
+    "translation": "创建几何体的环形阵列。"
+  },
+  {
+    "name": "Create a rectangular array of geometry.",
+    "category": "description",
+    "translation": "创建几何体的矩形阵列。"
+  },
+  {
+    "name": "Mirror an object.",
+    "category": "description",
+    "translation": "镜像对象。"
+  },
+  {
+    "name": "Translate (move) an object along a vector.",
+    "category": "description",
+    "translation": "沿向量平移（移动）对象。"
+  },
+  {
+    "name": "Translate (move) an object away from another object.",
+    "category": "description",
+    "translation": "将对象从另一对象处移开。"
+  },
+  {
+    "name": "Translate (move) an object onto a plane.",
+    "category": "description",
+    "translation": "将对象平移（移动）到平面上。"
+  },
+  {
+    "name": "Orient an object. Orientation is sometimes called a 'ChangeBasis tranformation'. It allows for remapping of geometry from one axis-system to another.",
+    "category": "description",
+    "translation": "为对象定向。定向有时称为“基变换”，可将几何体从一个坐标轴系统重新映射到另一个。"
+  },
+  {
+    "name": "Rotate an object in a plane.",
+    "category": "description",
+    "translation": "在平面内旋转对象。"
+  },
+  {
+    "name": "Rotate an object around a center point and an axis vector.",
+    "category": "description",
+    "translation": "绕中心点和轴向量旋转对象。"
+  },
+  {
+    "name": "Rotate an object around an axis.",
+    "category": "description",
+    "translation": "绕轴旋转对象。"
+  },
+  {
+    "name": "This component is obsolete. It has been replaced by another Rotate Axis component",
+    "category": "description",
+    "translation": "此组件已弃用，已由另一个绕轴旋转组件替代。"
+  },
+  {
+    "name": "Rotate an object from one direction to another.",
+    "category": "description",
+    "translation": "将对象从一个方向旋转到另一个方向。"
+  },
+  {
+    "name": "Apply a sanity transformation to f a r - a w a y, tiny or HUGE geometry",
+    "category": "description",
+    "translation": "对极远、极小或极大的几何体应用归整变换。"
+  },
+  {
+    "name": "Deform a shape by bending it",
+    "category": "description",
+    "translation": "通过弯曲使形体变形。"
+  },
+  {
+    "name": "Create a twisted box between two surfaces.",
+    "category": "description",
+    "translation": "在两个曲面之间创建扭曲长方体。"
+  },
+  {
+    "name": "Morph an object into a twisted box.",
+    "category": "description",
+    "translation": "将对象变形到扭曲长方体中。"
+  },
+  {
+    "name": "Re-aligns objects from a base curve to a target curve.",
+    "category": "description",
+    "translation": "将对象从基准曲线重新对齐到目标曲线。"
+  },
+  {
+    "name": "Spirally deforms objects as if they were caught in a whirlpool",
+    "category": "description",
+    "translation": "使对象像卷入漩涡一样螺旋变形。"
+  },
+  {
+    "name": "Map a curve onto a surface via control points.",
+    "category": "description",
+    "translation": "通过控制点将曲线映射到曲面上。"
+  },
+  {
+    "name": "Mirror a point in a curve.",
+    "category": "description",
+    "translation": "以曲线为镜面镜像点。"
+  },
+  {
+    "name": "Mirror a shape in a freeform curve.",
+    "category": "description",
+    "translation": "以自由曲线为镜面镜像形体。"
+  },
+  {
+    "name": "Mirror a point in a surface.",
+    "category": "description",
+    "translation": "以曲面为镜面镜像点。"
+  },
+  {
+    "name": "Mirror geometry in a freeform surface.",
+    "category": "description",
+    "translation": "以自由曲面为镜面镜像几何体。"
+  },
+  {
+    "name": "Deform a shape by moving control-points individually",
+    "category": "description",
+    "translation": "逐个移动控制点使形体变形。"
+  },
+  {
+    "name": "Perform spatial deformation based on custom space syntax.",
+    "category": "description",
+    "translation": "基于自定义空间语法执行空间变形。"
+  },
+  {
+    "name": "Wraps geometry onto a surface.",
+    "category": "description",
+    "translation": "将几何体包裹到曲面上。"
+  },
+  {
+    "name": "Deforms an object from a source surface to a target surface",
+    "category": "description",
+    "translation": "将对象从源曲面变形到目标曲面。"
+  },
+  {
+    "name": "Deforms objects by stretching them along a finite axis.",
+    "category": "description",
+    "translation": "沿有限轴拉伸对象使其变形。"
+  },
+  {
+    "name": "Create a twisted box on a surface patch.",
+    "category": "description",
+    "translation": "在曲面片上创建扭曲长方体。"
+  },
+  {
+    "name": "Morph geometry into surface UVW coordinates",
+    "category": "description",
+    "translation": "将几何体变形到曲面 UVW 坐标中。"
+  },
+  {
+    "name": "Deforms objects toward or away from an axis",
+    "category": "description",
+    "translation": "使对象朝向或远离某轴变形。"
+  },
+  {
+    "name": "Deforms objects by twisting them around an axis.",
+    "category": "description",
+    "translation": "绕轴扭转对象使其变形。"
+  },
+  {
+    "name": "Create a twisted box from corner points.",
+    "category": "description",
+    "translation": "由角点创建扭曲长方体。"
+  },
+  {
+    "name": "Compound two transformations.",
+    "category": "description",
+    "translation": "复合两个变换。"
+  },
+  {
+    "name": "Group a geometry set",
+    "category": "description",
+    "translation": "将几何集合编组。"
+  },
+  {
+    "name": "Invert a transformation.",
+    "category": "description",
+    "translation": "求变换的逆。"
+  },
+  {
+    "name": "Merge two geometry sets",
+    "category": "description",
+    "translation": "合并两个几何集合。"
+  },
+  {
+    "name": "Group a geometry set under a name",
+    "category": "description",
+    "translation": "将几何集合以指定名称编组。"
+  },
+  {
+    "name": "Split a compound transformation into fragments.",
+    "category": "description",
+    "translation": "将复合变换拆分为多个部分。"
+  },
+  {
+    "name": "Split a group",
+    "category": "description",
+    "translation": "拆分编组。"
+  },
+  {
+    "name": "Transform an object.",
+    "category": "description",
+    "translation": "对对象进行变换。"
+  },
+  {
+    "name": "A 4x4 Transformation matrix",
+    "category": "description",
+    "translation": "4x4 变换矩阵。"
+  },
+  {
+    "name": "Ungroup a geometry set",
+    "category": "description",
+    "translation": "将几何集合解组。"
+  },
+  {
+    "name": "Interpolate (blend) between two colours.",
+    "category": "description",
+    "translation": "在两种颜色之间插值（混合）。"
+  },
+  {
+    "name": "Perform colour multiplication.",
+    "category": "description",
+    "translation": "执行颜色相乘。"
+  },
+  {
+    "name": "Perform colour subtraction.",
+    "category": "description",
+    "translation": "执行颜色相减。"
+  },
+  {
+    "name": "Break a field into individual elements",
+    "category": "description",
+    "translation": "将场分解为各个元素。"
+  },
+  {
+    "name": "Display the force directions of a field section",
+    "category": "description",
+    "translation": "显示场截面的力方向。"
+  },
+  {
+    "name": "Evaluate a field at a point",
+    "category": "description",
+    "translation": "求解场在某一点的值。"
+  },
+  {
+    "name": "Compute the field line through a certain point",
+    "category": "description",
+    "translation": "计算经过指定点的场线。"
+  },
+  {
+    "name": "Create a field due to a line charge",
+    "category": "description",
+    "translation": "创建由线电荷产生的场。"
+  },
+  {
+    "name": "Merge a collection of fields into one",
+    "category": "description",
+    "translation": "将多个场合并为一个。"
+  },
+  {
+    "name": "Display the perpendicularity of a field through a section",
+    "category": "description",
+    "translation": "显示场穿过截面的垂直分量。"
+  },
+  {
+    "name": "Create a field due to a point charge",
+    "category": "description",
+    "translation": "创建由点电荷产生的场。"
+  },
+  {
+    "name": "Display the scalar values of a field section",
+    "category": "description",
+    "translation": "显示场截面的标量值。"
+  },
+  {
+    "name": "Create a field due to a spin force",
+    "category": "description",
+    "translation": "创建由旋转力产生的场。"
+  },
+  {
+    "name": "Display the tensor vectors of a field section",
+    "category": "description",
+    "translation": "显示场截面的张量向量。"
+  },
+  {
+    "name": "Create a field due to a vector force",
+    "category": "description",
+    "translation": "创建由向量力产生的场。"
+  },
+  {
+    "name": "Distribution of points on any object",
+    "category": "description",
+    "translation": "在任意对象上分布点。"
+  },
+  {
+    "name": "2D grid with hexagonal cells",
+    "category": "description",
+    "translation": "六边形单元的二维网格。"
+  },
+  {
+    "name": "Populate a 2-Dimensional region with points",
+    "category": "description",
+    "translation": "用点填充二维区域。"
+  },
+  {
+    "name": "Populate generic geometry with points",
+    "category": "description",
+    "translation": "用点填充通用几何体。"
+  },
+  {
+    "name": "2D radial grid",
+    "category": "description",
+    "translation": "二维径向网格。"
+  },
+  {
+    "name": "2D grid with rectangular cells",
+    "category": "description",
+    "translation": "矩形单元的二维网格。"
+  },
+  {
+    "name": "Distribution of points on a sphere",
+    "category": "description",
+    "translation": "在球面上分布点。"
+  },
+  {
+    "name": "2D grid with square cells",
+    "category": "description",
+    "translation": "正方形单元的二维网格。"
+  },
+  {
+    "name": "2D grid with triangular cells",
+    "category": "description",
+    "translation": "三角形单元的二维网格。"
+  },
+  {
+    "name": "Adjust a plane to match a new normal direction",
+    "category": "description",
+    "translation": "调整平面以匹配新的法线方向。"
+  },
+  {
+    "name": "Perform minimal rotation to align a plane with a guide vector",
+    "category": "description",
+    "translation": "以最小旋转使平面对齐引导向量。"
+  },
+  {
+    "name": "Align planes by minimizing their serial rotation.",
+    "category": "description",
+    "translation": "通过最小化相邻平面间的旋转来对齐平面。"
+  },
+  {
+    "name": "Construct a plane from an origin point and {x}, {y} axes.",
+    "category": "description",
+    "translation": "由原点和 {x}、{y} 轴构造平面。"
+  },
+  {
+    "name": "Deconstruct a plane into its component parts.",
+    "category": "description",
+    "translation": "将平面分解为各组成部分。"
+  },
+  {
+    "name": "Flip or swap the axes of a plane",
+    "category": "description",
+    "translation": "翻转或交换平面的坐标轴。"
+  },
+  {
+    "name": "Create a plane from two line segments.",
+    "category": "description",
+    "translation": "由两条线段创建平面。"
+  },
+  {
+    "name": "Create a plane from a line and a point.",
+    "category": "description",
+    "translation": "由一条直线和一个点创建平面。"
+  },
+  {
+    "name": "Create a plane through three points.",
+    "category": "description",
+    "translation": "通过三点创建平面。"
+  },
+  {
+    "name": "Find the closest point on a plane.",
+    "category": "description",
+    "translation": "查找平面上的最近点。"
+  },
+  {
+    "name": "Get the coordinates of a point in a plane axis system.",
+    "category": "description",
+    "translation": "获取点在平面坐标系中的坐标。"
+  },
+  {
+    "name": "Fit a plane through a set of points.",
+    "category": "description",
+    "translation": "通过一组点拟合平面。"
+  },
+  {
+    "name": "Create a plane perpendicular to a vector.",
+    "category": "description",
+    "translation": "创建垂直于向量的平面。"
+  },
+  {
+    "name": "Offset a plane.",
+    "category": "description",
+    "translation": "偏移平面。"
+  },
+  {
+    "name": "Change the origin point of a plane",
+    "category": "description",
+    "translation": "更改平面的原点。"
+  },
+  {
+    "name": "Perform plane rotation around plane z-axis",
+    "category": "description",
+    "translation": "绕平面的 z 轴旋转平面。"
+  },
+  {
+    "name": "World XY plane.",
+    "category": "description",
+    "translation": "世界 XY 平面。"
+  },
+  {
+    "name": "World XZ plane.",
+    "category": "description",
+    "translation": "世界 XZ 平面。"
+  },
+  {
+    "name": "World YZ plane.",
+    "category": "description",
+    "translation": "世界 YZ 平面。"
+  },
+  {
+    "name": "Create a point from barycentric {u,v,w} coordinates",
+    "category": "description",
+    "translation": "由重心坐标 {u,v,w} 创建点。"
+  },
+  {
+    "name": "Find closest point in a point collection.",
+    "category": "description",
+    "translation": "查找点集合中的最近点。"
+  },
+  {
+    "name": "Find closest points in a point collection.",
+    "category": "description",
+    "translation": "查找点集合中的多个最近点。"
+  },
+  {
+    "name": "Construct a point from {xyz} coordinates.",
+    "category": "description",
+    "translation": "由 {xyz} 坐标构造点。"
+  },
+  {
+    "name": "Construct a point from individual coordinates.",
+    "category": "description",
+    "translation": "由各个单独坐标构造点。"
+  },
+  {
+    "name": "Represents a list of point coordinate masks",
+    "category": "description",
+    "translation": "表示一组点坐标掩码。"
+  },
+  {
+    "name": "Cull points that are coincident within tolerance",
+    "category": "description",
+    "translation": "剔除在公差范围内重合的点。"
+  },
+  {
+    "name": "Deconstruct a point into its component parts.",
+    "category": "description",
+    "translation": "将点分解为各组成部分。"
+  },
+  {
+    "name": "Compute Euclidean distance between two point coordinates.",
+    "category": "description",
+    "translation": "计算两个点坐标之间的欧几里得距离。"
+  },
+  {
+    "name": "Generate a hexagonal grid of points.",
+    "category": "description",
+    "translation": "生成六边形点网格。"
+  },
+  {
+    "name": "Generate a rectangular grid.",
+    "category": "description",
+    "translation": "生成矩形网格。"
+  },
+  {
+    "name": "Convert a list of numbers to a list of points",
+    "category": "description",
+    "translation": "将数值列表转换为点列表。"
+  },
+  {
+    "name": "Point Cloud Attributes",
+    "category": "description",
+    "translation": "点云属性。"
+  },
+  {
+    "name": "Find the closest point in a point cloud",
+    "category": "description",
+    "translation": "查找点云中的最近点。"
+  },
+  {
+    "name": "Create a point from cylindrical {angle,radius,elevation} coordinates.",
+    "category": "description",
+    "translation": "由圆柱坐标 {角度,半径,高程} 创建点。"
+  },
+  {
+    "name": "Create groups from nearby points",
+    "category": "description",
+    "translation": "将邻近点分组。"
+  },
+  {
+    "name": "Create a point from plane {u,v,w} coordinates.",
+    "category": "description",
+    "translation": "由平面坐标 {u,v,w} 创建点。"
+  },
+  {
+    "name": "Create a point from polar {phi,theta,offset} coordinates.",
+    "category": "description",
+    "translation": "由极坐标 {phi,theta,偏移} 创建点。"
+  },
+  {
+    "name": "Convert a list of points to a list of numbers",
+    "category": "description",
+    "translation": "将点列表转换为数值列表。"
+  },
+  {
+    "name": "Project a point onto a collection of shapes",
+    "category": "description",
+    "translation": "将点投影到一组形体上。"
+  },
+  {
+    "name": "Pull a point to a variety of geometry.",
+    "category": "description",
+    "translation": "将点拉回到各类几何体上。"
+  },
+  {
+    "name": "Reduce the number of points in a point cloud",
+    "category": "description",
+    "translation": "减少点云中的点数。"
+  },
+  {
+    "name": "Sort points along a curve",
+    "category": "description",
+    "translation": "沿曲线对点排序。"
+  },
+  {
+    "name": "Sort points by Euclidean coordinates (first x, then y, then z)",
+    "category": "description",
+    "translation": "按欧几里得坐标对点排序（先 x，再 y，后 z）。"
+  },
+  {
+    "name": "Convert a 3D point to plane polar coordinates.",
+    "category": "description",
+    "translation": "将三维点转换为平面极坐标。"
+  },
+  {
+    "name": "Perform vector-vector addition.",
+    "category": "description",
+    "translation": "执行向量与向量相加。"
+  },
+  {
+    "name": "Set the amplitude (length) of a vector.",
+    "category": "description",
+    "translation": "设置向量的幅值（长度）。"
+  },
+  {
+    "name": "Compute the angle between two vectors.",
+    "category": "description",
+    "translation": "计算两个向量之间的夹角。"
+  },
+  {
+    "name": "Compute vector cross product.",
+    "category": "description",
+    "translation": "计算向量叉积。"
+  },
+  {
+    "name": "Deconstruct a vector into its component parts.",
+    "category": "description",
+    "translation": "将向量分解为各组成部分。"
+  },
+  {
+    "name": "Perform vector-scalar division.",
+    "category": "description",
+    "translation": "执行向量除以标量。"
+  },
+  {
+    "name": "Compute vector dot product.",
+    "category": "description",
+    "translation": "计算向量点积。"
+  },
+  {
+    "name": "Perform mass addition on a collection of vectors.",
+    "category": "description",
+    "translation": "对一组向量执行批量累加。"
+  },
+  {
+    "name": "Perform vector-scalar multiplication.",
+    "category": "description",
+    "translation": "执行向量与标量相乘。"
+  },
+  {
+    "name": "Reverse a vector (multiply by -1).",
+    "category": "description",
+    "translation": "反转向量（乘以 -1）。"
+  },
+  {
+    "name": "Rotate a vector around an axis.",
+    "category": "description",
+    "translation": "绕轴旋转向量。"
+  },
+  {
+    "name": "Gets the solar incidence vector for a certain time and place",
+    "category": "description",
+    "translation": "获取特定时间和地点的太阳入射向量。"
+  },
+  {
+    "name": "Unitize vector.",
+    "category": "description",
+    "translation": "将向量单位化。"
+  },
+  {
+    "name": "Unit vector parallel to the world {x} axis.",
+    "category": "description",
+    "translation": "与世界 {x} 轴平行的单位向量。"
+  },
+  {
+    "name": "Unit vector parallel to the world {y} axis.",
+    "category": "description",
+    "translation": "与世界 {y} 轴平行的单位向量。"
+  },
+  {
+    "name": "Unit vector parallel to the world {z} axis.",
+    "category": "description",
+    "translation": "与世界 {z} 轴平行的单位向量。"
+  },
+  {
+    "name": "Create a vector between two points.",
+    "category": "description",
+    "translation": "在两点之间创建向量。"
+  },
+  {
+    "name": "Compute the length (amplitude) of a vector.",
+    "category": "description",
+    "translation": "计算向量的长度（幅值）。"
+  },
+  {
+    "name": "Create a vector from {xyz} components.",
+    "category": "description",
+    "translation": "由 {xyz} 分量创建向量。"
+  },
+  {
+    "name": "Example",
+    "category": "description",
+    "translation": "示例"
+  },
+  {
+    "name": "Removes similar points from a list",
+    "category": "description",
+    "translation": "从列表中移除相近的点"
+  },
+  {
+    "name": "Divide each quad into 4 quads, and each triangle into 4 triangles",
+    "category": "description",
+    "translation": "将每个四边形分为 4 个四边形，每个三角形分为 4 个三角形"
+  },
+  {
+    "name": "Draws one line between every pair of points in a list",
+    "category": "description",
+    "translation": "在列表中每一对点之间画一条线"
+  },
+  {
+    "name": "The main component where Goals are combined and applied",
+    "category": "description",
+    "translation": "组合并应用各项目标的主组件"
+  },
+  {
+    "name": "Solver with separate inputs for soft goals, and hard constraint type goals",
+    "category": "description",
+    "translation": "分别输入软目标和硬约束类目标的求解器"
+  },
+  {
+    "name": "Solver with momentum",
+    "category": "description",
+    "translation": "带动量的求解器"
+  },
+  {
+    "name": "Solver which advances only when input refreshed. Useful for making animations",
+    "category": "description",
+    "translation": "仅在输入刷新时前进一步的求解器，适合制作动画"
+  },
+  {
+    "name": "A version of the solver component which keeps all iterations internal, and outputs the final result",
+    "category": "description",
+    "translation": "在内部完成全部迭代、只输出最终结果的求解器组件"
+  },
+  {
+    "name": "Attempt to assign a boolean to each vertex of a mesh such that no connected vertices share the same value",
+    "category": "description",
+    "translation": "尝试给网格每个顶点分配布尔值，使相连顶点的值互不相同"
+  },
+  {
+    "name": "Refine a Mesh, separating outputs by parent face",
+    "category": "description",
+    "translation": "细化网格，并按父级面分组输出"
+  },
+  {
+    "name": "Attempt to assign a boolean to each face of a mesh such that no adjacent faces share the same value",
+    "category": "description",
+    "translation": "尝试给网格每个面分配布尔值，使相邻面的值互不相同"
+  },
+  {
+    "name": "Replace each edge with a new face",
+    "category": "description",
+    "translation": "将每条边替换为一个新面"
+  },
+  {
+    "name": "Show points as round dots",
+    "category": "description",
+    "translation": "将点显示为圆点"
+  },
+  {
+    "name": "Removes similar lines from a list.",
+    "category": "description",
+    "translation": "从列表中移除相近的线。"
+  },
+  {
+    "name": "Offset a conical mesh so that corresponding faces are constant distance apart",
+    "category": "description",
+    "translation": "偏移锥形网格，使对应面之间保持恒定距离"
+  },
+  {
+    "name": "Measure the current angle between two triangles about their common edge",
+    "category": "description",
+    "translation": "测量两个三角形绕公共边的当前夹角"
+  },
+  {
+    "name": "Get the 4 points for each internal edge to use in a Hinge Force",
+    "category": "description",
+    "translation": "获取每条内部边用于铰链力的 4 个点"
+  },
+  {
+    "name": "Combine and Clean a list of meshes, removing unused and duplicate vertices",
+    "category": "description",
+    "translation": "合并并清理网格列表，删除未使用和重复的顶点"
+  },
+  {
+    "name": "Extract corners sharper than some angle",
+    "category": "description",
+    "translation": "提取尖锐程度超过指定角度的角点"
+  },
+  {
+    "name": "Sort the face directions of a mesh",
+    "category": "description",
+    "translation": "整理网格的面方向"
+  },
+  {
+    "name": "Map points from one mesh to another",
+    "category": "description",
+    "translation": "将点从一个网格映射到另一个网格"
+  },
+  {
+    "name": "Rotate the vertex order of each face",
+    "category": "description",
+    "translation": "轮换每个面的顶点顺序"
+  },
+  {
+    "name": "3d Möbius Transformations of any geometry using 4d rotation",
+    "category": "description",
+    "translation": "利用四维旋转对任意几何体做三维莫比乌斯变换"
+  },
+  {
+    "name": "Morph geometry from reference polygons to offset cells of a tri,quad or ngon mesh",
+    "category": "description",
+    "translation": "将几何体从参考多边形变形到三角、四边或多边网格的偏移单元上"
+  },
+  {
+    "name": "Create a branching pipe around a network of lines/curves",
+    "category": "description",
+    "translation": "沿线段/曲线网络创建分叉管体"
+  },
+  {
+    "name": "Sorts the vertices of a mesh into 2 lists according to whether or not they are surrounded by faces",
+    "category": "description",
+    "translation": "按是否被面包围，将网格顶点分为两个列表"
+  },
+  {
+    "name": "Display face planarity as a coloured mesh",
+    "category": "description",
+    "translation": "用彩色网格显示各面的平面度"
+  },
+  {
+    "name": "Directional subdivision, refines quads in one direction only",
+    "category": "description",
+    "translation": "单方向细分，仅沿一个方向细化四边形"
+  },
+  {
+    "name": "Break a polyline into multiple parts based on angle",
+    "category": "description",
+    "translation": "按角度将多段线打断为多段"
+  },
+  {
+    "name": "Divide a mesh into strips",
+    "category": "description",
+    "translation": "将网格分成条带"
+  },
+  {
+    "name": "Combine 2 SubD objects",
+    "category": "description",
+    "translation": "合并两个 SubD 对象"
+  },
+  {
+    "name": "Generate face incircles, circle packing centred on vertices, or incircular dual",
+    "category": "description",
+    "translation": "生成面内切圆、以顶点为心的圆堆积或内心对偶"
+  },
+  {
+    "name": "Unroll a strip of quads",
+    "category": "description",
+    "translation": "展开四边形条带"
+  },
+  {
+    "name": "Returns the positions of the vertices connected the given vertex by an edge",
+    "category": "description",
+    "translation": "返回与指定顶点以边相连的各顶点位置"
+  },
+  {
+    "name": "Separate the edges of a mesh into 2 lists according to Warp and Weft direction",
+    "category": "description",
+    "translation": "按经向和纬向将网格的边分为两个列表"
+  },
+  {
+    "name": "Isotropically remesh a Brep or Mesh",
+    "category": "description",
+    "translation": "对 Brep 或网格做各向同性重划分"
+  },
+  {
+    "name": "Simple Target Length",
+    "category": "description",
+    "translation": "简单目标边长"
+  },
+  {
+    "name": "Convert a Brep or Mesh into a mesh of near equilateral triangles",
+    "category": "description",
+    "translation": "将 Brep 或网格转换为近似等边三角形组成的网格"
+  },
+  {
+    "name": "Align faces of a pair of rigid bodies",
+    "category": "description",
+    "translation": "对齐两个刚体的面"
+  },
+  {
+    "name": "Anchor",
+    "category": "description",
+    "translation": "固定点"
+  },
+  {
+    "name": "Fix a point only along chosen world axes. If you need to reset the initial position, disconnect then reconnect the Point input.",
+    "category": "description",
+    "translation": "仅沿所选世界坐标轴固定点。如需重置初始位置，请断开点输入再重新连接。"
+  },
+  {
+    "name": "Angle",
+    "category": "description",
+    "translation": "角度目标"
+  },
+  {
+    "name": "Snap the angle between 2 lines to the closest whole number multiple of a given value",
+    "category": "description",
+    "translation": "将两线夹角吸附到给定值最近的整数倍"
+  },
+  {
+    "name": "Beam resisting bending and torsion",
+    "category": "description",
+    "translation": "抗弯抗扭的梁"
+  },
+  {
+    "name": "Causes an explosion after a given number of iterations",
+    "category": "description",
+    "translation": "在指定迭代次数后引发爆炸"
+  },
+  {
+    "name": "Keep an angle between 2 lines within a given range",
+    "category": "description",
+    "translation": "将两线夹角保持在给定范围内"
+  },
+  {
+    "name": "Keep length within given bounds",
+    "category": "description",
+    "translation": "将长度保持在给定范围内"
+  },
+  {
+    "name": "CoCircular",
+    "category": "description",
+    "translation": "共圆约束"
+  },
+  {
+    "name": "Equivalent to a zero length constraint between a pair of points",
+    "category": "description",
+    "translation": "相当于两点间长度为零的约束"
+  },
+  {
+    "name": "CoLinear",
+    "category": "description",
+    "translation": "共线约束"
+  },
+  {
+    "name": "Collisions between closed polygons in a given plane",
+    "category": "description",
+    "translation": "给定平面内封闭多边形之间的碰撞"
+  },
+  {
+    "name": "Collisions between thickened line segments and spheres",
+    "category": "description",
+    "translation": "加粗线段与球体之间的碰撞"
+  },
+  {
+    "name": "Align axes of a pair of rigid bodies",
+    "category": "description",
+    "translation": "对齐两个刚体的轴"
+  },
+  {
+    "name": "Adjust a quad mesh to make vertices conical - so the mesh has a face-face offset (See the paper 'The focal geometry of circular and conical meshes' for details). Use together with Planarize",
+    "category": "description",
+    "translation": "调整四边网格使顶点呈锥形，从而具备面面偏移（详见论文 The focal geometry of circular and conical meshes）。与 Planarize 一起使用"
+  },
+  {
+    "name": "An element which adapts its stiffness to maintain a constant force",
+    "category": "description",
+    "translation": "自动调整刚度以保持恒定力的单元"
+  },
+  {
+    "name": "CoPlanar",
+    "category": "description",
+    "translation": "共面约束"
+  },
+  {
+    "name": "CoSpherical",
+    "category": "description",
+    "translation": "共球约束"
+  },
+  {
+    "name": "Keep a set of points outside or inside a given 2d curve",
+    "category": "description",
+    "translation": "使一组点保持在给定二维曲线外部或内部"
+  },
+  {
+    "name": "Collisions between closed curves in a given plane",
+    "category": "description",
+    "translation": "给定平面内封闭曲线之间的碰撞"
+  },
+  {
+    "name": "Make a quadrilateral have a circumscribed circle",
+    "category": "description",
+    "translation": "使四边形具有外接圆"
+  },
+  {
+    "name": "Turn a triangular mesh into developable patches with creases. Based on the paper 'Developability of Triangle Meshes' by Stein, Grinspun & Crane",
+    "category": "description",
+    "translation": "将三角网格变为带折痕的可展面片。基于 Stein、Grinspun 和 Crane 的论文 Developability of Triangle Meshes"
+  },
+  {
+    "name": "Align a line segment with a given vector, or if none supplied, the closest of the World XYZ vectors",
+    "category": "description",
+    "translation": "将线段对齐到给定向量；未提供时对齐到最接近的世界 XYZ 向量"
+  },
+  {
+    "name": "A load in the negative Z direction, which updates its magnitude according to the length of the line",
+    "category": "description",
+    "translation": "沿负 Z 方向的荷载，大小随线长更新"
+  },
+  {
+    "name": "Set the edge lengths of a mesh",
+    "category": "description",
+    "translation": "设置网格的边长"
+  },
+  {
+    "name": "Equalize angles between multiple pairs of lines",
+    "category": "description",
+    "translation": "使多对线段之间的夹角相等"
+  },
+  {
+    "name": "EqualLength",
+    "category": "description",
+    "translation": "等长约束"
+  },
+  {
+    "name": "Floor",
+    "category": "description",
+    "translation": "地面约束"
+  },
+  {
+    "name": "Floor with static friction",
+    "category": "description",
+    "translation": "带静摩擦的地面"
+  },
+  {
+    "name": "Maintain curvature continuity between 2 nurbs curves",
+    "category": "description",
+    "translation": "保持两条 NURBS 曲线之间的曲率连续"
+  },
+  {
+    "name": "Show",
+    "category": "description",
+    "translation": "显示目标"
+  },
+  {
+    "name": "This lets you drag particles in Rhino. Hold Alt key and drag with LMB, or toggle anchors with LMB+RMB",
+    "category": "description",
+    "translation": "可在 Rhino 中拖动粒子。按住 Alt 键用左键拖动，或用左键+右键切换锚点"
+  },
+  {
+    "name": "This lets you drag particles in Rhino. Hold Left Ctrl and drag with LMB, or toggle anchors with LMB+RMB",
+    "category": "description",
+    "translation": "可在 Rhino 中拖动粒子。按住左 Ctrl 键用左键拖动，或用左键+右键切换锚点"
+  },
+  {
+    "name": "This lets you drag Kangaroo particles in Rhino viewports",
+    "category": "description",
+    "translation": "可在 Rhino 视口中拖动袋鼠粒子"
+  },
+  {
+    "name": "Make a quad mesh S-Isothermic, as described in the paper 'Quasiisothermic Mesh Layout' by Sechelmann, Rörig & Bobenko",
+    "category": "description",
+    "translation": "使四边网格成为 S-等温网格，见 Sechelmann、Rörig 和 Bobenko 的论文 Quasiisothermic Mesh Layout"
+  },
+  {
+    "name": "Maintain a fixed ratio between the lengths of a pair of lines",
+    "category": "description",
+    "translation": "保持两条线长度的固定比例"
+  },
+  {
+    "name": "For generating minimal and CMC (zero and constant mean curvature respectively) meshes which adapt their connectivity during relaxation to maintain triangle quality",
+    "category": "description",
+    "translation": "生成极小曲面和常平均曲率网格，松弛过程中自适应调整连接关系以保持三角形质量"
+  },
+  {
+    "name": "To stop the sides of a hinge passing through each other",
+    "category": "description",
+    "translation": "阻止铰链两侧互相穿过"
+  },
+  {
+    "name": "Circle packing with sizes from image colours",
+    "category": "description",
+    "translation": "按图像颜色决定尺寸的圆堆积"
+  },
+  {
+    "name": "Snap length to whole number multiples of a given number",
+    "category": "description",
+    "translation": "将长度吸附到给定数值的整数倍"
+  },
+  {
+    "name": "Snap points together according to proximity",
+    "category": "description",
+    "translation": "按邻近程度将点吸附在一起"
+  },
+  {
+    "name": "Keep a point on a given Curve",
+    "category": "description",
+    "translation": "将点保持在给定曲线上"
+  },
+  {
+    "name": "Keep a point on a given Mesh",
+    "category": "description",
+    "translation": "将点保持在给定网格上"
+  },
+  {
+    "name": "Keep a point on a given plane",
+    "category": "description",
+    "translation": "将点保持在给定平面上"
+  },
+  {
+    "name": "Planarize",
+    "category": "description",
+    "translation": "平面化约束"
+  },
+  {
+    "name": "Hinge",
+    "category": "description",
+    "translation": "铰链约束"
+  },
+  {
+    "name": "PlasticAnchor",
+    "category": "description",
+    "translation": "塑性锚点"
+  },
+  {
+    "name": "Like Hinge, except folding beyond the plastic/elastic threshold will alter the rest angle",
+    "category": "description",
+    "translation": "与铰链类似，但折叠超过塑性/弹性阈值后会改变静止角度"
+  },
+  {
+    "name": "This tries to preserve the length of the line elastically, until it is deformed beyond the limit, then its rest length gets changed",
+    "category": "description",
+    "translation": "弹性地保持线长，变形超过限值后改变其静止长度"
+  },
+  {
+    "name": "PolygonArea",
+    "category": "description",
+    "translation": "多边形面积目标"
+  },
+  {
+    "name": "A force normal to each triangle, and proportional to its area",
+    "category": "description",
+    "translation": "垂直于每个三角形、大小与其面积成正比的力"
+  },
+  {
+    "name": "RigidBody",
+    "category": "description",
+    "translation": "刚体目标"
+  },
+  {
+    "name": "A set of points which maintain their relative positions",
+    "category": "description",
+    "translation": "保持彼此相对位置的一组点"
+  },
+  {
+    "name": "Bending and stretching resistant rod",
+    "category": "description",
+    "translation": "抗弯抗拉伸的杆"
+  },
+  {
+    "name": "Smooth",
+    "category": "description",
+    "translation": "光顺目标"
+  },
+  {
+    "name": "Area minimizing triangle, for generating zero mean curvature meshes",
+    "category": "description",
+    "translation": "面积最小化三角形，用于生成零平均曲率网格"
+  },
+  {
+    "name": "For generating zero mean curvature meshes",
+    "category": "description",
+    "translation": "用于生成零平均曲率网格"
+  },
+  {
+    "name": "Collisions between a collection of deformable meshes",
+    "category": "description",
+    "translation": "一组可变形网格之间的碰撞"
+  },
+  {
+    "name": "Collision between a pair of rigid bodies",
+    "category": "description",
+    "translation": "两个刚体之间的碰撞"
+  },
+  {
+    "name": "Collision between a plane and a solid",
+    "category": "description",
+    "translation": "平面与实体之间的碰撞"
+  },
+  {
+    "name": "Keep a set of points outside or inside a given Mesh",
+    "category": "description",
+    "translation": "使一组点保持在给定网格外部或内部"
+  },
+  {
+    "name": "Collisions between large numbers of equal sized spheres",
+    "category": "description",
+    "translation": "大量等大球体之间的碰撞"
+  },
+  {
+    "name": "Length(Line)",
+    "category": "description",
+    "translation": "线段长度目标"
+  },
+  {
+    "name": "Length(Pts)",
+    "category": "description",
+    "translation": "两点长度目标"
+  },
+  {
+    "name": "Set support conditions for a beam end or rigid body",
+    "category": "description",
+    "translation": "设置梁端或刚体的支承条件"
+  },
+  {
+    "name": "Smooth a mesh only in the local tangent planes. Used in conjunction with SoapFilm",
+    "category": "description",
+    "translation": "仅在局部切平面内光顺网格。与 SoapFilm 配合使用"
+  },
+  {
+    "name": "TangentIncircles",
+    "category": "description",
+    "translation": "内切圆相切约束"
+  },
+  {
+    "name": "Keep a given transformation between 2 points",
+    "category": "description",
+    "translation": "保持两点之间的给定变换关系"
+  },
+  {
+    "name": "Load",
+    "category": "description",
+    "translation": "施加荷载"
+  },
+  {
+    "name": "Apply equal vertical loads to all vertices of a mesh",
+    "category": "description",
+    "translation": "给网格所有顶点施加相等的竖向荷载"
+  },
+  {
+    "name": "Set the total volume of a mesh",
+    "category": "description",
+    "translation": "设置网格的总体积"
+  },
+  {
+    "name": "Wind",
+    "category": "description",
+    "translation": "风荷载目标"
+  },
+  {
+    "name": "Display a 2.5D fitness landscape",
+    "category": "description",
+    "translation": "显示 2.5D 适应度地形"
+  },
+  {
+    "name": "Contains a collection of genes (i.e. variables)",
+    "category": "description",
+    "translation": "包含一组基因（即变量）"
+  },
+  {
+    "name": "Interface with Galapagos evolutionary solver",
+    "category": "description",
+    "translation": "Galapagos 进化求解器接口"
+  },
+  {
+    "name": "A set of mutable numerics",
+    "category": "description",
+    "translation": "一组可变数值"
+  },
+  {
+    "name": "GhPython provides a Python script component",
+    "category": "description",
+    "translation": "GhPython 提供 Python 脚本组件"
   }
 ]

@@ -1,0 +1,7812 @@
+[
+  {
+    "name": "Unitize all vectors in this parameter",
+    "category": "ui",
+    "translation": "将此参数中的所有向量单位化"
+  },
+  {
+    "name": "The Invariant Culture is based on English but has no specific location.",
+    "category": "ui",
+    "translation": "固定区域性基于英语，但不对应任何具体地区。"
+  },
+  {
+    "name": "The Default Culture of Rhino and Grasshopper is US-English.",
+    "category": "ui",
+    "translation": "Rhino 和 Grasshopper 的默认区域性为美国英语。"
+  },
+  {
+    "name": "By Linguistic Family",
+    "category": "ui",
+    "translation": "按语系"
+  },
+  {
+    "name": "Germanic",
+    "category": "ui",
+    "translation": "日耳曼语族"
+  },
+  {
+    "name": "Romance",
+    "category": "ui",
+    "translation": "罗曼语族"
+  },
+  {
+    "name": "Slavic",
+    "category": "ui",
+    "translation": "斯拉夫语族"
+  },
+  {
+    "name": "Indo-Aryan",
+    "category": "ui",
+    "translation": "印度-雅利安语支"
+  },
+  {
+    "name": "Central Indic",
+    "category": "ui",
+    "translation": "中部印度语支"
+  },
+  {
+    "name": "Iranian",
+    "category": "ui",
+    "translation": "伊朗语支"
+  },
+  {
+    "name": "Armenian",
+    "category": "ui",
+    "translation": "亚美尼亚语族"
+  },
+  {
+    "name": "Celtic",
+    "category": "ui",
+    "translation": "凯尔特语族"
+  },
+  {
+    "name": "Albanian",
+    "category": "ui",
+    "translation": "阿尔巴尼亚语族"
+  },
+  {
+    "name": "Hellenic",
+    "category": "ui",
+    "translation": "希腊语族"
+  },
+  {
+    "name": "Baltic",
+    "category": "ui",
+    "translation": "波罗的语族"
+  },
+  {
+    "name": "Semitic",
+    "category": "ui",
+    "translation": "闪米特语族"
+  },
+  {
+    "name": "Fenno-Ugric",
+    "category": "ui",
+    "translation": "芬兰-乌戈尔语族"
+  },
+  {
+    "name": "Turkic",
+    "category": "ui",
+    "translation": "突厥语族"
+  },
+  {
+    "name": "Sino-Tibetan",
+    "category": "ui",
+    "translation": "汉藏语系"
+  },
+  {
+    "name": "Japonic",
+    "category": "ui",
+    "translation": "日本语系"
+  },
+  {
+    "name": "Koreanic",
+    "category": "ui",
+    "translation": "朝鲜语系"
+  },
+  {
+    "name": "Malayo-Polynesian",
+    "category": "ui",
+    "translation": "马来-波利尼西亚语族"
+  },
+  {
+    "name": "Dravidian",
+    "category": "ui",
+    "translation": "达罗毗荼语系"
+  },
+  {
+    "name": "Niger-Congo",
+    "category": "ui",
+    "translation": "尼日尔-刚果语系"
+  },
+  {
+    "name": "Basque",
+    "category": "ui",
+    "translation": "巴斯克语"
+  },
+  {
+    "name": "Afro-Asiatic",
+    "category": "ui",
+    "translation": "亚非语系"
+  },
+  {
+    "name": "Kartvelian",
+    "category": "ui",
+    "translation": "南高加索语系"
+  },
+  {
+    "name": "Mongolic",
+    "category": "ui",
+    "translation": "蒙古语系"
+  },
+  {
+    "name": "Tai-Kadai",
+    "category": "ui",
+    "translation": "壮侗语系"
+  },
+  {
+    "name": "Vietic",
+    "category": "ui",
+    "translation": "越语支"
+  },
+  {
+    "name": "Khmer",
+    "category": "ui",
+    "translation": "高棉语"
+  },
+  {
+    "name": "Eskimo-Aleut",
+    "category": "ui",
+    "translation": "爱斯基摩-阿留申语系"
+  },
+  {
+    "name": "Iroquoian",
+    "category": "ui",
+    "translation": "易洛魁语系"
+  },
+  {
+    "name": "Mayan",
+    "category": "ui",
+    "translation": "玛雅语系"
+  },
+  {
+    "name": "Quechua",
+    "category": "ui",
+    "translation": "克丘亚语"
+  },
+  {
+    "name": "Arauconian",
+    "category": "ui",
+    "translation": "阿劳坎语"
+  },
+  {
+    "name": "French Group",
+    "category": "ui",
+    "translation": "法语组"
+  },
+  {
+    "name": "Spanish Group",
+    "category": "ui",
+    "translation": "西班牙语组"
+  },
+  {
+    "name": "English Group",
+    "category": "ui",
+    "translation": "英语组"
+  },
+  {
+    "name": "Arabic Group",
+    "category": "ui",
+    "translation": "阿拉伯语组"
+  },
+  {
+    "name": "By Geographic Location",
+    "category": "ui",
+    "translation": "按地理位置"
+  },
+  {
+    "name": "Africa",
+    "category": "ui",
+    "translation": "非洲"
+  },
+  {
+    "name": "Asia",
+    "category": "ui",
+    "translation": "亚洲"
+  },
+  {
+    "name": "Indian Subcontinent",
+    "category": "ui",
+    "translation": "南亚次大陆"
+  },
+  {
+    "name": "Middle East",
+    "category": "ui",
+    "translation": "中东"
+  },
+  {
+    "name": "Far East",
+    "category": "ui",
+    "translation": "远东"
+  },
+  {
+    "name": "Australia",
+    "category": "ui",
+    "translation": "澳大利亚"
+  },
+  {
+    "name": "Europe",
+    "category": "ui",
+    "translation": "欧洲"
+  },
+  {
+    "name": "Eastern",
+    "category": "ui",
+    "translation": "东部"
+  },
+  {
+    "name": "Northern",
+    "category": "ui",
+    "translation": "北部"
+  },
+  {
+    "name": "Southern",
+    "category": "ui",
+    "translation": "南部"
+  },
+  {
+    "name": "Western",
+    "category": "ui",
+    "translation": "西部"
+  },
+  {
+    "name": "North America",
+    "category": "ui",
+    "translation": "北美洲"
+  },
+  {
+    "name": "South America",
+    "category": "ui",
+    "translation": "南美洲"
+  },
+  {
+    "name": "When checked, this parameter triggers an update when the file(s) on the disk change.",
+    "category": "ui",
+    "translation": "勾选后，磁盘上的文件发生变化时此参数会触发更新。"
+  },
+  {
+    "name": "Type hint",
+    "category": "ui",
+    "translation": "类型提示"
+  },
+  {
+    "name": "Wire Display",
+    "category": "ui",
+    "translation": "连线显示"
+  },
+  {
+    "name": "Go to…",
+    "category": "ui",
+    "translation": "转到"
+  },
+  {
+    "name": "Further remarks not shown...",
+    "category": "ui",
+    "translation": "更多备注未显示"
+  },
+  {
+    "name": "Click to copy remark text to clipboard.",
+    "category": "ui",
+    "translation": "单击将备注文字复制到剪贴板。"
+  },
+  {
+    "name": "Further warnings not shown...",
+    "category": "ui",
+    "translation": "更多警告未显示"
+  },
+  {
+    "name": "Click to copy warning text to clipboard.",
+    "category": "ui",
+    "translation": "单击将警告文字复制到剪贴板。"
+  },
+  {
+    "name": "Further errors not shown...",
+    "category": "ui",
+    "translation": "更多错误未显示"
+  },
+  {
+    "name": "Click to copy error text to clipboard.",
+    "category": "ui",
+    "translation": "单击将错误文字复制到剪贴板。"
+  },
+  {
+    "name": "Bars",
+    "category": "ui",
+    "translation": "条形"
+  },
+  {
+    "name": "Colour",
+    "category": "ui",
+    "translation": "颜色"
+  },
+  {
+    "name": "Normal state",
+    "category": "ui",
+    "translation": "常态"
+  },
+  {
+    "name": "Pressed state",
+    "category": "ui",
+    "translation": "按下状态"
+  },
+  {
+    "name": "Represents the value of the button in the unpressed state",
+    "category": "ui",
+    "translation": "按钮未按下时代表的值"
+  },
+  {
+    "name": "Represents the value of the button in the depressed state",
+    "category": "ui",
+    "translation": "按钮按下时代表的值"
+  },
+  {
+    "name": "Open the cluster as a document",
+    "category": "ui",
+    "translation": "将电池组作为文档打开"
+  },
+  {
+    "name": "Modify the properties of this cluster",
+    "category": "ui",
+    "translation": "修改此电池组的属性"
+  },
+  {
+    "name": "Protect this cluster with a password",
+    "category": "ui",
+    "translation": "用密码保护此电池组"
+  },
+  {
+    "name": "Change the password of this cluster",
+    "category": "ui",
+    "translation": "修改此电池组的密码"
+  },
+  {
+    "name": "Explode the cluster and re-insert the contents back into the document",
+    "category": "ui",
+    "translation": "分解电池组并将内容重新插入文档"
+  },
+  {
+    "name": "Draw preview of components inside this cluster",
+    "category": "ui",
+    "translation": "绘制此电池组内部组件的预览"
+  },
+  {
+    "name": "This cluster is not entangled with any other clusters.",
+    "category": "ui",
+    "translation": "此电池组未与其他电池组关联。"
+  },
+  {
+    "name": "Create a new *.ghcluster file based on this cluster.",
+    "category": "ui",
+    "translation": "基于此电池组创建新的 *.ghcluster 文件。"
+  },
+  {
+    "name": "Update",
+    "category": "ui",
+    "translation": "更新"
+  },
+  {
+    "name": "This cluster is already up to date.",
+    "category": "ui",
+    "translation": "此电池组已是最新。"
+  },
+  {
+    "name": "Update the cluster to the most recent version of the referenced file.",
+    "category": "ui",
+    "translation": "将电池组更新为所引用文件的最新版本。"
+  },
+  {
+    "name": "This cluster is not referenced and therefore cannot be updated.",
+    "category": "ui",
+    "translation": "此电池组未引用外部文件，无法更新。"
+  },
+  {
+    "name": "Dereference this cluster from the target file and make it local.",
+    "category": "ui",
+    "translation": "解除此电池组与目标文件的引用，转为本地。"
+  },
+  {
+    "name": "Accept",
+    "category": "ui",
+    "translation": "接受"
+  },
+  {
+    "name": "A single continuous range of colours.",
+    "category": "ui",
+    "translation": "一段连续的颜色范围。"
+  },
+  {
+    "name": "Two separate colour ranges.",
+    "category": "ui",
+    "translation": "两段独立的颜色范围。"
+  },
+  {
+    "name": "Three separate colour ranges.",
+    "category": "ui",
+    "translation": "三段独立的颜色范围。"
+  },
+  {
+    "name": "Four separate colour ranges.",
+    "category": "ui",
+    "translation": "四段独立的颜色范围。"
+  },
+  {
+    "name": "Two complementary colour ranges.",
+    "category": "ui",
+    "translation": "两段互补的颜色范围。"
+  },
+  {
+    "name": "Three distributed colour ranges.",
+    "category": "ui",
+    "translation": "三段均匀分布的颜色范围。"
+  },
+  {
+    "name": "Four distributed colour ranges.",
+    "category": "ui",
+    "translation": "四段均匀分布的颜色范围。"
+  },
+  {
+    "name": "Record Limit",
+    "category": "ui",
+    "translation": "记录上限"
+  },
+  {
+    "name": "Enable full path layer filters, which allows for sub-layer specification.",
+    "category": "ui",
+    "translation": "启用完整路径图层过滤，可指定子图层。"
+  },
+  {
+    "name": "Layer Filter",
+    "category": "ui",
+    "translation": "图层过滤器"
+  },
+  {
+    "name": "Name Filter",
+    "category": "ui",
+    "translation": "名称过滤器"
+  },
+  {
+    "name": "Push the geometry inside this object into the Rhino document",
+    "category": "ui",
+    "translation": "将此对象内的几何体推送到 Rhino 文档"
+  },
+  {
+    "name": "Pull all relevant geometry from the Rhino document",
+    "category": "ui",
+    "translation": "从 Rhino 文档拉取所有相关几何体"
+  },
+  {
+    "name": "Delete all objects in the Rhino document that are linked with this cache",
+    "category": "ui",
+    "translation": "删除 Rhino 文档中与此缓存关联的所有对象"
+  },
+  {
+    "name": "Graph types",
+    "category": "ui",
+    "translation": "图表类型"
+  },
+  {
+    "name": "Add all selected objects to this group",
+    "category": "ui",
+    "translation": "将所有选中对象添加到此群组"
+  },
+  {
+    "name": "Remove all selected objects from this group",
+    "category": "ui",
+    "translation": "从此群组移除所有选中对象"
+  },
+  {
+    "name": "Filter",
+    "category": "ui",
+    "translation": "过滤"
+  },
+  {
+    "name": "Selects whatever path occurs first in the data tree",
+    "category": "ui",
+    "translation": "选择数据树中最先出现的路径"
+  },
+  {
+    "name": "Simplify",
+    "category": "ui",
+    "translation": "简化"
+  },
+  {
+    "name": "Slider type",
+    "category": "ui",
+    "translation": "滑块类型"
+  },
+  {
+    "name": "Expression",
+    "category": "ui",
+    "translation": "表达式"
+  },
+  {
+    "name": "Values",
+    "category": "ui",
+    "translation": "数值"
+  },
+  {
+    "name": "Open the mapping editor",
+    "category": "ui",
+    "translation": "打开映射编辑器"
+  },
+  {
+    "name": "Create a mapping which doesn't change the tree",
+    "category": "ui",
+    "translation": "创建不改变树结构的映射"
+  },
+  {
+    "name": "Create a mapping which flattens the entire tree",
+    "category": "ui",
+    "translation": "创建拍平整棵树的映射"
+  },
+  {
+    "name": "Create a mapping which grafts all the items in the tree",
+    "category": "ui",
+    "translation": "创建将树中所有项成簇的映射"
+  },
+  {
+    "name": "Create a mapping which trims the last elements in all paths",
+    "category": "ui",
+    "translation": "创建修剪所有路径末位的映射"
+  },
+  {
+    "name": "Create a mapping which reverses the item order in all branches",
+    "category": "ui",
+    "translation": "创建反转所有分支中项顺序的映射"
+  },
+  {
+    "name": "Create a mapping which renumbers all branches",
+    "category": "ui",
+    "translation": "创建对所有分支重新编号的映射"
+  },
+  {
+    "name": "Adjust Defaults",
+    "category": "ui",
+    "translation": "调整默认值"
+  },
+  {
+    "name": "Make the background colour of this panel the default for all future panels.",
+    "category": "ui",
+    "translation": "将此面板的背景色设为以后所有面板的默认值。"
+  },
+  {
+    "name": "Make the font settings of this panel the default for all standard panels.",
+    "category": "ui",
+    "translation": "将此面板的字体设置设为所有标准面板的默认值。"
+  },
+  {
+    "name": "Assign the font in this panel to all other panels in the same document.",
+    "category": "ui",
+    "translation": "将此面板的字体应用到同一文档中的所有其他面板。"
+  },
+  {
+    "name": "Font Settings",
+    "category": "ui",
+    "translation": "字体设置"
+  },
+  {
+    "name": "Interval",
+    "category": "ui",
+    "translation": "间隔"
+  },
+  {
+    "name": "Specify the delay between cyclic updates.",
+    "category": "ui",
+    "translation": "指定循环更新之间的延迟。"
+  },
+  {
+    "name": "Updates can only be triggered manually.",
+    "category": "ui",
+    "translation": "只能手动触发更新。"
+  },
+  {
+    "name": "Specify a custom interval in milliseconds.",
+    "category": "ui",
+    "translation": "指定自定义间隔（毫秒）。"
+  },
+  {
+    "name": "Period",
+    "category": "ui",
+    "translation": "周期"
+  },
+  {
+    "name": "Domain",
+    "category": "ui",
+    "translation": "区间"
+  },
+  {
+    "name": "Graph Colour",
+    "category": "ui",
+    "translation": "图表颜色"
+  },
+  {
+    "name": "Viewport Filter",
+    "category": "ui",
+    "translation": "视口过滤器"
+  },
+  {
+    "name": "Write some VB code to parse non-standard files",
+    "category": "ui",
+    "translation": "编写 VB 代码解析非标准文件"
+  },
+  {
+    "name": "When checked, files will be parsed line by line",
+    "category": "ui",
+    "translation": "勾选后，文件将逐行解析"
+  },
+  {
+    "name": "When checked, nulls in the input tree will be grafted as well",
+    "category": "ui",
+    "translation": "勾选后，输入树中的空值也会成簇"
+  },
+  {
+    "name": "When checked, empty branches in the input tree will be grafted as well",
+    "category": "ui",
+    "translation": "勾选后，输入树中的空分支也会成簇"
+  },
+  {
+    "name": "Supply data immediately to the output parameters",
+    "category": "ui",
+    "translation": "立即向输出端提供数据"
+  },
+  {
+    "name": "Buffer data for a quarter of a second",
+    "category": "ui",
+    "translation": "缓冲数据四分之一秒"
+  },
+  {
+    "name": "Buffer data for half a second",
+    "category": "ui",
+    "translation": "缓冲数据半秒"
+  },
+  {
+    "name": "Buffer data for one second",
+    "category": "ui",
+    "translation": "缓冲数据一秒"
+  },
+  {
+    "name": "Buffer data for two seconds",
+    "category": "ui",
+    "translation": "缓冲数据两秒"
+  },
+  {
+    "name": "Buffer data for ten seconds",
+    "category": "ui",
+    "translation": "缓冲数据十秒"
+  },
+  {
+    "name": "Never automatically supply data to the output parameters",
+    "category": "ui",
+    "translation": "从不自动向输出端提供数据"
+  },
+  {
+    "name": "Attach a number to your file and save it under a new name.",
+    "category": "ui",
+    "translation": "给文件附加编号并以新名称保存。"
+  },
+  {
+    "name": "Overwrite the existing file with all consequences that implies.",
+    "category": "ui",
+    "translation": "覆盖现有文件，并承担由此带来的后果。"
+  },
+  {
+    "name": "Abort the save operation, your file will remain unsaved for now.",
+    "category": "ui",
+    "translation": "中止保存，文件暂时保持未保存状态。"
+  },
+  {
+    "name": "Publish this item to the remote control panel.",
+    "category": "ui",
+    "translation": "将此项发布到远程控制面板。"
+  },
+  {
+    "name": "All incoming wires are drawn using the default Grasshopper style",
+    "category": "ui",
+    "translation": "所有输入连线按 Grasshopper 默认样式绘制"
+  },
+  {
+    "name": "All incoming wires are drawn as faint lines",
+    "category": "ui",
+    "translation": "所有输入连线绘制为淡线"
+  },
+  {
+    "name": "All incoming wires are Not drawn unless selected",
+    "category": "ui",
+    "translation": "输入连线仅在选中时绘制"
+  },
+  {
+    "name": "Disconnect",
+    "category": "ui",
+    "translation": "断开连接"
+  },
+  {
+    "name": "Input:",
+    "category": "ui",
+    "translation": "输入："
+  },
+  {
+    "name": "Output:",
+    "category": "ui",
+    "translation": "输出："
+  },
+  {
+    "name": "Flatten all data in this parameter into a single list",
+    "category": "ui",
+    "translation": "将此参数中的所有数据拍平为单个列表"
+  },
+  {
+    "name": "Graft all data in this parameter",
+    "category": "ui",
+    "translation": "将此参数中的所有数据成簇"
+  },
+  {
+    "name": "Reverse the order of all lists in this parameter",
+    "category": "ui",
+    "translation": "反转此参数中所有列表的顺序"
+  },
+  {
+    "name": "Simplify the data in this parameter by removing all redundant path elements",
+    "category": "ui",
+    "translation": "移除多余路径元素以简化此参数中的数据"
+  },
+  {
+    "name": "Internalise data",
+    "category": "ui",
+    "translation": "内部化数据"
+  },
+  {
+    "name": "This feature is not available on Rhino 4 due to many bug reports",
+    "category": "ui",
+    "translation": "由于大量错误报告，此功能在 Rhino 4 上不可用"
+  },
+  {
+    "name": "Make volatile data permanent and disconnect all sources",
+    "category": "ui",
+    "translation": "将临时数据固化并断开所有来源"
+  },
+  {
+    "name": "Assign all available processors to this component.",
+    "category": "ui",
+    "translation": "将所有可用处理器分配给此组件。"
+  },
+  {
+    "name": "Match Method",
+    "category": "ui",
+    "translation": "匹配方式"
+  },
+  {
+    "name": "Determine whether a piece of text equals the characters contained in this parameter.",
+    "category": "ui",
+    "translation": "判断文本是否等于此参数中的字符。"
+  },
+  {
+    "name": "Determine whether a piece of text matches a wild card character or text pattern.",
+    "category": "ui",
+    "translation": "判断文本是否匹配通配符或文本模式。"
+  },
+  {
+    "name": "Determine whether a piece of text matches a regular expression (ie. regex) pattern.",
+    "category": "ui",
+    "translation": "判断文本是否匹配正则表达式 (regex) 模式。"
+  },
+  {
+    "name": "Determine whether a piece of text contains the characters contained in this parameter.",
+    "category": "ui",
+    "translation": "判断文本是否包含此参数中的字符。"
+  },
+  {
+    "name": "Determine whether a piece of text starts with the characters contained in this parameter.",
+    "category": "ui",
+    "translation": "判断文本是否以此参数中的字符开头。"
+  },
+  {
+    "name": "Determine whether a piece of text ends with the characters contained in this parameter.",
+    "category": "ui",
+    "translation": "判断文本是否以此参数中的字符结尾。"
+  },
+  {
+    "name": "Custom Threshold",
+    "category": "ui",
+    "translation": "自定义阈值"
+  },
+  {
+    "name": "Delete this placeholder object. This operation is somewhat dangerous and not undo-able.",
+    "category": "ui",
+    "translation": "删除此占位对象。该操作有一定危险且无法撤销。"
+  },
+  {
+    "name": "If checked, Obsolete objects will be marked as such on the canvas.",
+    "category": "ui",
+    "translation": "勾选后，画布上会标记已弃用对象。"
+  },
+  {
+    "name": "Use legacy pop-up menu for the Canvas. Use this option if you don't have a middle mouse button",
+    "category": "ui",
+    "translation": "画布使用旧式弹出菜单。若鼠标没有中键请使用此项"
+  },
+  {
+    "name": "Set the colour used to draw Edges",
+    "category": "ui",
+    "translation": "设置绘制边线的颜色"
+  },
+  {
+    "name": "Set the colour used to draw fills",
+    "category": "ui",
+    "translation": "设置填充颜色"
+  },
+  {
+    "name": "Set the colour used to draw text",
+    "category": "ui",
+    "translation": "设置文字颜色"
+  },
+  {
+    "name": "When checked, input and output parameter menus will be included in the component menu",
+    "category": "ui",
+    "translation": "勾选后，组件菜单中包含输入和输出参数菜单"
+  },
+  {
+    "name": "Set how many of the remembered Recent Files are visible in the menu",
+    "category": "ui",
+    "translation": "设置菜单中显示的最近文件数量"
+  },
+  {
+    "name": "Clear the entire Recent Files list",
+    "category": "ui",
+    "translation": "清空最近文件列表"
+  },
+  {
+    "name": "Remove all files from the Recent Files list that no longer exist on the disk",
+    "category": "ui",
+    "translation": "从最近文件列表中移除磁盘上已不存在的文件"
+  },
+  {
+    "name": "Show obscure components on the top level panels",
+    "category": "ui",
+    "translation": "在顶层面板显示生僻组件"
+  },
+  {
+    "name": "Display separators between icon groups",
+    "category": "ui",
+    "translation": "在图标组之间显示分隔线"
+  },
+  {
+    "name": "Show the component tabs",
+    "category": "ui",
+    "translation": "显示组件选项卡"
+  },
+  {
+    "name": "Enable/Disable solver undo. When checked, any geometry added \r\nto the Rhino document during a solution will be undo-able.",
+    "category": "ui",
+    "translation": "启用/禁用解算撤销。勾选后，解算期间添加到 Rhino 文档的几何体可撤销。"
+  },
+  {
+    "name": "Enable/Disable the solver. When the solver is \r\ndisabled new data won't be computed.",
+    "category": "ui",
+    "translation": "启用/禁用解算器。解算器禁用时不会计算新数据。"
+  },
+  {
+    "name": "The maximum cursor movement which still results in a tooltip",
+    "category": "ui",
+    "translation": "仍会触发工具提示的最大光标移动距离"
+  },
+  {
+    "name": "If checked, Grasshopper will periodically save the current document",
+    "category": "ui",
+    "translation": "勾选后，Grasshopper 会定期保存当前文档"
+  },
+  {
+    "name": "Trigger the AutoSave logic when a document is unloaded from the canvas",
+    "category": "ui",
+    "translation": "文档从画布卸载时触发自动保存"
+  },
+  {
+    "name": "Trigger the AutoSave logic when a new object is added to the document",
+    "category": "ui",
+    "translation": "向文档添加新对象时触发自动保存"
+  },
+  {
+    "name": "Trigger the AutoSave logic when an existing object is deleted from the document",
+    "category": "ui",
+    "translation": "从文档删除对象时触发自动保存"
+  },
+  {
+    "name": "Trigger the AutoSave logic when the data post-process (Flatten, Graft, Inverse etc.) setting is changed",
+    "category": "ui",
+    "translation": "数据后处理（拍平、成簇、反转等）设置改变时触发自动保存"
+  },
+  {
+    "name": "Trigger the AutoSave logic when a new wire is made or when an existing wire is destroyed",
+    "category": "ui",
+    "translation": "新建或删除连线时触发自动保存"
+  },
+  {
+    "name": "Trigger the AutoSave logic when an existing object is changed in some non-standard way",
+    "category": "ui",
+    "translation": "现有对象以其他非常规方式改变时触发自动保存"
+  },
+  {
+    "name": "Delete all recovery files. Just don't come crying to me afterwards.",
+    "category": "ui",
+    "translation": "删除所有恢复文件。删了可别回头找我哭。"
+  },
+  {
+    "name": "Delete all recovery files that are not associated \r\nwith any of the currently loaded documents.",
+    "category": "ui",
+    "translation": "删除与当前已加载文档无关的所有恢复文件。"
+  },
+  {
+    "name": "Open the AutoSave folder in Windows Explorer.",
+    "category": "ui",
+    "translation": "在资源管理器中打开自动保存文件夹。"
+  },
+  {
+    "name": "If checked, bubbles will be drawn only for selected objects",
+    "category": "ui",
+    "translation": "勾选后，仅为选中对象绘制气泡"
+  },
+  {
+    "name": "If checked, small black bubbles will be drawn to indicate the position of components relative to the Compass",
+    "category": "ui",
+    "translation": "勾选后，绘制黑色小气泡指示组件相对指南针的位置"
+  },
+  {
+    "name": "Right click to adjust the colour of selected preview geometry of the current document",
+    "category": "ui",
+    "translation": "右键调整当前文档中选中预览几何体的颜色"
+  },
+  {
+    "name": "Right click to adjust the colour of unselected preview geometry of the current document",
+    "category": "ui",
+    "translation": "右键调整当前文档中未选中预览几何体的颜色"
+  },
+  {
+    "name": "Unselected Geometry",
+    "category": "ui",
+    "translation": "未选中几何体"
+  },
+  {
+    "name": "Selected Geometry",
+    "category": "ui",
+    "translation": "选中几何体"
+  },
+  {
+    "name": "Set the maximum number of suggestions the widget provides",
+    "category": "ui",
+    "translation": "设置小部件提供的最大建议数"
+  },
+  {
+    "name": "Power of ten at which decimal formatting gives way to E-Notation for large numbers",
+    "category": "ui",
+    "translation": "大数改用科学计数法显示的 10 的幂次"
+  },
+  {
+    "name": "Power of ten at which decimal formatting gives way to E-Notation for small numbers",
+    "category": "ui",
+    "translation": "小数改用科学计数法显示的 10 的幂次"
+  },
+  {
+    "name": "Number of decimals to use in E-notation formatting",
+    "category": "ui",
+    "translation": "科学计数法使用的小数位数"
+  },
+  {
+    "name": "Multiples of 0.5×Pi will be displayed as such",
+    "category": "ui",
+    "translation": "0.5×Pi 的倍数将按此形式显示"
+  },
+  {
+    "name": "Number of decimals to use in regular formatting",
+    "category": "ui",
+    "translation": "常规格式使用的小数位数"
+  },
+  {
+    "name": "Numbers close to integers will be displayed as such",
+    "category": "ui",
+    "translation": "接近整数的数按整数显示"
+  },
+  {
+    "name": "Right click to adjust the document template colour of selected preview geometry",
+    "category": "ui",
+    "translation": "右键调整文档模板中选中预览几何体的颜色"
+  },
+  {
+    "name": "Right click to adjust the document template colour of unselected preview geometry",
+    "category": "ui",
+    "translation": "右键调整文档模板中未选中预览几何体的颜色"
+  },
+  {
+    "name": "Use custom meshing settings for all preview geometry",
+    "category": "ui",
+    "translation": "所有预览几何体使用自定义网格设置"
+  },
+  {
+    "name": "Use Rhino meshing settings for all preview geometry",
+    "category": "ui",
+    "translation": "所有预览几何体使用 Rhino 网格设置"
+  },
+  {
+    "name": "Use high quality meshing for all preview geometry",
+    "category": "ui",
+    "translation": "所有预览几何体使用高质量网格"
+  },
+  {
+    "name": "Use low quality meshing for all preview geometry",
+    "category": "ui",
+    "translation": "所有预览几何体使用低质量网格"
+  },
+  {
+    "name": "Draw Gumballs for local data in selected Point and Plane parameters",
+    "category": "ui",
+    "translation": "为选中的点和平面参数中的本地数据绘制操作轴"
+  },
+  {
+    "name": "Disable meshing for all preview geometry",
+    "category": "ui",
+    "translation": "所有预览几何体禁用网格化"
+  },
+  {
+    "name": "Set the duration in milliseconds under which profiler tags are not displayed",
+    "category": "ui",
+    "translation": "低于该时长（毫秒）时不显示性能标签"
+  },
+  {
+    "name": "There are no upgradable components in the current file",
+    "category": "ui",
+    "translation": "当前文件中没有可升级的组件"
+  },
+  {
+    "name": "Replace legacy components with their most recent reincarnations",
+    "category": "ui",
+    "translation": "将旧版组件替换为最新版本"
+  },
+  {
+    "name": "Save this cluster and return to the original document",
+    "category": "ui",
+    "translation": "保存此电池组并返回原文档"
+  },
+  {
+    "name": "Save the current document",
+    "category": "ui",
+    "translation": "保存当前文档"
+  },
+  {
+    "name": "Convert the selected object into a User Object.",
+    "category": "ui",
+    "translation": "将选中对象转换为用户对象。"
+  },
+  {
+    "name": "This function is only available if a single object is selected.",
+    "category": "ui",
+    "translation": "仅当选中单个对象时可用。"
+  },
+  {
+    "name": "Open the folder that contains all the User Object Files.",
+    "category": "ui",
+    "translation": "打开存放所有用户对象文件的文件夹。"
+  },
+  {
+    "name": "This folder is created on demand. It does not exist yet.",
+    "category": "ui",
+    "translation": "此文件夹按需创建，目前尚不存在。"
+  },
+  {
+    "name": "At least a single selected object is required for a cluster.",
+    "category": "ui",
+    "translation": "创建电池组至少需要选中一个对象。"
+  },
+  {
+    "name": "Create a cluster from the current selection.",
+    "category": "ui",
+    "translation": "用当前选择创建电池组。"
+  },
+  {
+    "name": "Display a list of recently accessed files",
+    "category": "ui",
+    "translation": "显示最近访问的文件列表"
+  },
+  {
+    "name": "Grasshopper version",
+    "category": "ui",
+    "translation": "Grasshopper 版本"
+  },
+  {
+    "name": "Open a gh or ghx file",
+    "category": "ui",
+    "translation": "打开 gh 或 ghx 文件"
+  },
+  {
+    "name": "Save the current file",
+    "category": "ui",
+    "translation": "保存当前文件"
+  },
+  {
+    "name": "Zoom factor",
+    "category": "ui",
+    "translation": "缩放比例"
+  },
+  {
+    "name": "View entire document",
+    "category": "ui",
+    "translation": "查看整个文档"
+  },
+  {
+    "name": "View all selected objects",
+    "category": "ui",
+    "translation": "查看所有选中对象"
+  },
+  {
+    "name": "View upper left corner of document",
+    "category": "ui",
+    "translation": "查看文档左上角"
+  },
+  {
+    "name": "View upper right corner of document",
+    "category": "ui",
+    "translation": "查看文档右上角"
+  },
+  {
+    "name": "View lower left corner of document",
+    "category": "ui",
+    "translation": "查看文档左下角"
+  },
+  {
+    "name": "View lower right corner of document",
+    "category": "ui",
+    "translation": "查看文档右下角"
+  },
+  {
+    "name": "Focus on the selected preview geometry",
+    "category": "ui",
+    "translation": "聚焦到选中的预览几何体"
+  },
+  {
+    "name": "Add named view…",
+    "category": "ui",
+    "translation": "添加命名视图"
+  },
+  {
+    "name": "Create a new sketch object",
+    "category": "ui",
+    "translation": "创建新的手绘对象"
+  },
+  {
+    "name": "Do not compute preview meshes",
+    "category": "ui",
+    "translation": "不计算预览网格"
+  },
+  {
+    "name": "Fast and coarse preview meshing",
+    "category": "ui",
+    "translation": "快速粗略的预览网格"
+  },
+  {
+    "name": "Slow and smooth preview meshing",
+    "category": "ui",
+    "translation": "较慢但光滑的预览网格"
+  },
+  {
+    "name": "Use the Rhino document meshing settings",
+    "category": "ui",
+    "translation": "使用 Rhino 文档网格设置"
+  },
+  {
+    "name": "Use custom mesh quality",
+    "category": "ui",
+    "translation": "使用自定义网格质量"
+  },
+  {
+    "name": "Modify the custom mesh quality",
+    "category": "ui",
+    "translation": "修改自定义网格质量"
+  },
+  {
+    "name": "When checked, points and curves will be drawn slightly closer than they actually are",
+    "category": "ui",
+    "translation": "勾选后，点和曲线绘制得比实际位置略靠前"
+  },
+  {
+    "name": "Only draw preview geometry for selected objects",
+    "category": "ui",
+    "translation": "仅绘制选中对象的预览几何体"
+  },
+  {
+    "name": "Draw shaded preview geometry",
+    "category": "ui",
+    "translation": "绘制着色预览几何体"
+  },
+  {
+    "name": "Draw wireframe preview geometry",
+    "category": "ui",
+    "translation": "绘制线框预览几何体"
+  },
+  {
+    "name": "Don't draw any preview geometry",
+    "category": "ui",
+    "translation": "不绘制任何预览几何体"
+  },
+  {
+    "name": "Create a new Grasshopper document",
+    "category": "ui",
+    "translation": "新建 Grasshopper 文档"
+  },
+  {
+    "name": "Open an existing Grasshopper document",
+    "category": "ui",
+    "translation": "打开现有 Grasshopper 文档"
+  },
+  {
+    "name": "Save the currently active document",
+    "category": "ui",
+    "translation": "保存当前文档"
+  },
+  {
+    "name": "Save the currently active document under a different name",
+    "category": "ui",
+    "translation": "将当前文档另存为其他名称"
+  },
+  {
+    "name": "Save a time-stamped copy of the current document",
+    "category": "ui",
+    "translation": "保存当前文档的带时间戳副本"
+  },
+  {
+    "name": "Export the Canvas as an image",
+    "category": "ui",
+    "translation": "将画布导出为图像"
+  },
+  {
+    "name": "Export the current document as a high-resolution image",
+    "category": "ui",
+    "translation": "将当前文档导出为高分辨率图像"
+  },
+  {
+    "name": "Open the folder containing the current document",
+    "category": "ui",
+    "translation": "打开当前文档所在文件夹"
+  },
+  {
+    "name": "Provides access to important Grasshopper folders",
+    "category": "ui",
+    "translation": "访问重要的 Grasshopper 文件夹"
+  },
+  {
+    "name": "Open the folder that contains 3rd party Component Libraries",
+    "category": "ui",
+    "translation": "打开第三方组件库文件夹"
+  },
+  {
+    "name": "Open the folder that contains all the Grasshopper user settings",
+    "category": "ui",
+    "translation": "打开 Grasshopper 用户设置文件夹"
+  },
+  {
+    "name": "Open the folder that contains all the User Objects",
+    "category": "ui",
+    "translation": "打开用户对象文件夹"
+  },
+  {
+    "name": "Show the Grasshopper preferences window",
+    "category": "ui",
+    "translation": "显示 Grasshopper 首选项窗口"
+  },
+  {
+    "name": "Cut the selected objects and place them in the clipboard",
+    "category": "ui",
+    "translation": "剪切选中对象到剪贴板"
+  },
+  {
+    "name": "Copy the selected objects into the clipboard",
+    "category": "ui",
+    "translation": "复制选中对象到剪贴板"
+  },
+  {
+    "name": "Paste objects from the clipboard",
+    "category": "ui",
+    "translation": "从剪贴板粘贴对象"
+  },
+  {
+    "name": "Paste objects from the clipboard in their original location",
+    "category": "ui",
+    "translation": "将剪贴板对象粘贴到原位置"
+  },
+  {
+    "name": "Paste objects from the clipboard into the center of the canvas",
+    "category": "ui",
+    "translation": "将剪贴板对象粘贴到画布中心"
+  },
+  {
+    "name": "Delete all selected objects from the active document",
+    "category": "ui",
+    "translation": "删除当前文档中所有选中对象"
+  },
+  {
+    "name": "Select all objects in the active document",
+    "category": "ui",
+    "translation": "选择当前文档中的所有对象"
+  },
+  {
+    "name": "Deselect all the objects in the active document",
+    "category": "ui",
+    "translation": "取消选择当前文档中的所有对象"
+  },
+  {
+    "name": "Invert the selected state of all objects in the active document",
+    "category": "ui",
+    "translation": "反转当前文档中所有对象的选中状态"
+  },
+  {
+    "name": "Select all inputs and outputs for the current selection",
+    "category": "ui",
+    "translation": "选择当前选择的所有输入端和输出端对象"
+  },
+  {
+    "name": "Select all inputs for the current selection",
+    "category": "ui",
+    "translation": "选择当前选择的所有上游对象"
+  },
+  {
+    "name": "Select all outputs for the current selection",
+    "category": "ui",
+    "translation": "选择当前选择的所有下游对象"
+  },
+  {
+    "name": "Select the inputs for the current selection",
+    "category": "ui",
+    "translation": "选择当前选择的上游对象"
+  },
+  {
+    "name": "Modify the z-depth of selected objects",
+    "category": "ui",
+    "translation": "修改选中对象的层叠顺序"
+  },
+  {
+    "name": "Put selection to the back of the visual layers",
+    "category": "ui",
+    "translation": "将选择置于最底层"
+  },
+  {
+    "name": "Bring selection to the front of the visual layers",
+    "category": "ui",
+    "translation": "将选择置于最顶层"
+  },
+  {
+    "name": "Move selection down one visual layer",
+    "category": "ui",
+    "translation": "将选择下移一层"
+  },
+  {
+    "name": "Move selection up one visual layer",
+    "category": "ui",
+    "translation": "将选择上移一层"
+  },
+  {
+    "name": "Create a group from the current selection.",
+    "category": "ui",
+    "translation": "用当前选择创建群组。"
+  },
+  {
+    "name": "Remove all selected objects from all groups",
+    "category": "ui",
+    "translation": "将所有选中对象从全部群组中移除"
+  },
+  {
+    "name": "Display the Create Component pop-up",
+    "category": "ui",
+    "translation": "显示创建组件弹窗"
+  },
+  {
+    "name": "Reset errors and re-enable the canvas",
+    "category": "ui",
+    "translation": "重置错误并重新启用画布"
+  },
+  {
+    "name": "Show or hide the canvas toolbar",
+    "category": "ui",
+    "translation": "显示或隐藏画布工具栏"
+  },
+  {
+    "name": "Show or hide the Component tabs",
+    "category": "ui",
+    "translation": "显示或隐藏组件选项卡"
+  },
+  {
+    "name": "Show or hide separators between icon groups on the panels",
+    "category": "ui",
+    "translation": "显示或隐藏面板上图标组之间的分隔线"
+  },
+  {
+    "name": "Show or hide obscure components on the panels (normally they are only shown on dropdowns)",
+    "category": "ui",
+    "translation": "显示或隐藏面板上的生僻组件（通常只在下拉列表中显示）"
+  },
+  {
+    "name": "Show a new Data Viewer window",
+    "category": "ui",
+    "translation": "显示新的数据查看器窗口"
+  },
+  {
+    "name": "Show the Grasshopper tooltip.",
+    "category": "ui",
+    "translation": "显示 Grasshopper 工具提示。"
+  },
+  {
+    "name": "Save the current canvas view",
+    "category": "ui",
+    "translation": "保存当前画布视图"
+  },
+  {
+    "name": "Test the frames/second performance of the Canvas",
+    "category": "ui",
+    "translation": "测试画布的帧率性能"
+  },
+  {
+    "name": "Display some debug information about the current document",
+    "category": "ui",
+    "translation": "显示当前文档的调试信息"
+  },
+  {
+    "name": "Draw component icons instead of names",
+    "category": "ui",
+    "translation": "绘制组件图标而非名称"
+  },
+  {
+    "name": "Draw wires using a different line-style for every type of data flow\r\n",
+    "category": "ui",
+    "translation": "按数据流类型使用不同线型绘制连线"
+  },
+  {
+    "name": "Draw full names instead of abbreviations",
+    "category": "ui",
+    "translation": "绘制全称而非缩写"
+  },
+  {
+    "name": "Show the preview settings for the current document",
+    "category": "ui",
+    "translation": "显示当前文档的预览设置"
+  },
+  {
+    "name": "Set the style of preview points",
+    "category": "ui",
+    "translation": "设置预览点样式"
+  },
+  {
+    "name": "A small dot of a single colour",
+    "category": "ui",
+    "translation": "单色小圆点"
+  },
+  {
+    "name": "A slightly larger dot with a white center",
+    "category": "ui",
+    "translation": "带白色中心的稍大圆点"
+  },
+  {
+    "name": "An x-shaped cross",
+    "category": "ui",
+    "translation": "X 形十字"
+  },
+  {
+    "name": "Set the size (in model units) of preview planes",
+    "category": "ui",
+    "translation": "设置预览平面尺寸（模型单位）"
+  },
+  {
+    "name": "Show or hide mesh edges in the preview",
+    "category": "ui",
+    "translation": "在预览中显示或隐藏网格边"
+  },
+  {
+    "name": "Force a complete recompute of all objects",
+    "category": "ui",
+    "translation": "强制完整重算所有对象"
+  },
+  {
+    "name": "Clear all data from all objects",
+    "category": "ui",
+    "translation": "清除所有对象的全部数据"
+  },
+  {
+    "name": "Disable/Enable the Grasshopper solver",
+    "category": "ui",
+    "translation": "禁用/启用 Grasshopper 解算器"
+  },
+  {
+    "name": "Re-enable all disabled exceptions",
+    "category": "ui",
+    "translation": "重新启用所有已禁用的异常"
+  },
+  {
+    "name": "Bake geometry inside all selected objects",
+    "category": "ui",
+    "translation": "烘焙所有选中对象中的几何体"
+  },
+  {
+    "name": "Save the current state of specific objects",
+    "category": "ui",
+    "translation": "保存特定对象的当前状态"
+  },
+  {
+    "name": "Enable preview geometry for all selected objects",
+    "category": "ui",
+    "translation": "开启所有选中对象的预览"
+  },
+  {
+    "name": "Disable preview geometry for all selected objects",
+    "category": "ui",
+    "translation": "关闭所有选中对象的预览"
+  },
+  {
+    "name": "Toggle preview geometry visibility for all selected objects",
+    "category": "ui",
+    "translation": "切换所有选中对象的预览可见性"
+  },
+  {
+    "name": "Enable all selected objects",
+    "category": "ui",
+    "translation": "启用所有选中对象"
+  },
+  {
+    "name": "Disable all selected objects",
+    "category": "ui",
+    "translation": "禁用所有选中对象"
+  },
+  {
+    "name": "Get help on discourse.mcneel.com",
+    "category": "ui",
+    "translation": "在 discourse.mcneel.com 获取帮助"
+  },
+  {
+    "name": "Browse tutorials and instructional material.",
+    "category": "ui",
+    "translation": "浏览教程和学习资料。"
+  },
+  {
+    "name": "View the online component reference for Grasshopper and lots of plugins.",
+    "category": "ui",
+    "translation": "查看 Grasshopper 及众多插件的在线组件参考。"
+  },
+  {
+    "name": "Collect all help topics and create a local off-line help repository",
+    "category": "ui",
+    "translation": "收集所有帮助主题并创建本地离线帮助库"
+  },
+  {
+    "name": "Download the Grasshopper SDK documentation",
+    "category": "ui",
+    "translation": "下载 Grasshopper SDK 文档"
+  },
+  {
+    "name": "View the online version history records",
+    "category": "ui",
+    "translation": "查看在线版本历史记录"
+  },
+  {
+    "name": "Access to all loaded Grasshopper document",
+    "category": "ui",
+    "translation": "访问所有已加载的 Grasshopper 文档"
+  },
+  {
+    "name": "Draw a new preview boundary",
+    "category": "ui",
+    "translation": "绘制新的预览边界"
+  },
+  {
+    "name": "Browse for Icon files…",
+    "category": "ui",
+    "translation": "浏览图标文件"
+  },
+  {
+    "name": "The current icon image",
+    "category": "ui",
+    "translation": "当前图标图像"
+  },
+  {
+    "name": "Show Icon Variations…",
+    "category": "ui",
+    "translation": "显示图标变体"
+  },
+  {
+    "name": "Show Icon Library…",
+    "category": "ui",
+    "translation": "显示图标库"
+  },
+  {
+    "name": "Note that empty lines will be skipped. \r\nIf you wish to insert null values you must enter <null> on a line.",
+    "category": "ui",
+    "translation": "注意：空行会被跳过。如需插入空值，请在某行输入 <null>。"
+  },
+  {
+    "name": "You can start a new branch by typing a colon followed by path notation.\r\n:{0}\r\n:{0;1;7}",
+    "category": "ui",
+    "translation": "可以输入冒号加路径记法来开始新分支。\r\n:{0}\r\n:{0;1;7}"
+  },
+  {
+    "name": "Every line will be parsed individually,\r\nyou cannot use multiple lines for a single element.",
+    "category": "ui",
+    "translation": "每行单独解析，单个元素不能跨多行。"
+  },
+  {
+    "name": "Use application setting",
+    "category": "ui",
+    "translation": "使用程序设置"
+  },
+  {
+    "name": "Always draw icon",
+    "category": "ui",
+    "translation": "始终绘制图标"
+  },
+  {
+    "name": "Always draw name",
+    "category": "ui",
+    "translation": "始终绘制名称"
+  },
+  {
+    "name": "Panel Background",
+    "category": "ui",
+    "translation": "面板背景"
+  },
+  {
+    "name": "Component alias",
+    "category": "ui",
+    "translation": "组件别名"
+  },
+  {
+    "name": "Temporarily store Ribbon elements here",
+    "category": "ui",
+    "translation": "在此临时存放功能区元素"
+  },
+  {
+    "name": "Upgrade the legacy components without saving the document",
+    "category": "ui",
+    "translation": "升级旧版组件但不保存文档"
+  },
+  {
+    "name": "Save the document first, then upgrade the legacy components",
+    "category": "ui",
+    "translation": "先保存文档，再升级旧版组件"
+  },
+  {
+    "name": "Abort the upgrade process entirely",
+    "category": "ui",
+    "translation": "完全中止升级过程"
+  },
+  {
+    "name": "Undelete parameter",
+    "category": "ui",
+    "translation": "恢复参数"
+  },
+  {
+    "name": "Delete parameter",
+    "category": "ui",
+    "translation": "删除参数"
+  },
+  {
+    "name": "Parameter is fixed",
+    "category": "ui",
+    "translation": "参数固定"
+  },
+  {
+    "name": "Add user label to last group",
+    "category": "ui",
+    "translation": "给最后一组添加用户标签"
+  },
+  {
+    "name": "Add separator to last group",
+    "category": "ui",
+    "translation": "给最后一组添加分隔线"
+  },
+  {
+    "name": "Ask for permission before loading this GHA in the future",
+    "category": "ui",
+    "translation": "以后加载此 GHA 前询问许可"
+  },
+  {
+    "name": "Let the GHA plug-in decide for itself how it wants to be loaded",
+    "category": "ui",
+    "translation": "由 GHA 插件自行决定加载方式"
+  },
+  {
+    "name": "Use the Grasshopper Application default loading setting",
+    "category": "ui",
+    "translation": "使用 Grasshopper 程序默认加载设置"
+  },
+  {
+    "name": "Load this GHA directly from the disk",
+    "category": "ui",
+    "translation": "直接从磁盘加载此 GHA"
+  },
+  {
+    "name": "Copy this GHA into memory prior to loading it",
+    "category": "ui",
+    "translation": "加载前先将此 GHA 复制到内存"
+  },
+  {
+    "name": "Open the file you saved yourself and discard the recovery file. \r\nThe recovery  file is now lost to Grasshopper, however it will be \r\nplaced in the Windows Recycle Bin so you can retrieve it later.",
+    "category": "ui",
+    "translation": "打开自己保存的文件并丢弃恢复文件。\r\nGrasshopper 将不再保留该恢复文件，但它会进入\r\nWindows 回收站，可稍后找回。"
+  },
+  {
+    "name": "Save the recovery file under a different name, then open the file you saved last. \r\nThis way all data is retained and you can peruse both files at leisure.",
+    "category": "ui",
+    "translation": "将恢复文件另存为其他名称，再打开上次保存的文件。\r\n这样所有数据都得以保留，可从容查看两个文件。"
+  },
+  {
+    "name": "Open the recovery file instead of the one you saved yourself. \r\nWhen you save this file the original file will be overwritten.",
+    "category": "ui",
+    "translation": "打开恢复文件而非自己保存的文件。\r\n保存时原文件将被覆盖。"
+  },
+  {
+    "name": "NickName of Parameter (as shown on Cluster)",
+    "category": "ui",
+    "translation": "参数昵称（显示在电池组上）"
+  },
+  {
+    "name": "Name of Parameter (as shown on tooltip)",
+    "category": "ui",
+    "translation": "参数名称（显示在工具提示上）"
+  },
+  {
+    "name": "Total range of a full turn",
+    "category": "ui",
+    "translation": "旋转一整圈的总范围"
+  },
+  {
+    "name": "Value of knob",
+    "category": "ui",
+    "translation": "旋钮值"
+  },
+  {
+    "name": "Highest allowed value",
+    "category": "ui",
+    "translation": "允许的最大值"
+  },
+  {
+    "name": "Display format of value (the {0} is the placeholder for the value)",
+    "category": "ui",
+    "translation": "数值显示格式（{0} 为数值占位符）"
+  },
+  {
+    "name": "Name of control knob",
+    "category": "ui",
+    "translation": "旋钮名称"
+  },
+  {
+    "name": "When checked, the knob value will be limited to a custom domain",
+    "category": "ui",
+    "translation": "勾选后，旋钮值限制在自定义区间内"
+  },
+  {
+    "name": "Lowest allowed value",
+    "category": "ui",
+    "translation": "允许的最小值"
+  },
+  {
+    "name": "View all folder that are actually loaded",
+    "category": "ui",
+    "translation": "查看所有实际已加载的文件夹"
+  },
+  {
+    "name": "Drop a preset onto this symbol to remove it",
+    "category": "ui",
+    "translation": "将预设拖到此符号上可将其移除"
+  },
+  {
+    "name": "Drop a Preview onto this symbol to add it as a preset",
+    "category": "ui",
+    "translation": "将预览拖到此符号上可添加为预设"
+  },
+  {
+    "name": "Assign icon for this file",
+    "category": "ui",
+    "translation": "为此文件指定图标"
+  },
+  {
+    "name": "Clear icon for this file",
+    "category": "ui",
+    "translation": "清除此文件的图标"
+  },
+  {
+    "name": "Use a search string (wildcards allowed) to filter all available fonts",
+    "category": "ui",
+    "translation": "使用搜索字符串（支持通配符）过滤所有可用字体"
+  },
+  {
+    "name": "Specify the size of the font in points",
+    "category": "ui",
+    "translation": "指定字号（磅）"
+  },
+  {
+    "name": "Set the display text in stead of the font name",
+    "category": "ui",
+    "translation": "设置显示文字以代替字体名称"
+  },
+  {
+    "name": "If checked, the image data will be stored in the ghx file",
+    "category": "ui",
+    "translation": "勾选后，图像数据将存储在 ghx 文件中"
+  },
+  {
+    "name": "If checked, the Sampler will update when a change is made to the linked image file",
+    "category": "ui",
+    "translation": "勾选后，链接的图像文件改变时采样器会更新"
+  },
+  {
+    "name": "If checked, samples in between exact pixels will be blended",
+    "category": "ui",
+    "translation": "勾选后，像素之间的采样将进行混合"
+  },
+  {
+    "name": "Colour brightness",
+    "category": "ui",
+    "translation": "颜色亮度"
+  },
+  {
+    "name": "Colour saturation",
+    "category": "ui",
+    "translation": "颜色饱和度"
+  },
+  {
+    "name": "Colour hue",
+    "category": "ui",
+    "translation": "颜色色相"
+  },
+  {
+    "name": "Alpha channel",
+    "category": "ui",
+    "translation": "Alpha 通道"
+  },
+  {
+    "name": "Blue channel",
+    "category": "ui",
+    "translation": "蓝色通道"
+  },
+  {
+    "name": "Green channel",
+    "category": "ui",
+    "translation": "绿色通道"
+  },
+  {
+    "name": "Red channel",
+    "category": "ui",
+    "translation": "红色通道"
+  },
+  {
+    "name": "RGBA Colours",
+    "category": "ui",
+    "translation": "RGBA 颜色"
+  },
+  {
+    "name": "Use image pixel dimensions",
+    "category": "ui",
+    "translation": "使用图像像素尺寸"
+  },
+  {
+    "name": "When checked, meshes are not adjusted along edges to match up with their neighbours",
+    "category": "ui",
+    "translation": "勾选后，不调整网格边缘以匹配相邻网格"
+  },
+  {
+    "name": "When checked, surfaces that can be represented by a simple mesh, will.",
+    "category": "ui",
+    "translation": "勾选后，可用简单网格表示的曲面将如此处理"
+  },
+  {
+    "name": "Maximum allowed difference (in degrees) between the mesh normal and the surface normal",
+    "category": "ui",
+    "translation": "网格法线与曲面法线的最大允许偏差（度）"
+  },
+  {
+    "name": "Maximum allowed relative tolerance",
+    "category": "ui",
+    "translation": "最大允许相对公差"
+  },
+  {
+    "name": "Maximum allowed deviation between the base surface and the mesh",
+    "category": "ui",
+    "translation": "基准曲面与网格之间的最大允许偏差"
+  },
+  {
+    "name": "Maximum allowed edge length for mesh faces",
+    "category": "ui",
+    "translation": "网格面的最大允许边长"
+  },
+  {
+    "name": "When checked, the base sampling grid will be sub-divided based on the settings below",
+    "category": "ui",
+    "translation": "勾选后，按以下设置细分基础采样网格"
+  },
+  {
+    "name": "Minimum allowed edge length for mesh faces",
+    "category": "ui",
+    "translation": "网格面的最小允许边长"
+  },
+  {
+    "name": "The maximum allowed aspect ratio of sampling quads",
+    "category": "ui",
+    "translation": "采样四边形的最大允许长宽比"
+  },
+  {
+    "name": "The maximum allowed angle (in degrees) between the surface normal and the sampling quad",
+    "category": "ui",
+    "translation": "曲面法线与采样四边形之间的最大允许角度（度）"
+  },
+  {
+    "name": "Sampling grid quad count amplification factor",
+    "category": "ui",
+    "translation": "采样网格四边形数量放大系数"
+  },
+  {
+    "name": "Maximum number of grid quads in the initial sampling grid",
+    "category": "ui",
+    "translation": "初始采样网格的最大格数"
+  },
+  {
+    "name": "Minimum number of grid quads in the initial sampling grid",
+    "category": "ui",
+    "translation": "初始采样网格的最小格数"
+  },
+  {
+    "name": "Number of decimal places for floating point sliders",
+    "category": "ui",
+    "translation": "浮点滑块的小数位数"
+  },
+  {
+    "name": "Odd numbers",
+    "category": "ui",
+    "translation": "奇数"
+  },
+  {
+    "name": "Even numbers",
+    "category": "ui",
+    "translation": "偶数"
+  },
+  {
+    "name": "Integer numbers",
+    "category": "ui",
+    "translation": "整数"
+  },
+  {
+    "name": "Floating Point numbers",
+    "category": "ui",
+    "translation": "浮点数"
+  },
+  {
+    "name": "Length of slider range (Max - Min)",
+    "category": "ui",
+    "translation": "滑块范围长度（最大 - 最小）"
+  },
+  {
+    "name": "Maximum limit of slider range",
+    "category": "ui",
+    "translation": "滑块范围上限"
+  },
+  {
+    "name": "Minimum limit of slider range",
+    "category": "ui",
+    "translation": "滑块范围下限"
+  },
+  {
+    "name": "Expression to post-process slider value",
+    "category": "ui",
+    "translation": "对滑块值进行后处理的表达式"
+  },
+  {
+    "name": "Name of slider",
+    "category": "ui",
+    "translation": "滑块名称"
+  },
+  {
+    "name": "Click to hide or show the actual password characters",
+    "category": "ui",
+    "translation": "单击隐藏或显示密码字符"
+  },
+  {
+    "name": "Copy image to clipboard",
+    "category": "ui",
+    "translation": "将图像复制到剪贴板"
+  },
+  {
+    "name": "Save image to disk",
+    "category": "ui",
+    "translation": "将图像保存到磁盘"
+  },
+  {
+    "name": "Attempt to install missing plug-ins with the Package Manager",
+    "category": "ui",
+    "translation": "尝试用包管理器安装缺失插件"
+  },
+  {
+    "name": "Check this box to disable this warning",
+    "category": "ui",
+    "translation": "勾选此框以停用此警告"
+  },
+  {
+    "name": "The Description of the user object is visible in the object Tooltip",
+    "category": "ui",
+    "translation": "用户对象的说明显示在对象工具提示中"
+  },
+  {
+    "name": "The NickName of the user object can be changed by the user",
+    "category": "ui",
+    "translation": "用户可以更改用户对象的昵称"
+  },
+  {
+    "name": "The Name of the user object is how it appears in the GUI.",
+    "category": "ui",
+    "translation": "用户对象的名称即它在界面中的显示方式。"
+  },
+  {
+    "name": "When checked, the object will only appear on panel dropdowns (not on the panels themselves)",
+    "category": "ui",
+    "translation": "勾选后，对象仅出现在面板下拉列表中（不在面板上）"
+  },
+  {
+    "name": "When checked, the object will be hidden from the user at all times.",
+    "category": "ui",
+    "translation": "勾选后，对象对用户始终隐藏。"
+  },
+  {
+    "name": "If checked, the image order will be randomized.",
+    "category": "ui",
+    "translation": "勾选后，图像顺序随机排列。"
+  },
+  {
+    "name": "If checked, downloaded images will be shown.",
+    "category": "ui",
+    "translation": "勾选后，显示下载的图像。"
+  },
+  {
+    "name": "Seconds between image queries.",
+    "category": "ui",
+    "translation": "图像查询间隔秒数。"
+  },
+  {
+    "name": "If checked, embedded images will be shown.",
+    "category": "ui",
+    "translation": "勾选后，显示嵌入的图像。"
+  },
+  {
+    "name": "Enter a collection of image urls (one per line)",
+    "category": "ui",
+    "translation": "输入图像网址集合（每行一个）"
+  },
+  {
+    "name": "Drag+Drop any images from your computer into this field to embed them.",
+    "category": "ui",
+    "translation": "将电脑中的图像拖放到此处以嵌入。"
+  },
+  {
+    "name": "When checked, only the first intersection is considered",
+    "category": "ui",
+    "translation": "勾选后，仅考虑第一个交点"
+  },
+  {
+    "name": "Create a link to all the Number Slider objects in the document",
+    "category": "ui",
+    "translation": "创建指向文档中所有数字滑块对象的链接"
+  },
+  {
+    "name": "Create a link to all the selected Number Slider objects in the document",
+    "category": "ui",
+    "translation": "创建指向文档中所有选中数字滑块对象的链接"
+  },
+  {
+    "name": "Remove Slider",
+    "category": "ui",
+    "translation": "移除滑块"
+  },
+  {
+    "name": "Remove all gene associations",
+    "category": "ui",
+    "translation": "移除所有基因关联"
+  },
+  {
+    "name": "Strength (percentage) of mutation.",
+    "category": "ui",
+    "translation": "变异强度（百分比）。"
+  },
+  {
+    "name": "The frequency defines the average group size of genomes that receive a single mutation",
+    "category": "ui",
+    "translation": "频率定义接受一次变异的基因组平均组大小"
+  },
+  {
+    "name": "Remove this Mutator",
+    "category": "ui",
+    "translation": "移除此变异器"
+  },
+  {
+    "name": "Display All Genomes",
+    "category": "ui",
+    "translation": "显示所有基因组"
+  },
+  {
+    "name": "Display the top 50% of Genomes",
+    "category": "ui",
+    "translation": "显示前 50% 的基因组"
+  },
+  {
+    "name": "Display the top 25% of Genomes",
+    "category": "ui",
+    "translation": "显示前 25% 的基因组"
+  },
+  {
+    "name": "Display the top 10% of Genomes",
+    "category": "ui",
+    "translation": "显示前 10% 的基因组"
+  },
+  {
+    "name": "Reinstate Selected Genome in Grasshopper",
+    "category": "ui",
+    "translation": "在 Grasshopper 中恢复选中的基因组"
+  },
+  {
+    "name": "Add additional mutations to the population",
+    "category": "ui",
+    "translation": "向种群添加额外变异"
+  },
+  {
+    "name": "Skip to the next Annealing Track",
+    "category": "ui",
+    "translation": "跳到下一条退火轨迹"
+  },
+  {
+    "name": "Use the Evolutionary Solver",
+    "category": "ui",
+    "translation": "使用进化解算器"
+  },
+  {
+    "name": "Use the Simulated Annealing Solver",
+    "category": "ui",
+    "translation": "使用模拟退火解算器"
+  },
+  {
+    "name": "Start the solver based on the current slider values",
+    "category": "ui",
+    "translation": "基于当前滑块值启动解算器"
+  },
+  {
+    "name": "Start the solver based on the current Genome",
+    "category": "ui",
+    "translation": "基于当前基因组启动解算器"
+  },
+  {
+    "name": "Do not display any genomes in the Rhino viewport",
+    "category": "ui",
+    "translation": "不在 Rhino 视口中显示任何基因组"
+  },
+  {
+    "name": "Only display better genomes in the Rhino viewport",
+    "category": "ui",
+    "translation": "仅在 Rhino 视口中显示更优基因组"
+  },
+  {
+    "name": "Display all genomes in the Rhino viewport",
+    "category": "ui",
+    "translation": "在 Rhino 视口中显示所有基因组"
+  },
+  {
+    "name": "Initial energy state (logarithmic percentage)",
+    "category": "ui",
+    "translation": "初始能量状态（对数百分比）"
+  },
+  {
+    "name": "Decay factor for energy at every new jump",
+    "category": "ui",
+    "translation": "每次跳跃后的能量衰减系数"
+  },
+  {
+    "name": "Chances that a lattice jump includes an additional dimension",
+    "category": "ui",
+    "translation": "晶格跳跃包含额外维度的概率"
+  },
+  {
+    "name": "Inbreeding factor (-100% is fully zoo-philic, +100% is fully incestuous)",
+    "category": "ui",
+    "translation": "近亲繁殖系数（-100% 完全远缘，+100% 完全近亲）"
+  },
+  {
+    "name": "Specifies what percentage of individuals can be carried over to a new generation",
+    "category": "ui",
+    "translation": "指定可延续到新一代的个体百分比"
+  },
+  {
+    "name": "Number of individuals per generation",
+    "category": "ui",
+    "translation": "每代个体数量"
+  },
+  {
+    "name": "Maximum number of stagnant generations before the solver aborts",
+    "category": "ui",
+    "translation": "解算器中止前允许的最大停滞代数"
+  },
+  {
+    "name": "Population multiplication factor for first generation",
+    "category": "ui",
+    "translation": "第一代种群放大系数"
+  },
+  {
+    "name": "Specifies the number of minutes of the runtime limit",
+    "category": "ui",
+    "translation": "指定运行时间限制的分钟数"
+  },
+  {
+    "name": "Specifies the number of hours of the runtime limit",
+    "category": "ui",
+    "translation": "指定运行时间限制的小时数"
+  },
+  {
+    "name": "Acceptable fitness (leave blank to disable)",
+    "category": "ui",
+    "translation": "可接受适应度（留空则禁用）"
+  },
+  {
+    "name": "Abort solutions after the specified time has passed",
+    "category": "ui",
+    "translation": "超过指定时间后中止解算"
+  },
+  {
+    "name": "Fitness goal value",
+    "category": "ui",
+    "translation": "适应度目标值"
+  },
+  {
+    "name": "Maximize fitness",
+    "category": "ui",
+    "translation": "最大化适应度"
+  },
+  {
+    "name": "Minimize fitness",
+    "category": "ui",
+    "translation": "最小化适应度"
+  },
+  {
+    "name": "Enable Code input to use",
+    "category": "ui",
+    "translation": "启用代码输入"
+  },
+  {
+    "name": "Inputs and outputs accept Guids. The ghdoc variable is available for advanced use",
+    "category": "ui",
+    "translation": "输入输出端接受 Guid。ghdoc 变量可供高级使用"
+  },
+  {
+    "name": "Use this option to obtain the ghdoc variable in your script\nand be able to assign it to the outputs manually",
+    "category": "ui",
+    "translation": "使用此项可在脚本中获得 ghdoc 变量\r\n并手动赋给输出端"
+  },
+  {
+    "name": "Use this option to choose to use the traditional Rhino document as output. Not recommanded",
+    "category": "ui",
+    "translation": "使用此项选择以传统 Rhino 文档作为输出。不推荐"
+  },
+  {
+    "name": "Choose where rhinoscriptsyntax functions have their effects",
+    "category": "ui",
+    "translation": "选择 rhinoscriptsyntax 函数的作用位置"
+  },
+  {
+    "name": "The description will appear when you hover over the middle of the component.",
+    "category": "ui",
+    "translation": "鼠标悬停在组件中部时显示该说明。"
+  },
+  {
+    "name": "Nickname is the abbreviation used on the component.",
+    "category": "ui",
+    "translation": "昵称是组件上使用的缩写。"
+  },
+  {
+    "name": "Choose a name for the component.",
+    "category": "ui",
+    "translation": "为组件选择名称。"
+  },
+  {
+    "name": "Pick a category from the exising ones, or type a new one.",
+    "category": "ui",
+    "translation": "从现有类别中选择，或输入新类别。"
+  },
+  {
+    "name": "A unique ID. You can change it later if you copy the code.",
+    "category": "ui",
+    "translation": "唯一 ID。复制代码后可再修改。"
+  },
+  {
+    "name": "Pick a subcategory from exising ones, or type a new one.",
+    "category": "ui",
+    "translation": "从现有子类别中选择，或输入新子类别。"
+  },
+  {
+    "name": "The icon will be automatically transformed in text.",
+    "category": "ui",
+    "translation": "图标将自动转换为文本。"
+  },
+  {
+    "name": "Uses the customary simple mode. Variables are given in the scope, and will be taken from it",
+    "category": "ui",
+    "translation": "使用常规简单模式。变量在作用域中给定并从中读取"
+  },
+  {
+    "name": "Uses a GH_Component-derived class that can also be used to compile.",
+    "category": "ui",
+    "translation": "使用 GH_Component 派生类，也可用于编译。"
+  },
+  {
+    "name": "OK",
+    "category": "ui",
+    "translation": "确定"
+  },
+  {
+    "name": "Test",
+    "category": "ui",
+    "translation": "测试"
+  },
+  {
+    "name": "Supply data to the output parameters when one or more conditions are meet",
+    "category": "ui",
+    "translation": "满足一个或多个条件时向输出端提供数据"
+  },
+  {
+    "name": "Supply data to the output parameters when more than one condition is meet",
+    "category": "ui",
+    "translation": "满足一个以上条件时向输出端提供数据"
+  },
+  {
+    "name": "Supply data to the output parameters when more than two conditions are meet",
+    "category": "ui",
+    "translation": "满足两个以上条件时向输出端提供数据"
+  },
+  {
+    "name": "Supply data to the output parameters when at least half of the conditions are meet",
+    "category": "ui",
+    "translation": "满足至少一半条件时向输出端提供数据"
+  },
+  {
+    "name": "Supply data to the output parameters when the majority of the conditions are meet",
+    "category": "ui",
+    "translation": "满足多数条件时向输出端提供数据"
+  },
+  {
+    "name": "Supply data to the output parameters when at least all but one of the conditions are meet",
+    "category": "ui",
+    "translation": "至多一个条件不满足时向输出端提供数据"
+  },
+  {
+    "name": "Supply data to the output parameters when all the conditions are meet",
+    "category": "ui",
+    "translation": "所有条件都满足时向输出端提供数据"
+  },
+  {
+    "name": "Never supply data to the output parameters",
+    "category": "ui",
+    "translation": "从不向输出端提供数据"
+  },
+  {
+    "name": "Ignore nulls on this parameter",
+    "category": "ui",
+    "translation": "忽略此参数上的空值"
+  },
+  {
+    "name": "Explode an object recursively until actual geometry is found.",
+    "category": "ui",
+    "translation": "递归分解对象直到找到实际几何体。"
+  },
+  {
+    "name": "When selected, this component will check the key to determine if it contains the input value.",
+    "category": "ui",
+    "translation": "选中后，组件检查键是否包含输入值。"
+  },
+  {
+    "name": "When selected, this component will check the key to determine if it starts with the input value.",
+    "category": "ui",
+    "translation": "选中后，组件检查键是否以输入值开头。"
+  },
+  {
+    "name": "When selected, this component will check the key to determine if it ends with the input value.",
+    "category": "ui",
+    "translation": "选中后，组件检查键是否以输入值结尾。"
+  },
+  {
+    "name": "When selected, this component will match the key against a text pattern for equality.",
+    "category": "ui",
+    "translation": "选中后，组件按文本模式匹配键是否相等。"
+  },
+  {
+    "name": "When selected, this component will match the key against a wild card character or text pattern.",
+    "category": "ui",
+    "translation": "选中后，组件按通配符或文本模式匹配键。"
+  },
+  {
+    "name": "When selected, this component will use regular expressions (RegEx) to match the key against the text pattern.",
+    "category": "ui",
+    "translation": "选中后，组件使用正则表达式匹配键。"
+  },
+  {
+    "name": "Default Action",
+    "category": "ui",
+    "translation": "默认操作"
+  },
+  {
+    "name": "When checked, this component triggers an update when relevant model content changes.",
+    "category": "ui",
+    "translation": "勾选后，相关模型内容变化时组件触发更新。"
+  },
+  {
+    "name": "When selected, all existing user text items in the collection will be removed before setting the new key/value pair(s).",
+    "category": "ui",
+    "translation": "选中后，设置新键值对之前先移除集合中所有现有用户文本项。"
+  },
+  {
+    "name": "When selected, any key/value pair(s) matching the input key and value will be removed from the user text collection",
+    "category": "ui",
+    "translation": "选中后，从用户文本集合中移除与输入键和值匹配的键值对"
+  },
+  {
+    "name": "Set a single local image location.",
+    "category": "ui",
+    "translation": "设置单个本地图像位置。"
+  },
+  {
+    "name": "Add a local image location to this Image Resource.",
+    "category": "ui",
+    "translation": "向此图像资源添加本地图像位置。"
+  },
+  {
+    "name": "Set a single online image url location.",
+    "category": "ui",
+    "translation": "设置单个在线图像网址。"
+  },
+  {
+    "name": "Add an online image url to this Image Resource.",
+    "category": "ui",
+    "translation": "向此图像资源添加在线图像网址。"
+  },
+  {
+    "name": "Specify a file destination",
+    "category": "ui",
+    "translation": "指定目标文件"
+  },
+  {
+    "name": "Specify a source file",
+    "category": "ui",
+    "translation": "指定源文件"
+  },
+  {
+    "name": "Delay",
+    "category": "ui",
+    "translation": "延迟"
+  },
+  {
+    "name": "This component will trigger an update a few milliseconds after a source file changes.",
+    "category": "ui",
+    "translation": "源文件改变几毫秒后触发更新。"
+  },
+  {
+    "name": "This component will trigger an update about half a second after a source file changes.",
+    "category": "ui",
+    "translation": "源文件改变约半秒后触发更新。"
+  },
+  {
+    "name": "This component will trigger an update about two seconds after a source file changes.",
+    "category": "ui",
+    "translation": "源文件改变约两秒后触发更新。"
+  },
+  {
+    "name": "This component will never automatically trigger an update.",
+    "category": "ui",
+    "translation": "此组件从不自动触发更新。"
+  },
+  {
+    "name": "Controls whether solutions are recomputed during point picks.",
+    "category": "ui",
+    "translation": "控制拾取点时是否重新解算。"
+  },
+  {
+    "name": "Controls whether solutions are recomputed during plane picking.",
+    "category": "ui",
+    "translation": "控制拾取平面时是否重新解算。"
+  },
+  {
+    "name": "Annotation",
+    "category": "ui",
+    "translation": "注释"
+  },
+  {
+    "name": "Set the prompt message to use within the getter context.",
+    "category": "ui",
+    "translation": "设置拾取时显示的提示信息。"
+  },
+  {
+    "name": "Lower limit on input items",
+    "category": "ui",
+    "translation": "输入项数下限"
+  },
+  {
+    "name": "Upper limit on input items",
+    "category": "ui",
+    "translation": "输入项数上限"
+  },
+  {
+    "name": "If set to true, this input will override the At Most value when used with Hops",
+    "category": "ui",
+    "translation": "设为 true 时，与 Hops 一起使用时此输入覆盖“最多”值"
+  },
+  {
+    "name": "Controls whether updates are allowed during the picking process.",
+    "category": "ui",
+    "translation": "控制拾取过程中是否允许更新。"
+  },
+  {
+    "name": "When checked, only integers are outputted",
+    "category": "ui",
+    "translation": "勾选后，仅输出整数"
+  },
+  {
+    "name": "When checked, outputted lists are not renumbered but rather retain their original paths",
+    "category": "ui",
+    "translation": "勾选后，输出列表不重新编号而保留原路径"
+  },
+  {
+    "name": "If checked, invalid data is also replaced",
+    "category": "ui",
+    "translation": "勾选后，无效数据也会被替换"
+  },
+  {
+    "name": "Remove items from the beginning of long lists.",
+    "category": "ui",
+    "translation": "从长列表开头移除项。"
+  },
+  {
+    "name": "Remove items from the end of long lists.",
+    "category": "ui",
+    "translation": "从长列表末尾移除项。"
+  },
+  {
+    "name": "Remove interspersed items from long lists.",
+    "category": "ui",
+    "translation": "从长列表中间隔移除项。"
+  },
+  {
+    "name": "Repeat the first item in short lists.",
+    "category": "ui",
+    "translation": "重复短列表的第一项。"
+  },
+  {
+    "name": "Repeat the last item in short lists.",
+    "category": "ui",
+    "translation": "重复短列表的最后一项。"
+  },
+  {
+    "name": "Repeat all items in short lists.",
+    "category": "ui",
+    "translation": "重复短列表的所有项。"
+  },
+  {
+    "name": "Repeat the entire list over and over again.",
+    "category": "ui",
+    "translation": "一遍遍重复整个列表。"
+  },
+  {
+    "name": "Repeat the entire list back and forth.",
+    "category": "ui",
+    "translation": "往返重复整个列表。"
+  },
+  {
+    "name": "Do not create those combinations where all items have the same index.",
+    "category": "ui",
+    "translation": "不创建所有项索引相同的组合。"
+  },
+  {
+    "name": "Do not create those combinations where any two items have the same index.",
+    "category": "ui",
+    "translation": "不创建任意两项索引相同的组合。"
+  },
+  {
+    "name": "Only create combinations in the Lower Triangular Matrix.",
+    "category": "ui",
+    "translation": "仅创建下三角矩阵中的组合。"
+  },
+  {
+    "name": "Only create combinations in the Strictly Lower Triangular Matrix.",
+    "category": "ui",
+    "translation": "仅创建严格下三角矩阵中的组合。"
+  },
+  {
+    "name": "Only create combinations in the Upper Triangular Matrix.",
+    "category": "ui",
+    "translation": "仅创建上三角矩阵中的组合。"
+  },
+  {
+    "name": "Only create combinations in the Strictly Upper Triangular Matrix.",
+    "category": "ui",
+    "translation": "仅创建严格上三角矩阵中的组合。"
+  },
+  {
+    "name": "When checked, channel values will be integers [0~255] instead of floats [0.0~1.0]",
+    "category": "ui",
+    "translation": "勾选后，通道值为整数 [0~255] 而非浮点数 [0.0~1.0]"
+  },
+  {
+    "name": "When checked, all input data will be flattened",
+    "category": "ui",
+    "translation": "勾选后，所有输入数据将被拍平"
+  },
+  {
+    "name": "Block interpolation takes on the value of the nearest sample point",
+    "category": "ui",
+    "translation": "分块插值取最近采样点的值"
+  },
+  {
+    "name": "Linear interpolation blends between adjacent sample points with constant speed",
+    "category": "ui",
+    "translation": "线性插值以匀速在相邻采样点间过渡"
+  },
+  {
+    "name": "Cubic interpolation blends between sample points with smooth continuity across samples",
+    "category": "ui",
+    "translation": "三次插值在采样点间平滑连续过渡"
+  },
+  {
+    "name": "Catmull interpolation is similar to Cubic but overshoots less between samples",
+    "category": "ui",
+    "translation": "Catmull 插值与三次插值类似，但样点间过冲更小"
+  },
+  {
+    "name": "When checked, the return value does not include list elements that contain an empty string",
+    "category": "ui",
+    "translation": "勾选后，返回值不包含含空字符串的列表元素"
+  },
+  {
+    "name": "Seperator",
+    "category": "ui",
+    "translation": "分隔符"
+  },
+  {
+    "name": "This text will be inserted in between the fragments",
+    "category": "ui",
+    "translation": "该文本将插入到各片段之间"
+  },
+  {
+    "name": "Perform replacement until the text no longer changes",
+    "category": "ui",
+    "translation": "反复替换直到文本不再变化"
+  },
+  {
+    "name": "Set the input values to reflect the current time (hours, minutes, seconds)",
+    "category": "ui",
+    "translation": "将输入值设为当前时间（时、分、秒）"
+  },
+  {
+    "name": "This feature only works if the inputs are not connected to anything else",
+    "category": "ui",
+    "translation": "仅当输入端未连接任何对象时有效"
+  },
+  {
+    "name": "Set the input values to reflect the current date (years, months, days)",
+    "category": "ui",
+    "translation": "将输入值设为当前日期（年、月、日）"
+  },
+  {
+    "name": "Standard western Gregorian calendar.",
+    "category": "ui",
+    "translation": "标准西方公历。"
+  },
+  {
+    "name": "Standard jewish calendar.",
+    "category": "ui",
+    "translation": "标准犹太历。"
+  },
+  {
+    "name": "Persian adaptation of the Hijri calendar.",
+    "category": "ui",
+    "translation": "波斯版希吉拉历。"
+  },
+  {
+    "name": "Saudi adaptation of the Hijri calendar.",
+    "category": "ui",
+    "translation": "沙特版希吉拉历。"
+  },
+  {
+    "name": "Standard muslim calendar.",
+    "category": "ui",
+    "translation": "标准伊斯兰历。"
+  },
+  {
+    "name": "Standard Thai (Buddist) calendar. Identical to Gregorian, but with different year numbers.",
+    "category": "ui",
+    "translation": "标准泰国（佛历）历法。与公历相同，但年份编号不同。"
+  },
+  {
+    "name": "Standard Chinese calendar where years depend on solar while months and days depend on lunar calculations.",
+    "category": "ui",
+    "translation": "标准中国历法，年依太阳，月日依月相推算。"
+  },
+  {
+    "name": "Standard Japanese (Wareki) calendar. Identical to Gregorian, but with different year numbers.",
+    "category": "ui",
+    "translation": "标准日本（和历）历法。与公历相同，但年份编号不同。"
+  },
+  {
+    "name": "Standard Japanese calendar but with months and days defined by lunar calculations.",
+    "category": "ui",
+    "translation": "标准日本历法，但月和日按月相推算。"
+  },
+  {
+    "name": "Standard Korean calendar. Identical to Gregorian, but with different year numbers.",
+    "category": "ui",
+    "translation": "标准韩国历法。与公历相同，但年份编号不同。"
+  },
+  {
+    "name": "Standard Korean calendar but with months and days defined by lunar calculations.",
+    "category": "ui",
+    "translation": "标准韩国历法，但月和日按月相推算。"
+  },
+  {
+    "name": "Standard Taiwan calendar. Identical to Gregorian, but with different year numbers.",
+    "category": "ui",
+    "translation": "标准台湾历法。与公历相同，但年份编号不同。"
+  },
+  {
+    "name": "Standard Taiwan calendar but with months and days defined by lunar calculations.",
+    "category": "ui",
+    "translation": "标准台湾历法，但月和日按月相推算。"
+  },
+  {
+    "name": "Set the input values to reflect the current time",
+    "category": "ui",
+    "translation": "将输入值设为当前时间"
+  },
+  {
+    "name": "Hide the [out] parameter",
+    "category": "ui",
+    "translation": "隐藏 [out] 参数"
+  },
+  {
+    "name": "Display the [out] parameter again",
+    "category": "ui",
+    "translation": "重新显示 [out] 参数"
+  },
+  {
+    "name": "Tooltip Text",
+    "category": "ui",
+    "translation": "工具提示文字"
+  },
+  {
+    "name": "Tooltip Description",
+    "category": "ui",
+    "translation": "工具提示说明"
+  },
+  {
+    "name": "Erase all cached compiler results. Ideally you should never have to do this.",
+    "category": "ui",
+    "translation": "清除所有缓存的编译结果。正常情况下无需执行。"
+  },
+  {
+    "name": "Only draw the topology preview in Perspective viewports",
+    "category": "ui",
+    "translation": "仅在透视视口中绘制拓扑预览"
+  },
+  {
+    "name": "Vertices inherit their colour from the nearest spray point",
+    "category": "ui",
+    "translation": "顶点继承最近喷涂点的颜色"
+  },
+  {
+    "name": "Vertices inherit their colour from the furthest spray point",
+    "category": "ui",
+    "translation": "顶点继承最远喷涂点的颜色"
+  },
+  {
+    "name": "Vertices are affected by all spray points in an inverse linear fashion",
+    "category": "ui",
+    "translation": "顶点按距离反比受所有喷涂点影响"
+  },
+  {
+    "name": "Vertices are affected by all spray points in an inverse square fashion",
+    "category": "ui",
+    "translation": "顶点按距离平方反比受所有喷涂点影响"
+  },
+  {
+    "name": "Vertices are affected by all spray points in an inverse square-root fashion",
+    "category": "ui",
+    "translation": "顶点按距离平方根反比受所有喷涂点影响"
+  },
+  {
+    "name": "When checked only the intersection of the shape with the plane is considered",
+    "category": "ui",
+    "translation": "勾选后，仅考虑形状与平面的交线"
+  },
+  {
+    "name": "When checked, a single box for all items in each list is returned",
+    "category": "ui",
+    "translation": "勾选后，每个列表中的所有项返回单个包围盒"
+  },
+  {
+    "name": "Only pull the point to the closest object",
+    "category": "ui",
+    "translation": "仅将点拉到最近的对象"
+  },
+  {
+    "name": "Compute the high quality preview during the solution.",
+    "category": "ui",
+    "translation": "解算期间计算高质量预览。"
+  },
+  {
+    "name": "Cull all coincident points except one",
+    "category": "ui",
+    "translation": "剔除所有重合点，仅保留一个"
+  },
+  {
+    "name": "Cull all coincident points",
+    "category": "ui",
+    "translation": "剔除所有重合点"
+  },
+  {
+    "name": "Merge all coincident points into one",
+    "category": "ui",
+    "translation": "将所有重合点合并为一个"
+  },
+  {
+    "name": "Arrows",
+    "category": "ui",
+    "translation": "箭头"
+  },
+  {
+    "name": "Arrow head display size is inherited from Rhino settings",
+    "category": "ui",
+    "translation": "箭头显示尺寸沿用 Rhino 设置"
+  },
+  {
+    "name": "Arrow head display size is a constant in screen space",
+    "category": "ui",
+    "translation": "箭头显示尺寸为屏幕空间固定值"
+  },
+  {
+    "name": "Arrow head display size is a fraction of the vector length",
+    "category": "ui",
+    "translation": "箭头显示尺寸为向量长度的比例"
+  },
+  {
+    "name": "Preview On",
+    "category": "ui",
+    "translation": "开启预览"
+  },
+  {
+    "name": "Preview Off",
+    "category": "ui",
+    "translation": "关闭预览"
+  },
+  {
+    "name": "Enable",
+    "category": "ui",
+    "translation": "启用"
+  },
+  {
+    "name": "Disable",
+    "category": "ui",
+    "translation": "禁用"
+  },
+  {
+    "name": "Bake",
+    "category": "ui",
+    "translation": "烘焙"
+  },
+  {
+    "name": "Zoom",
+    "category": "ui",
+    "translation": "缩放"
+  },
+  {
+    "name": "Group",
+    "category": "ui",
+    "translation": "群组"
+  },
+  {
+    "name": "Cluster",
+    "category": "ui",
+    "translation": "打组封装"
+  },
+  {
+    "name": "Recompute",
+    "category": "ui",
+    "translation": "重新计算"
+  },
+  {
+    "name": "Lock Solver",
+    "category": "ui",
+    "translation": "锁定解算器"
+  },
+  {
+    "name": "Unlock Solver",
+    "category": "ui",
+    "translation": "解锁解算器"
+  },
+  {
+    "name": "Preferences…",
+    "category": "ui",
+    "translation": "首选项"
+  },
+  {
+    "name": "Navigate",
+    "category": "ui",
+    "translation": "导航"
+  },
+  {
+    "name": "Find",
+    "category": "ui",
+    "translation": "查找"
+  },
+  {
+    "name": "Draw a preview boundary on the canvas to exclude objects.\r\nPress ESCAPE to remove any existing boundary.",
+    "category": "ui",
+    "translation": "在画布上绘制预览边界以排除对象。\r\n按 ESC 移除现有边界。"
+  },
+  {
+    "name": "Angular dimension parameter",
+    "category": "ui",
+    "translation": "角度标注参数"
+  },
+  {
+    "name": "Represents a collection of angular dimensions.",
+    "category": "ui",
+    "translation": "表示一组角度标注。"
+  },
+  {
+    "name": "Centermark parameter",
+    "category": "ui",
+    "translation": "中心标记参数"
+  },
+  {
+    "name": "Represents a collection of centermarks.",
+    "category": "ui",
+    "translation": "表示一组中心标记。"
+  },
+  {
+    "name": "Hatch parameter",
+    "category": "ui",
+    "translation": "填充图案参数"
+  },
+  {
+    "name": "Represents a collection of hatches.",
+    "category": "ui",
+    "translation": "表示一组填充图案。"
+  },
+  {
+    "name": "Block instance parameter",
+    "category": "ui",
+    "translation": "图块实例参数"
+  },
+  {
+    "name": "Represents a collection of block instances.",
+    "category": "ui",
+    "translation": "表示一组图块实例。"
+  },
+  {
+    "name": "Leader parameter",
+    "category": "ui",
+    "translation": "引线参数"
+  },
+  {
+    "name": "Represents a collection of leaders.",
+    "category": "ui",
+    "translation": "表示一组引线。"
+  },
+  {
+    "name": "Light parameter",
+    "category": "ui",
+    "translation": "灯光参数"
+  },
+  {
+    "name": "Represents a collection of Lights.",
+    "category": "ui",
+    "translation": "表示一组灯光。"
+  },
+  {
+    "name": "Linear dimension parameter",
+    "category": "ui",
+    "translation": "线性标注参数"
+  },
+  {
+    "name": "Represents a collection of linear dimensions.",
+    "category": "ui",
+    "translation": "表示一组线性标注。"
+  },
+  {
+    "name": "Ordinate dimension parameter",
+    "category": "ui",
+    "translation": "坐标标注参数"
+  },
+  {
+    "name": "Represents a collection of ordinate dimensions.",
+    "category": "ui",
+    "translation": "表示一组坐标标注。"
+  },
+  {
+    "name": "Radial dimension parameter",
+    "category": "ui",
+    "translation": "径向标注参数"
+  },
+  {
+    "name": "Represents a collection of radial dimensions.",
+    "category": "ui",
+    "translation": "表示一组径向标注。"
+  },
+  {
+    "name": "Annotation Dot parameter",
+    "category": "ui",
+    "translation": "注解点参数"
+  },
+  {
+    "name": "Represents a collection of Annotation Dots.",
+    "category": "ui",
+    "translation": "表示一组注解点。"
+  },
+  {
+    "name": "Text Entity parameter",
+    "category": "ui",
+    "translation": "文字对象参数"
+  },
+  {
+    "name": "Represents a collection of Text Entities.",
+    "category": "ui",
+    "translation": "表示一组文字对象。"
+  },
+  {
+    "name": "Domain² parameter",
+    "category": "ui",
+    "translation": "二维区间参数"
+  },
+  {
+    "name": "Represents a collection of two-dimensional domains. 2D Domains are typically used to represent surface UV domains. A 2D domain consists of two 1D domains.",
+    "category": "ui",
+    "translation": "表示一组二维区间。二维区间通常用于表示曲面 UV 区间，由两个一维区间组成。"
+  },
+  {
+    "name": "Contains a collection of two-dimensional domains. 2D Domains are typically used to represent surface fragments. A two-dimensional domain consists of two one-dimensional domains.",
+    "category": "ui",
+    "translation": "包含一组二维区间。二维区间通常用于表示曲面片段，由两个一维区间组成。"
+  },
+  {
+    "name": "Vector parameter",
+    "category": "ui",
+    "translation": "向量参数"
+  },
+  {
+    "name": "Arc parameter",
+    "category": "ui",
+    "translation": "圆弧参数"
+  },
+  {
+    "name": "Boolean parameter",
+    "category": "ui",
+    "translation": "布尔参数"
+  },
+  {
+    "name": "Represents a collection of Boolean (True/False) values. Boolean parameters are capable of storing persistent data. You can set the persistent records through the parameter menu.",
+    "category": "ui",
+    "translation": "表示一组布尔值（True/False）。布尔参数可存储持久数据，可通过参数菜单设置。"
+  },
+  {
+    "name": "Box parameter",
+    "category": "ui",
+    "translation": "长方体参数"
+  },
+  {
+    "name": "Represents a collection of oriented Box geometry. Box parameters are capable of storing persistent data. You can set the persistent records through the parameter menu.",
+    "category": "ui",
+    "translation": "表示一组定向长方体。长方体参数可存储持久数据，可通过参数菜单设置。"
+  },
+  {
+    "name": "Brep parameter",
+    "category": "ui",
+    "translation": "Brep 参数"
+  },
+  {
+    "name": "Represents a collection of <a/ href=\"http://en.wikipedia.org/wiki/Boundary_representation\" target=\"_blank\">Brep geometry</a>. Brep stands for 'Boundary REPresentation' and all surfaces and polysurfaces in Rhino are Breps. If a Brep has only one face, it is considered a surface in Grasshopper.",
+    "category": "ui",
+    "translation": "表示一组 Brep 几何体。Brep 即“边界表示”，Rhino 中所有曲面和多重曲面都是 Brep。只有一个面的 Brep 在 Grasshopper 中视为曲面。"
+  },
+  {
+    "name": "Circle parameter",
+    "category": "ui",
+    "translation": "圆参数"
+  },
+  {
+    "name": "Colour parameter",
+    "category": "ui",
+    "translation": "颜色参数"
+  },
+  {
+    "name": "Represents a collection of colour values. Colour parameters are capable of storing persistent data. You can set the persistent records through the parameter menu.",
+    "category": "ui",
+    "translation": "表示一组颜色值。颜色参数可存储持久数据，可通过参数菜单设置。"
+  },
+  {
+    "name": "Complex parameter",
+    "category": "ui",
+    "translation": "复数参数"
+  },
+  {
+    "name": "Represents a collection of complex numbers. Complex parameters are capable of storing persistent data. You can set the persistent records through the parameter menu.",
+    "category": "ui",
+    "translation": "表示一组复数。复数参数可存储持久数据，可通过参数菜单设置。"
+  },
+  {
+    "name": "Set {0}",
+    "category": "ui",
+    "translation": "设置{0}"
+  },
+  {
+    "name": "Curve parameter",
+    "category": "ui",
+    "translation": "曲线参数"
+  },
+  {
+    "name": "Represents a collection of Curve geometry. Curve geometry is the common denominator of all curve types in Grasshopper.",
+    "category": "ui",
+    "translation": "表示一组曲线。曲线是 Grasshopper 中所有曲线类型的通用类型。"
+  },
+  {
+    "name": "Extrusion parameter",
+    "category": "ui",
+    "translation": "挤出体参数"
+  },
+  {
+    "name": "Represents a collection of Extrusion geometry. If an Extrusion has only one face, it is considered a surface in Grasshopper.",
+    "category": "ui",
+    "translation": "表示一组挤出体。只有一个面的挤出体在 Grasshopper 中视为曲面。"
+  },
+  {
+    "name": "Geometry parameter",
+    "category": "ui",
+    "translation": "几何体参数"
+  },
+  {
+    "name": "Represents a collection of 3D Geometry. Since new types of geometry are continually added, the preview and conversion algorithms of this parameter may be incomplete as it fails to recognize some data types that could -in a perfect world- have been treated like regular geometry.",
+    "category": "ui",
+    "translation": "表示一组三维几何体。由于几何类型不断增加，此参数的预览和转换可能无法识别某些数据类型。"
+  },
+  {
+    "name": "Group parameter",
+    "category": "ui",
+    "translation": "群组参数"
+  },
+  {
+    "name": "Represents a collection of grouped geometry.",
+    "category": "ui",
+    "translation": "表示一组成组的几何体。"
+  },
+  {
+    "name": "Guid parameter",
+    "category": "ui",
+    "translation": "Guid 参数"
+  },
+  {
+    "name": "Represents a collection of Guids. Guid parameters are capable of storing persistent data. You can set the persistent records through the parameter menu.",
+    "category": "ui",
+    "translation": "表示一组 Guid。Guid 参数可存储持久数据，可通过参数菜单设置。"
+  },
+  {
+    "name": "Integer parameter",
+    "category": "ui",
+    "translation": "整数参数"
+  },
+  {
+    "name": "Represents a collection of Integer numeric values. Integer parameters are capable of storing persistent data. You can set the persistent records through the parameter menu.",
+    "category": "ui",
+    "translation": "表示一组整数值。整数参数可存储持久数据，可通过参数菜单设置。"
+  },
+  {
+    "name": "Domain parameter",
+    "category": "ui",
+    "translation": "区间参数"
+  },
+  {
+    "name": "Represents a collection of one-dimensional Domains. Domains are typically used to represent curve fragments and continuous numeric ranges. <BR> <BR> A domain consists of two numbers that indicate the limits of the domain, everything in between these number is part of the domain.",
+    "category": "ui",
+    "translation": "表示一组一维区间。区间通常用于表示曲线片段和连续数值范围，由两个表示界限的数构成，两者之间的所有数都属于该区间。"
+  },
+  {
+    "name": "Line parameter",
+    "category": "ui",
+    "translation": "直线参数"
+  },
+  {
+    "name": "Set Multiple Matrices",
+    "category": "ui",
+    "translation": "设置多个矩阵"
+  },
+  {
+    "name": "Mesh parameter",
+    "category": "ui",
+    "translation": "网格参数"
+  },
+  {
+    "name": "Represents a collection of <a/ href=\"http://en.wikipedia.org/wiki/Polygon_mesh\" target=\"_blank\">Mesh geometry</a>. Meshes in Rhino consist solely of triangles and quads. Meshes always contain a vertex array, a normal array (one for each vertex) and a face array. Meshes can optionally contain vertex texture coordinates and colours as well.",
+    "category": "ui",
+    "translation": "表示一组网格几何体。Rhino 网格仅由三角形和四边形组成，始终包含顶点数组、法线数组和面数组，还可包含贴图坐标和颜色。"
+  },
+  {
+    "name": "Set Mesh face",
+    "category": "ui",
+    "translation": "设置网格面"
+  },
+  {
+    "name": "Mesh face parameter",
+    "category": "ui",
+    "translation": "网格面参数"
+  },
+  {
+    "name": "Represents a collection of 3D mesh faces. Mesh face parameters are a utility type that is used for mesh components. It exposes almost no user control.",
+    "category": "ui",
+    "translation": "表示一组三维网格面。网格面参数是网格组件使用的辅助类型，几乎不提供用户控制。"
+  },
+  {
+    "name": "Double parameter",
+    "category": "ui",
+    "translation": "数值参数"
+  },
+  {
+    "name": "Represents a collection of double-precision floating point values (it has got nothing to do with two of anything). Double parameters are capable of storing persistent data. You can set the persistent records through the parameter menu.",
+    "category": "ui",
+    "translation": "表示一组双精度浮点数。数值参数可存储持久数据，可通过参数菜单设置。"
+  },
+  {
+    "name": "Object parameter",
+    "category": "ui",
+    "translation": "对象参数"
+  },
+  {
+    "name": "Represents a collection of... well, anything really. This parameter type will happily eat whatever you decide to feed it. As a result, the preview of this parameter may be incomplete as it might fail to recognize some data types that could -under ideal circumstances- have been displayed in the viewport.",
+    "category": "ui",
+    "translation": "表示一组任意对象。此参数类型接受任何数据，因此预览可能无法显示某些类型。"
+  },
+  {
+    "name": "Set Data Item",
+    "category": "ui",
+    "translation": "设置数据项"
+  },
+  {
+    "name": "Set Multiple Data Items",
+    "category": "ui",
+    "translation": "设置多个数据项"
+  },
+  {
+    "name": "Set one material",
+    "category": "ui",
+    "translation": "设置一个材质"
+  },
+  {
+    "name": "Set material: ",
+    "category": "ui",
+    "translation": "设置材质："
+  },
+  {
+    "name": "Shader parameter",
+    "category": "ui",
+    "translation": "着色器参数"
+  },
+  {
+    "name": "Plane parameter",
+    "category": "ui",
+    "translation": "平面参数"
+  },
+  {
+    "name": "Point parameter",
+    "category": "ui",
+    "translation": "点参数"
+  },
+  {
+    "name": "Point Cloud parameter",
+    "category": "ui",
+    "translation": "点云参数"
+  },
+  {
+    "name": "Represents a collection of <a/ href=\"https://en.wikipedia.org/wiki/Point_cloud\" target=\"_blank\">Point Cloud geometry</a>. Point Clouds in Rhino consist in a set of three-dimension points.Point Clouds can optionally contain colours, normals and a values per point.",
+    "category": "ui",
+    "translation": "表示一组点云几何体。Rhino 点云由一组三维点组成，可包含每点颜色、法线和数值。"
+  },
+  {
+    "name": "Predicate parameter",
+    "category": "ui",
+    "translation": "谓词参数"
+  },
+  {
+    "name": "Represents a collection of <a/ href=\"https://en.wikipedia.org/wiki/Predicate_(mathematical_logic)\" target=\"_blank\">logic predicates</a>. A predicate defines a criteria and determines whether an object meets this criteria",
+    "category": "ui",
+    "translation": "表示一组逻辑谓词。谓词定义一个条件，用于判断对象是否满足该条件。"
+  },
+  {
+    "name": "Rectangle parameter",
+    "category": "ui",
+    "translation": "矩形参数"
+  },
+  {
+    "name": "Script parameter",
+    "category": "ui",
+    "translation": "脚本参数"
+  },
+  {
+    "name": "Represents a collection of Script variables. This parameter type is used in Script components in order to convert and simplify input data. All data in Grasshopper is stored in special classes that make it harder to use the data directly. This parameter type converts a number of Grasshopper types into the corresponding primitive type: (integers, floating point numbers, strings, On3dPoints, OnCircles etc.). <BR><BR> Esoteric types are not converted and will be exposed without translation. Use the utility methods of the scripting language to gain more information regarding input data.",
+    "category": "ui",
+    "translation": "表示一组脚本变量。此参数类型用于脚本组件以转换和简化输入数据，将多种 Grasshopper 类型转换为对应的基本类型（整数、浮点数、字符串、点、圆等）。特殊类型不做转换。"
+  },
+  {
+    "name": "Contains a collection of script-friendly data",
+    "category": "ui",
+    "translation": "包含一组便于脚本使用的数据"
+  },
+  {
+    "name": "Path parameter",
+    "category": "ui",
+    "translation": "路径参数"
+  },
+  {
+    "name": "Surface parameter",
+    "category": "ui",
+    "translation": "曲面参数"
+  },
+  {
+    "name": "Represents a collection of Surface geometry. Surface geometry is the common denominator of all surface types in Grasshopper.",
+    "category": "ui",
+    "translation": "表示一组曲面。曲面是 Grasshopper 中所有曲面类型的通用类型。"
+  },
+  {
+    "name": "Text parameter",
+    "category": "ui",
+    "translation": "文本参数"
+  },
+  {
+    "name": "Represents a collection of Text fragments. String parameters are capable of storing persistent data. You can set the persistent records through the parameter menu.",
+    "category": "ui",
+    "translation": "表示一组文本片段。文本参数可存储持久数据，可通过参数菜单设置。"
+  },
+  {
+    "name": "Time parameter",
+    "category": "ui",
+    "translation": "时间参数"
+  },
+  {
+    "name": "Represents a collection of Time and Date values. Time parameters are capable of storing persistent data. You can set the persistent records through the parameter menu.",
+    "category": "ui",
+    "translation": "表示一组时间和日期值。时间参数可存储持久数据，可通过参数菜单设置。"
+  },
+  {
+    "name": "Transform parameter",
+    "category": "ui",
+    "translation": "变换参数"
+  },
+  {
+    "name": "Represents a collection of three-dimensional linear transforms. Transforms can consist of both affine transformations such as translation and rotations and non-affine transformations such as shearing and tapering.",
+    "category": "ui",
+    "translation": "表示一组三维线性变换，包括平移、旋转等仿射变换以及切变、锥化等非仿射变换。"
+  },
+  {
+    "name": "Set one Transform",
+    "category": "ui",
+    "translation": "设置一个变换"
+  },
+  {
+    "name": "Set multiple Transforms",
+    "category": "ui",
+    "translation": "设置多个变换"
+  },
+  {
+    "name": "Data Receiver",
+    "category": "ui",
+    "translation": "数据接收器"
+  },
+  {
+    "name": "A Data receiver object allows you to transmit data across a Grasshopper network without a visible connection wire. This is useful in cases where the complexity of a network erodes the readability. <BR><BR> By default receiver wires are only drawn when the Object is selected, but you can disable them entirely via the menu.",
+    "category": "ui",
+    "translation": "数据接收器可在 Grasshopper 中无可见连线地传输数据，适合连线复杂、影响可读性的情况。默认仅在选中对象时绘制连线，也可在菜单中完全关闭。"
+  },
+  {
+    "name": "Insert Parameter",
+    "category": "ui",
+    "translation": "插入参数"
+  },
+  {
+    "name": "Remove Parameter",
+    "category": "ui",
+    "translation": "移除参数"
+  },
+  {
+    "name": "Bar Graph",
+    "category": "ui",
+    "translation": "柱状图"
+  },
+  {
+    "name": "The Bar Graph component displays the distribution of a set of numbers. The entire numbe range (as defined by the difference between the smallest and largest numbers in the set) is subdivided into a number of equal-length domains. Then, the amount of numbers contained within each sub-domain determines the height of that domain bar. <BR><BR>The horizontal percent lines indicate what percentage of the entire set is contained within a specific bar. Under typical circumstances, the sum of all bars equals 100%, however, invalid numbers (#NaN) are skipped during bar assignment but they still contribute to the total count. Hence, if you feed #NaN values in the Graph Bar component, the sum of all bars will be less than 100%. If this is the case, a warning will be displayed. <BR><BR>",
+    "category": "ui",
+    "translation": "柱状图组件显示一组数值的分布。整个数值范围被划分为若干等长区间，各区间内的数量决定柱高。水平百分比线表示某柱占总数的百分比。无效数值 (#NaN) 不分配到任何柱但计入总数，此时各柱之和小于 100%，并显示警告。"
+  },
+  {
+    "name": "Boolean switch",
+    "category": "ui",
+    "translation": "布尔开关"
+  },
+  {
+    "name": "Boolean Toggle",
+    "category": "ui",
+    "translation": "布尔切换器"
+  },
+  {
+    "name": "Double click here to toggle the Boolean state",
+    "category": "ui",
+    "translation": "双击此处切换布尔状态"
+  },
+  {
+    "name": "True",
+    "category": "ui",
+    "translation": "真"
+  },
+  {
+    "name": "Button",
+    "category": "ui",
+    "translation": "按钮"
+  },
+  {
+    "name": "Click here to toggle the Button state",
+    "category": "ui",
+    "translation": "单击此处切换按钮状态"
+  },
+  {
+    "name": "Cluster inputs should have at least one recipient.",
+    "category": "ui",
+    "translation": "电池组输入端应至少有一个接收者。"
+  },
+  {
+    "name": "This cluster input provides data to a single recipient.",
+    "category": "ui",
+    "translation": "此电池组输入端向单个接收者提供数据。"
+  },
+  {
+    "name": "Cluster outputs should have at least one source.",
+    "category": "ui",
+    "translation": "电池组输出端应至少有一个来源。"
+  },
+  {
+    "name": "This cluster output receives data from a single source.",
+    "category": "ui",
+    "translation": "此电池组输出端从单个来源接收数据。"
+  },
+  {
+    "name": "This cluster is out-of-date with the file on the disk.",
+    "category": "ui",
+    "translation": "此电池组与磁盘上的文件不一致。"
+  },
+  {
+    "name": "This cluster is out-of-date. Click here to re-load from the disk.",
+    "category": "ui",
+    "translation": "此电池组已过期。单击此处从磁盘重新载入。"
+  },
+  {
+    "name": "This cluster references a file which no longer exists.",
+    "category": "ui",
+    "translation": "此电池组引用的文件已不存在。"
+  },
+  {
+    "name": "This cluster is based on a file which no longer exists.",
+    "category": "ui",
+    "translation": "此电池组所基于的文件已不存在。"
+  },
+  {
+    "name": "Empty Cluster",
+    "category": "ui",
+    "translation": "空电池组"
+  },
+  {
+    "name": "Cluster input parameter",
+    "category": "ui",
+    "translation": "电池组输入参数"
+  },
+  {
+    "name": "Cluster output parameter",
+    "category": "ui",
+    "translation": "电池组输出参数"
+  },
+  {
+    "name": "Colour Channel",
+    "category": "ui",
+    "translation": "颜色通道"
+  },
+  {
+    "name": "Drag to change the colour channel",
+    "category": "ui",
+    "translation": "拖动以改变颜色通道"
+  },
+  {
+    "name": "Eye-Dropper",
+    "category": "ui",
+    "translation": "吸管"
+  },
+  {
+    "name": "Click and drag to pick a colour of the screen",
+    "category": "ui",
+    "translation": "按住拖动拾取屏幕颜色"
+  },
+  {
+    "name": "RGB Space",
+    "category": "ui",
+    "translation": "RGB 空间"
+  },
+  {
+    "name": "Click to pick colours in RGB space",
+    "category": "ui",
+    "translation": "单击在 RGB 空间中拾色"
+  },
+  {
+    "name": "HSV Space",
+    "category": "ui",
+    "translation": "HSV 空间"
+  },
+  {
+    "name": "Click to pick colours in HSV space",
+    "category": "ui",
+    "translation": "单击在 HSV 空间中拾色"
+  },
+  {
+    "name": "Colour Slice",
+    "category": "ui",
+    "translation": "颜色切面"
+  },
+  {
+    "name": "Click and drag to pick the colour on the slice",
+    "category": "ui",
+    "translation": "按住拖动在切面上拾色"
+  },
+  {
+    "name": "Colour swatch",
+    "category": "ui",
+    "translation": "颜色样本"
+  },
+  {
+    "name": "A swatch is a special interface object that allows for quick setting of individual colour values. You can change the colour of a swatch through the context menu.",
+    "category": "ui",
+    "translation": "颜色样本用于快速设置单个颜色值，可通过右键菜单修改颜色。"
+  },
+  {
+    "name": "Colour Wheel",
+    "category": "ui",
+    "translation": "色轮"
+  },
+  {
+    "name": "The input for the Colour Wheel consists of an integer indicating how many colours to generate in a single palette.",
+    "category": "ui",
+    "translation": "色轮的输入是一个整数，指定单个调色板生成的颜色数量。"
+  },
+  {
+    "name": "Data Recorder",
+    "category": "ui",
+    "translation": "数据记录器"
+  },
+  {
+    "name": "Toggle data recording behaviour.",
+    "category": "ui",
+    "translation": "切换数据记录。"
+  },
+  {
+    "name": "Recording is currently enabled",
+    "category": "ui",
+    "translation": "记录已开启"
+  },
+  {
+    "name": "Recording is currently disabled",
+    "category": "ui",
+    "translation": "记录已关闭"
+  },
+  {
+    "name": "Destroy all recorded data.",
+    "category": "ui",
+    "translation": "销毁所有已记录数据。"
+  },
+  {
+    "name": "Digit Scroller",
+    "category": "ui",
+    "translation": "数字滚轮"
+  },
+  {
+    "name": "A scroller is a special interface object that allows for quick setting of individual numeric values. You can change the values by dragging the digits up or down, by dragging the radix point left and right, by clicking on the sign symbol or by double clicking and entering a numeric expression. Note that scroller only have output grips.",
+    "category": "ui",
+    "translation": "数字滚轮用于快速设置单个数值。可上下拖动数位、左右拖动小数点、单击符号，或双击输入数值表达式。滚轮只有输出端。"
+  },
+  {
+    "name": "Geometry Pipeline",
+    "category": "ui",
+    "translation": "几何管道"
+  },
+  {
+    "name": "Double click to change the layer filter",
+    "category": "ui",
+    "translation": "双击修改图层过滤器"
+  },
+  {
+    "name": "Double click to change the name filter",
+    "category": "ui",
+    "translation": "双击修改名称过滤器"
+  },
+  {
+    "name": "Double click to toggle the point-type filter",
+    "category": "ui",
+    "translation": "双击切换点类型过滤"
+  },
+  {
+    "name": "Double click to toggle the curve-type filter",
+    "category": "ui",
+    "translation": "双击切换曲线类型过滤"
+  },
+  {
+    "name": "Double click to toggle the brep-type filter",
+    "category": "ui",
+    "translation": "双击切换 Brep 类型过滤"
+  },
+  {
+    "name": "Double click to toggle the mesh-type filter",
+    "category": "ui",
+    "translation": "双击切换网格类型过滤"
+  },
+  {
+    "name": "Unnamed Geometry Cache",
+    "category": "ui",
+    "translation": "未命名几何缓存"
+  },
+  {
+    "name": "Click here to bake the geometry cache.",
+    "category": "ui",
+    "translation": "单击此处烘焙几何缓存。"
+  },
+  {
+    "name": "Gradient Control",
+    "category": "ui",
+    "translation": "渐变控制器"
+  },
+  {
+    "name": "Gradient controls allow you to define a colour gradient within a numeric domain. By default the unit domain (0.0 ~ 1.0) is used, but this can be adjusted via the L0 and L1 input parameters.",
+    "category": "ui",
+    "translation": "渐变控制器用于在数值区间内定义颜色渐变。默认使用单位区间 (0.0~1.0)，可通过 L0 和 L1 输入调整。"
+  },
+  {
+    "name": "Graph mapper",
+    "category": "ui",
+    "translation": "图表映射器"
+  },
+  {
+    "name": "Select image to sample",
+    "category": "ui",
+    "translation": "选择要采样的图像"
+  },
+  {
+    "name": "Image sampler",
+    "category": "ui",
+    "translation": "图像采样器"
+  },
+  {
+    "name": "Click here to show all currently available paths",
+    "category": "ui",
+    "translation": "单击此处显示当前所有可用路径"
+  },
+  {
+    "name": "Click and drag to adjust the selected item within the current list",
+    "category": "ui",
+    "translation": "按住拖动调整当前列表中的选中项"
+  },
+  {
+    "name": "Jump To: Nowhere",
+    "category": "ui",
+    "translation": "跳转到：无"
+  },
+  {
+    "name": "Isolated jump object",
+    "category": "ui",
+    "translation": "孤立的跳转对象"
+  },
+  {
+    "name": "This jump object is lonely. You must create a copy before you can jump between them.",
+    "category": "ui",
+    "translation": "此跳转对象是孤立的，需复制一个才能在两者间跳转。"
+  },
+  {
+    "name": "Jump To: Unnamed",
+    "category": "ui",
+    "translation": "跳转到：未命名"
+  },
+  {
+    "name": "Jump between different locations",
+    "category": "ui",
+    "translation": "在不同位置间跳转"
+  },
+  {
+    "name": "Double click to jump to the next target in the jump sequence.",
+    "category": "ui",
+    "translation": "双击跳到跳转序列中的下一个目标。"
+  },
+  {
+    "name": "Number slider",
+    "category": "ui",
+    "translation": "数字滑块"
+  },
+  {
+    "name": "Doubleclick Me!",
+    "category": "ui",
+    "translation": "双击我！"
+  },
+  {
+    "name": "Folder for animation output",
+    "category": "ui",
+    "translation": "动画输出文件夹"
+  },
+  {
+    "name": "Top Margin",
+    "category": "ui",
+    "translation": "上边距"
+  },
+  {
+    "name": "Drag to adjust the spacing between the top of the panel and the content",
+    "category": "ui",
+    "translation": "拖动调整面板顶部与内容的间距"
+  },
+  {
+    "name": "Left Margin",
+    "category": "ui",
+    "translation": "左边距"
+  },
+  {
+    "name": "Drag to adjust the spacing between the left of the panel and the content",
+    "category": "ui",
+    "translation": "拖动调整面板左侧与内容的间距"
+  },
+  {
+    "name": "Right Margin",
+    "category": "ui",
+    "translation": "右边距"
+  },
+  {
+    "name": "Drag to adjust the spacing between the right of the panel and the content",
+    "category": "ui",
+    "translation": "拖动调整面板右侧与内容的间距"
+  },
+  {
+    "name": "No data was collected…",
+    "category": "ui",
+    "translation": "未收集到数据"
+  },
+  {
+    "name": "Text Panel",
+    "category": "ui",
+    "translation": "文本面板"
+  },
+  {
+    "name": "Global Trigger Lock",
+    "category": "ui",
+    "translation": "全局触发器锁定"
+  },
+  {
+    "name": "All triggers are out of commision due to a global lock.",
+    "category": "ui",
+    "translation": "由于全局锁定，所有触发器均停止工作。"
+  },
+  {
+    "name": "Lock Target Objects",
+    "category": "ui",
+    "translation": "锁定目标对象"
+  },
+  {
+    "name": "All target objects are currently locked between trigger events.",
+    "category": "ui",
+    "translation": "触发事件之间所有目标对象处于锁定状态。"
+  },
+  {
+    "name": "Free Target Objects",
+    "category": "ui",
+    "translation": "解锁目标对象"
+  },
+  {
+    "name": "Target objects are currently not locked between trigger events.",
+    "category": "ui",
+    "translation": "触发事件之间目标对象不锁定。"
+  },
+  {
+    "name": "Manual Mode",
+    "category": "ui",
+    "translation": "手动模式"
+  },
+  {
+    "name": "Target objects are triggered manually.",
+    "category": "ui",
+    "translation": "手动触发目标对象。"
+  },
+  {
+    "name": "Scheduled Mode",
+    "category": "ui",
+    "translation": "定时模式"
+  },
+  {
+    "name": "Target objects are triggered automatically based on a schedule.",
+    "category": "ui",
+    "translation": "按计划自动触发目标对象。"
+  },
+  {
+    "name": "Trigger Update",
+    "category": "ui",
+    "translation": "触发更新"
+  },
+  {
+    "name": "Trigger a single update on all target objects.",
+    "category": "ui",
+    "translation": "对所有目标对象触发一次更新。"
+  },
+  {
+    "name": "Resume Scheduled Updates",
+    "category": "ui",
+    "translation": "恢复定时更新"
+  },
+  {
+    "name": "Start the automatic schedule based on the specified interval.",
+    "category": "ui",
+    "translation": "按指定间隔启动自动计划。"
+  },
+  {
+    "name": "Pause Scheduled Updates",
+    "category": "ui",
+    "translation": "暂停定时更新"
+  },
+  {
+    "name": "Suspend the automatic schedule until further notice.",
+    "category": "ui",
+    "translation": "暂停自动计划直到另行操作。"
+  },
+  {
+    "name": "Add Trigger Target",
+    "category": "ui",
+    "translation": "添加触发目标"
+  },
+  {
+    "name": "Drag from here to associate a target object with this trigger, or trace over a connection whilst holding CONTROL to remove an association.",
+    "category": "ui",
+    "translation": "从此处拖动以将目标对象关联到触发器；按住 CONTROL 划过连线可移除关联。"
+  },
+  {
+    "name": "Trigger Object",
+    "category": "ui",
+    "translation": "触发器对象"
+  },
+  {
+    "name": "Triggers are blocked",
+    "category": "ui",
+    "translation": "触发器已阻止"
+  },
+  {
+    "name": "Triggers are free",
+    "category": "ui",
+    "translation": "触发器已放开"
+  },
+  {
+    "name": "Numeric domain for all values",
+    "category": "ui",
+    "translation": "所有数值的数值区间"
+  },
+  {
+    "name": "Variable Parameter ZUI",
+    "category": "ui",
+    "translation": "可变参数缩放界面"
+  },
+  {
+    "name": "Grasshopper has found two identical files. Only one of these can be loaded. You can either choose to load one of these files this time and be confronted with this message again the next time Grasshopper starts, or you can choose to delete one of them now.",
+    "category": "ui",
+    "translation": "Grasshopper 发现两个相同的文件，只能载入其中一个。可以本次载入其一（下次启动仍会提示），或现在删除其中一个。"
+  },
+  {
+    "name": "Grasshopper has found two different files with the same name. It is technically possible that they represent two different files entirely but it is more likely they are two different versions of the same file.",
+    "category": "ui",
+    "translation": "Grasshopper 发现两个同名的不同文件。它们可能是完全不同的文件，但更可能是同一文件的两个版本。"
+  },
+  {
+    "name": "Curvature Graph",
+    "category": "ui",
+    "translation": "曲率图"
+  },
+  {
+    "name": "Renders a standard Rhino Curvature Graph. See the Rhino helpfile for details on settings.",
+    "category": "ui",
+    "translation": "绘制标准 Rhino 曲率图。设置详情见 Rhino 帮助。"
+  },
+  {
+    "name": "Point List",
+    "category": "ui",
+    "translation": "点列表"
+  },
+  {
+    "name": "This component will draw a list of points as a collection of floating index numbers with connecting lines. The indices represent the index of a point within its own data branch. Thus, it is possible to have more than one point with the same index inside a single parameter. <BR><BR> You can disable/enable index numbers and connector lines via the component menu.",
+    "category": "ui",
+    "translation": "此组件将点列表绘制为浮动索引编号和连接线。索引表示点在其数据分支中的序号，因此同一参数内可能有多个点索引相同。可通过组件菜单开关编号和连接线。"
+  },
+  {
+    "name": "Remove empty branches",
+    "category": "ui",
+    "translation": "移除空分支"
+  },
+  {
+    "name": "Tree to clean synchronously with T",
+    "category": "ui",
+    "translation": "要与 T 同步清理的树"
+  },
+  {
+    "name": "Tree cleaned synchronously with T",
+    "category": "ui",
+    "translation": "与 T 同步清理后的树"
+  },
+  {
+    "name": "Limit path collapse to indices at the start of the path only.",
+    "category": "ui",
+    "translation": "仅折叠路径开头的索引。"
+  },
+  {
+    "name": "Path of flattened tree",
+    "category": "ui",
+    "translation": "拍平树的路径"
+  },
+  {
+    "name": "First branch in tree",
+    "category": "ui",
+    "translation": "树中第 1 个分支"
+  },
+  {
+    "name": "Second branch in tree",
+    "category": "ui",
+    "translation": "树中第 2 个分支"
+  },
+  {
+    "name": "Third branch in tree",
+    "category": "ui",
+    "translation": "树中第 3 个分支"
+  },
+  {
+    "name": "Fourth branch in tree",
+    "category": "ui",
+    "translation": "树中第 4 个分支"
+  },
+  {
+    "name": "Fifth branch in tree",
+    "category": "ui",
+    "translation": "树中第 5 个分支"
+  },
+  {
+    "name": "Sixth branch in tree",
+    "category": "ui",
+    "translation": "树中第 6 个分支"
+  },
+  {
+    "name": "Seventh branch in tree",
+    "category": "ui",
+    "translation": "树中第 7 个分支"
+  },
+  {
+    "name": "Eighth branch in tree",
+    "category": "ui",
+    "translation": "树中第 8 个分支"
+  },
+  {
+    "name": "Ninth branch in tree",
+    "category": "ui",
+    "translation": "树中第 9 个分支"
+  },
+  {
+    "name": "Tenth branch in tree",
+    "category": "ui",
+    "translation": "树中第 10 个分支"
+  },
+  {
+    "name": "Data Dam",
+    "category": "ui",
+    "translation": "数据闸门"
+  },
+  {
+    "name": "Click here to transfer data from inputs to outputs",
+    "category": "ui",
+    "translation": "单击此处将数据从输入端传到输出端"
+  },
+  {
+    "name": "Data is already up to date, you do not need to click here",
+    "category": "ui",
+    "translation": "数据已是最新，无需单击"
+  },
+  {
+    "name": "Data to buffer",
+    "category": "ui",
+    "translation": "要缓冲的数据"
+  },
+  {
+    "name": "Buffered data",
+    "category": "ui",
+    "translation": "缓冲后的数据"
+  },
+  {
+    "name": "Text tags",
+    "category": "ui",
+    "translation": "文字标签"
+  },
+  {
+    "name": "A text tag component allows you to draw text in the viewport as feedback items. Text and location are specified as input parameters. When text tags are baked they turn into Text Dots.",
+    "category": "ui",
+    "translation": "文字标签组件可在视口中绘制文字作为反馈。文字和位置由输入参数指定。烘焙后变为注解点。"
+  },
+  {
+    "name": "Tag Size: ",
+    "category": "ui",
+    "translation": "标签大小："
+  },
+  {
+    "name": "A text tag component allows you to draw little Strings in the viewport as feedback items. Text and location are specified as input parameters. When text tags are baked they turn into Text Dots.",
+    "category": "ui",
+    "translation": "文字标签组件可在视口中绘制短文字作为反馈。文字和位置由输入参数指定。烘焙后变为注解点。"
+  },
+  {
+    "name": "Keep Both",
+    "category": "ui",
+    "translation": "两者都保留"
+  },
+  {
+    "name": "Replace",
+    "category": "ui",
+    "translation": "替换"
+  },
+  {
+    "name": "Cancel",
+    "category": "ui",
+    "translation": "取消"
+  },
+  {
+    "name": "Stop asking and just overwrite the file in the future.",
+    "category": "ui",
+    "translation": "以后不再询问，直接覆盖文件。"
+  },
+  {
+    "name": "File Overwrite Warning",
+    "category": "ui",
+    "translation": "文件覆盖警告"
+  },
+  {
+    "name": "Publish To Remote Panel",
+    "category": "ui",
+    "translation": "发布到远程面板"
+  },
+  {
+    "name": "Handle Count",
+    "category": "ui",
+    "translation": "句柄数"
+  },
+  {
+    "name": "Caches",
+    "category": "ui",
+    "translation": "缓存"
+  },
+  {
+    "name": "ID Ref Count",
+    "category": "ui",
+    "translation": "ID 引用计数"
+  },
+  {
+    "name": "MRU Server",
+    "category": "ui",
+    "translation": "最近文件服务器"
+  },
+  {
+    "name": "Document Server",
+    "category": "ui",
+    "translation": "文档服务器"
+  },
+  {
+    "name": "Cursor Cache",
+    "category": "ui",
+    "translation": "光标缓存"
+  },
+  {
+    "name": "Settings Cache",
+    "category": "ui",
+    "translation": "设置缓存"
+  },
+  {
+    "name": "Icon Cache",
+    "category": "ui",
+    "translation": "图标缓存"
+  },
+  {
+    "name": "Component Cache",
+    "category": "ui",
+    "translation": "组件缓存"
+  },
+  {
+    "name": "Win Process",
+    "category": "ui",
+    "translation": "Windows 进程"
+  },
+  {
+    "name": "Grasshopper Process data",
+    "category": "ui",
+    "translation": "Grasshopper 进程数据"
+  },
+  {
+    "name": "none",
+    "category": "ui",
+    "translation": "无"
+  },
+  {
+    "name": "Set Earth coordinates by city",
+    "category": "ui",
+    "translation": "按城市设置地球坐标"
+  },
+  {
+    "name": "Viewport parameter",
+    "category": "ui",
+    "translation": "视口参数"
+  },
+  {
+    "name": "Represents a collection of camera frustums. Viewport parameters are capable of storing persistent data. You can set the persistent records through the parameter menu.",
+    "category": "ui",
+    "translation": "表示一组相机视锥。视口参数可存储持久数据，可通过参数菜单设置。"
+  },
+  {
+    "name": "Display Colour",
+    "category": "ui",
+    "translation": "显示颜色"
+  },
+  {
+    "name": "Drafting Colour",
+    "category": "ui",
+    "translation": "制图颜色"
+  },
+  {
+    "name": "Cluster Document",
+    "category": "ui",
+    "translation": "电池组文档"
+  },
+  {
+    "name": "Solution Aborted",
+    "category": "ui",
+    "translation": "解算已中止"
+  },
+  {
+    "name": "Enable Preview",
+    "category": "ui",
+    "translation": "开启预览"
+  },
+  {
+    "name": "Enable preview for all selected objects",
+    "category": "ui",
+    "translation": "开启所有选中对象的预览"
+  },
+  {
+    "name": "Disable Preview",
+    "category": "ui",
+    "translation": "关闭预览"
+  },
+  {
+    "name": "Disable preview for all selected objects",
+    "category": "ui",
+    "translation": "关闭所有选中对象的预览"
+  },
+  {
+    "name": "Bake geometry in all selected objects",
+    "category": "ui",
+    "translation": "烘焙所有选中对象中的几何体"
+  },
+  {
+    "name": "Zoom to preview geometry of all selected objects",
+    "category": "ui",
+    "translation": "缩放到所有选中对象的预览几何体"
+  },
+  {
+    "name": "Create a group containing all selected objects",
+    "category": "ui",
+    "translation": "创建包含所有选中对象的群组"
+  },
+  {
+    "name": "Convert all selected objects into a cluster",
+    "category": "ui",
+    "translation": "将所有选中对象转换为电池组"
+  },
+  {
+    "name": "Search the document for components and parameters",
+    "category": "ui",
+    "translation": "在文档中搜索组件和参数"
+  },
+  {
+    "name": "Navigate the document using a scaled down map",
+    "category": "ui",
+    "translation": "用缩略地图浏览文档"
+  },
+  {
+    "name": "Disable Solver",
+    "category": "ui",
+    "translation": "禁用解算器"
+  },
+  {
+    "name": "Disable the global Grasshopper solver",
+    "category": "ui",
+    "translation": "禁用全局 Grasshopper 解算器"
+  },
+  {
+    "name": "Enable Solver",
+    "category": "ui",
+    "translation": "启用解算器"
+  },
+  {
+    "name": "Enable the global Grasshopper solver",
+    "category": "ui",
+    "translation": "启用全局 Grasshopper 解算器"
+  },
+  {
+    "name": "Force all objects in the document to recompute",
+    "category": "ui",
+    "translation": "强制文档中所有对象重新计算"
+  },
+  {
+    "name": "Navigation Pane",
+    "category": "ui",
+    "translation": "导航面板"
+  },
+  {
+    "name": "Anchor",
+    "category": "ui",
+    "translation": "锚点"
+  },
+  {
+    "name": "Name",
+    "category": "ui",
+    "translation": "名称"
+  },
+  {
+    "name": "Named View Editor",
+    "category": "ui",
+    "translation": "命名视图编辑器"
+  },
+  {
+    "name": "Display Incompatible",
+    "category": "ui",
+    "translation": "显示不兼容项"
+  },
+  {
+    "name": "Display Obsolete",
+    "category": "ui",
+    "translation": "显示已弃用项"
+  },
+  {
+    "name": "Legacy menu",
+    "category": "ui",
+    "translation": "旧版菜单"
+  },
+  {
+    "name": "Reset",
+    "category": "ui",
+    "translation": "重置"
+  },
+  {
+    "name": "Load Protection",
+    "category": "ui",
+    "translation": "加载保护"
+  },
+  {
+    "name": "This plugin is currently load protected.",
+    "category": "ui",
+    "translation": "此插件当前受加载保护。"
+  },
+  {
+    "name": "This plugin will be loaded automatically.",
+    "category": "ui",
+    "translation": "此插件将自动加载。"
+  },
+  {
+    "name": "Load Mechanism",
+    "category": "ui",
+    "translation": "加载机制"
+  },
+  {
+    "name": "This plugin is allowed to choose what loading method is most appropriate.",
+    "category": "ui",
+    "translation": "允许此插件自行选择最合适的加载方式。"
+  },
+  {
+    "name": "This plugin will be loaded using the default Grasshopper loading setting.",
+    "category": "ui",
+    "translation": "此插件将按 Grasshopper 默认设置加载。"
+  },
+  {
+    "name": "This plugin will be loaded directly off the disc.",
+    "category": "ui",
+    "translation": "此插件将直接从磁盘加载。"
+  },
+  {
+    "name": "This plugin will be copied into memory prior to loading.",
+    "category": "ui",
+    "translation": "此插件将先复制到内存再加载。"
+  },
+  {
+    "name": "This item is currently recording.",
+    "category": "ui",
+    "translation": "此项正在记录快捷键。"
+  },
+  {
+    "name": "Click here to assign the new shortcut.",
+    "category": "ui",
+    "translation": "单击此处指定新快捷键。"
+  },
+  {
+    "name": "Click here to revert to the old shortcut.",
+    "category": "ui",
+    "translation": "单击此处恢复原快捷键。"
+  },
+  {
+    "name": "Click to start recording shortcut keys.",
+    "category": "ui",
+    "translation": "单击开始录制快捷键。"
+  },
+  {
+    "name": "This menu item does not support shortcuts.",
+    "category": "ui",
+    "translation": "此菜单项不支持快捷键。"
+  },
+  {
+    "name": "Show Parameter submenus",
+    "category": "ui",
+    "translation": "显示参数子菜单"
+  },
+  {
+    "name": "Remove all files",
+    "category": "ui",
+    "translation": "移除所有文件"
+  },
+  {
+    "name": "Remove missing files",
+    "category": "ui",
+    "translation": "移除缺失文件"
+  },
+  {
+    "name": "Show obscure components",
+    "category": "ui",
+    "translation": "显示生僻组件"
+  },
+  {
+    "name": "Show icon separators",
+    "category": "ui",
+    "translation": "显示图标分隔线"
+  },
+  {
+    "name": "Show component tabs",
+    "category": "ui",
+    "translation": "显示组件选项卡"
+  },
+  {
+    "name": "Show tab icons",
+    "category": "ui",
+    "translation": "显示选项卡图标"
+  },
+  {
+    "name": "Solver Undo",
+    "category": "ui",
+    "translation": "解算撤销"
+  },
+  {
+    "name": "Show Align widget",
+    "category": "ui",
+    "translation": "显示对齐小部件"
+  },
+  {
+    "name": "Phone",
+    "category": "ui",
+    "translation": "电话"
+  },
+  {
+    "name": "E-mail",
+    "category": "ui",
+    "translation": "电子邮件"
+  },
+  {
+    "name": "Website",
+    "category": "ui",
+    "translation": "网站"
+  },
+  {
+    "name": "Address",
+    "category": "ui",
+    "translation": "地址"
+  },
+  {
+    "name": "Copyright",
+    "category": "ui",
+    "translation": "版权"
+  },
+  {
+    "name": "Company",
+    "category": "ui",
+    "translation": "公司"
+  },
+  {
+    "name": "Enable AutoSave",
+    "category": "ui",
+    "translation": "启用自动保存"
+  },
+  {
+    "name": "On document unload event",
+    "category": "ui",
+    "translation": "文档卸载时"
+  },
+  {
+    "name": "On object added event",
+    "category": "ui",
+    "translation": "添加对象时"
+  },
+  {
+    "name": "On object deleted event",
+    "category": "ui",
+    "translation": "删除对象时"
+  },
+  {
+    "name": "On data mapping event",
+    "category": "ui",
+    "translation": "数据映射时"
+  },
+  {
+    "name": "On wire event",
+    "category": "ui",
+    "translation": "连线改变时"
+  },
+  {
+    "name": "On object changed event",
+    "category": "ui",
+    "translation": "对象改变时"
+  },
+  {
+    "name": "Delete",
+    "category": "ui",
+    "translation": "删除"
+  },
+  {
+    "name": "Show",
+    "category": "ui",
+    "translation": "显示"
+  },
+  {
+    "name": "X unassociated files",
+    "category": "ui",
+    "translation": "X 个无关联文件"
+  },
+  {
+    "name": "X recovery files",
+    "category": "ui",
+    "translation": "X 个恢复文件"
+  },
+  {
+    "name": "No recovery files",
+    "category": "ui",
+    "translation": "无恢复文件"
+  },
+  {
+    "name": "1 recovery file",
+    "category": "ui",
+    "translation": "1 个恢复文件"
+  },
+  {
+    "name": "No unassociated files",
+    "category": "ui",
+    "translation": "无未关联文件"
+  },
+  {
+    "name": "1 unassociated file",
+    "category": "ui",
+    "translation": "1 个未关联文件"
+  },
+  {
+    "name": "Only draw selected objects",
+    "category": "ui",
+    "translation": "仅绘制选中对象"
+  },
+  {
+    "name": "Show Compass widget",
+    "category": "ui",
+    "translation": "显示指南针小部件"
+  },
+  {
+    "name": "Draw object bubbles",
+    "category": "ui",
+    "translation": "绘制对象气泡"
+  },
+  {
+    "name": "Selected",
+    "category": "ui",
+    "translation": "选中"
+  },
+  {
+    "name": "Normal",
+    "category": "ui",
+    "translation": "正常"
+  },
+  {
+    "name": "Show Markov widget",
+    "category": "ui",
+    "translation": "显示马尔可夫小部件"
+  },
+  {
+    "name": "Suggestions",
+    "category": "ui",
+    "translation": "建议数"
+  },
+  {
+    "name": "Docking corner",
+    "category": "ui",
+    "translation": "停靠角落"
+  },
+  {
+    "name": "Show Messages widget",
+    "category": "ui",
+    "translation": "显示消息小部件"
+  },
+  {
+    "name": "E - Upper",
+    "category": "ui",
+    "translation": "E - 上限"
+  },
+  {
+    "name": "E - Lower",
+    "category": "ui",
+    "translation": "E - 下限"
+  },
+  {
+    "name": "E - Decimals",
+    "category": "ui",
+    "translation": "E - 小数位"
+  },
+  {
+    "name": "Special case Pi",
+    "category": "ui",
+    "translation": "Pi 特殊显示"
+  },
+  {
+    "name": "Special case integers",
+    "category": "ui",
+    "translation": "整数特殊显示"
+  },
+  {
+    "name": "D - Decimals",
+    "category": "ui",
+    "translation": "D - 小数位"
+  },
+  {
+    "name": "Changes to formatting will not take effect until the solution is recomputed.",
+    "category": "ui",
+    "translation": "格式更改需重新解算后生效。"
+  },
+  {
+    "name": "Template overrides these settings.",
+    "category": "ui",
+    "translation": "模板覆盖了这些设置。"
+  },
+  {
+    "name": "Template file warning",
+    "category": "ui",
+    "translation": "模板文件警告"
+  },
+  {
+    "name": "Custom preview meshes",
+    "category": "ui",
+    "translation": "自定义预览网格"
+  },
+  {
+    "name": "Rhino preview meshes",
+    "category": "ui",
+    "translation": "Rhino 预览网格"
+  },
+  {
+    "name": "Smooth preview meshes",
+    "category": "ui",
+    "translation": "光滑预览网格"
+  },
+  {
+    "name": "Coarse preview meshes",
+    "category": "ui",
+    "translation": "粗糙预览网格"
+  },
+  {
+    "name": "Display Gumballs",
+    "category": "ui",
+    "translation": "显示操作轴"
+  },
+  {
+    "name": "No preview meshes",
+    "category": "ui",
+    "translation": "无预览网格"
+  },
+  {
+    "name": "Show Profiler widget",
+    "category": "ui",
+    "translation": "显示性能分析小部件"
+  },
+  {
+    "name": "No filtering of explicit content whatsoever (think George Carlin and you get the idea).",
+    "category": "ui",
+    "translation": "完全不过滤露骨内容。"
+  },
+  {
+    "name": "Overtly explicit content will not be shown in the Grasshopper interface.",
+    "category": "ui",
+    "translation": "不在 Grasshopper 界面显示过于露骨的内容。"
+  },
+  {
+    "name": "Content of an unsubtle nature will not be shown in the Grasshopper interface.",
+    "category": "ui",
+    "translation": "不在 Grasshopper 界面显示不含蓄的内容。"
+  },
+  {
+    "name": "Practically all ambiguous content will not be shown in the Grasshopper interface.",
+    "category": "ui",
+    "translation": "几乎所有含糊内容都不会在 Grasshopper 界面显示。"
+  },
+  {
+    "name": "Anything that could even remotely be interpreted as inappropriate will not be shown in the Grasshopper interface.",
+    "category": "ui",
+    "translation": "任何可能被视为不当的内容都不会在 Grasshopper 界面显示。"
+  },
+  {
+    "name": "Unset filter level, please adjust the slider.",
+    "category": "ui",
+    "translation": "未设置过滤级别，请调整滑块。"
+  },
+  {
+    "name": "Template to use when creating a new file.",
+    "category": "ui",
+    "translation": "新建文件时使用的模板。"
+  },
+  {
+    "name": "Set the zoom level at which Canvas ZUI elements are shown/hidden.",
+    "category": "ui",
+    "translation": "设置画布缩放界面元素显示/隐藏的缩放级别。"
+  },
+  {
+    "name": "Components",
+    "category": "ui",
+    "translation": "组件"
+  },
+  {
+    "name": "Limit value to range",
+    "category": "ui",
+    "translation": "将数值限制在范围内"
+  },
+  {
+    "name": "Grasshopper Help",
+    "category": "ui",
+    "translation": "Grasshopper 帮助"
+  },
+  {
+    "name": "Help popup",
+    "category": "ui",
+    "translation": "帮助弹窗"
+  },
+  {
+    "name": "ms",
+    "category": "ui",
+    "translation": "毫秒"
+  },
+  {
+    "name": "Second",
+    "category": "ui",
+    "translation": "秒"
+  },
+  {
+    "name": "Minute",
+    "category": "ui",
+    "translation": "分"
+  },
+  {
+    "name": "Hour",
+    "category": "ui",
+    "translation": "时"
+  },
+  {
+    "name": "Day",
+    "category": "ui",
+    "translation": "日"
+  },
+  {
+    "name": "Month",
+    "category": "ui",
+    "translation": "月"
+  },
+  {
+    "name": "Year",
+    "category": "ui",
+    "translation": "年"
+  },
+  {
+    "name": "Grasshopper Debug Log",
+    "category": "ui",
+    "translation": "Grasshopper 调试日志"
+  },
+  {
+    "name": "Canvas fps test",
+    "category": "ui",
+    "translation": "画布帧率测试"
+  },
+  {
+    "name": "blank",
+    "category": "ui",
+    "translation": "空白"
+  },
+  {
+    "name": "Grasshopper - No document…",
+    "category": "ui",
+    "translation": "Grasshopper - 无文档"
+  },
+  {
+    "name": "All these files are available from the Help menu as well.",
+    "category": "ui",
+    "translation": "这些文件也都可从帮助菜单访问。"
+  },
+  {
+    "name": "Show the tutorial browser when Grasshopper starts.",
+    "category": "ui",
+    "translation": "Grasshopper 启动时显示教程浏览器。"
+  },
+  {
+    "name": "Getting started with Grasshopper…",
+    "category": "ui",
+    "translation": "Grasshopper 入门"
+  },
+  {
+    "name": "Save && Return",
+    "category": "ui",
+    "translation": "保存并返回"
+  },
+  {
+    "name": "Save Document",
+    "category": "ui",
+    "translation": "保存文档"
+  },
+  {
+    "name": "Close",
+    "category": "ui",
+    "translation": "关闭"
+  },
+  {
+    "name": "Insert Cluster…",
+    "category": "ui",
+    "translation": "插入电池组"
+  },
+  {
+    "name": "Undo",
+    "category": "ui",
+    "translation": "撤销"
+  },
+  {
+    "name": "Redo",
+    "category": "ui",
+    "translation": "重做"
+  },
+  {
+    "name": "Recent Files",
+    "category": "ui",
+    "translation": "最近文件"
+  },
+  {
+    "name": "Open",
+    "category": "ui",
+    "translation": "打开"
+  },
+  {
+    "name": "Focus on All objects",
+    "category": "ui",
+    "translation": "聚焦所有对象"
+  },
+  {
+    "name": "Zoom Selected",
+    "category": "ui",
+    "translation": "缩放到选中"
+  },
+  {
+    "name": "Focus on Upper Left",
+    "category": "ui",
+    "translation": "聚焦左上"
+  },
+  {
+    "name": "Focus on Upper Right",
+    "category": "ui",
+    "translation": "聚焦右上"
+  },
+  {
+    "name": "Focus on Lower Left",
+    "category": "ui",
+    "translation": "聚焦左下"
+  },
+  {
+    "name": "Focus on Lower Right",
+    "category": "ui",
+    "translation": "聚焦右下"
+  },
+  {
+    "name": "Zoom on Preview",
+    "category": "ui",
+    "translation": "缩放到预览"
+  },
+  {
+    "name": "Add View",
+    "category": "ui",
+    "translation": "添加视图"
+  },
+  {
+    "name": "Sketch",
+    "category": "ui",
+    "translation": "手绘"
+  },
+  {
+    "name": "Preview Mesh Quality",
+    "category": "ui",
+    "translation": "预览网格质量"
+  },
+  {
+    "name": "Disable Meshing",
+    "category": "ui",
+    "translation": "禁用网格化"
+  },
+  {
+    "name": "Low Quality",
+    "category": "ui",
+    "translation": "低质量"
+  },
+  {
+    "name": "High Quality",
+    "category": "ui",
+    "translation": "高质量"
+  },
+  {
+    "name": "Document Quality",
+    "category": "ui",
+    "translation": "文档质量"
+  },
+  {
+    "name": "Custom Quality",
+    "category": "ui",
+    "translation": "自定义质量"
+  },
+  {
+    "name": "Edit Custom Quality…",
+    "category": "ui",
+    "translation": "编辑自定义质量"
+  },
+  {
+    "name": "Bump Preview",
+    "category": "ui",
+    "translation": "点曲线前置"
+  },
+  {
+    "name": "Document preview settings…",
+    "category": "ui",
+    "translation": "文档预览设置"
+  },
+  {
+    "name": "Boundary",
+    "category": "ui",
+    "translation": "边界"
+  },
+  {
+    "name": "Shaded",
+    "category": "ui",
+    "translation": "着色"
+  },
+  {
+    "name": "Wireframe",
+    "category": "ui",
+    "translation": "线框"
+  },
+  {
+    "name": "File",
+    "category": "ui",
+    "translation": "文件"
+  },
+  {
+    "name": "New Document",
+    "category": "ui",
+    "translation": "新建文档"
+  },
+  {
+    "name": "Open Document…",
+    "category": "ui",
+    "translation": "打开文档"
+  },
+  {
+    "name": "Save Document As…",
+    "category": "ui",
+    "translation": "文档另存为"
+  },
+  {
+    "name": "Save Backup",
+    "category": "ui",
+    "translation": "保存备份"
+  },
+  {
+    "name": "Export Quick Image...",
+    "category": "ui",
+    "translation": "导出快速图像"
+  },
+  {
+    "name": "Export Hi-Res Image…",
+    "category": "ui",
+    "translation": "导出高清图像"
+  },
+  {
+    "name": "Document Properties…",
+    "category": "ui",
+    "translation": "文档属性"
+  },
+  {
+    "name": "Create User Object…",
+    "category": "ui",
+    "translation": "创建用户对象"
+  },
+  {
+    "name": "Insert Cluster Into File…",
+    "category": "ui",
+    "translation": "将电池组插入文件"
+  },
+  {
+    "name": "Ribbon Tab Icons",
+    "category": "ui",
+    "translation": "功能区选项卡图标"
+  },
+  {
+    "name": "Show In Folder",
+    "category": "ui",
+    "translation": "在文件夹中显示"
+  },
+  {
+    "name": "Special Folders",
+    "category": "ui",
+    "translation": "特殊文件夹"
+  },
+  {
+    "name": "Components Folder",
+    "category": "ui",
+    "translation": "组件文件夹"
+  },
+  {
+    "name": "Settings Folder",
+    "category": "ui",
+    "translation": "设置文件夹"
+  },
+  {
+    "name": "User Object Folder",
+    "category": "ui",
+    "translation": "用户对象文件夹"
+  },
+  {
+    "name": "AutoSave Folder",
+    "category": "ui",
+    "translation": "自动保存文件夹"
+  },
+  {
+    "name": "Edit",
+    "category": "ui",
+    "translation": "编辑"
+  },
+  {
+    "name": "Undo Server…",
+    "category": "ui",
+    "translation": "撤销记录"
+  },
+  {
+    "name": "Cut",
+    "category": "ui",
+    "translation": "剪切"
+  },
+  {
+    "name": "Copy",
+    "category": "ui",
+    "translation": "复制"
+  },
+  {
+    "name": "Paste",
+    "category": "ui",
+    "translation": "粘贴"
+  },
+  {
+    "name": "Paste In Place",
+    "category": "ui",
+    "translation": "原位粘贴"
+  },
+  {
+    "name": "Paste In Center",
+    "category": "ui",
+    "translation": "居中粘贴"
+  },
+  {
+    "name": "Select All",
+    "category": "ui",
+    "translation": "全选"
+  },
+  {
+    "name": "Deselect All",
+    "category": "ui",
+    "translation": "取消全选"
+  },
+  {
+    "name": "Invert Selection",
+    "category": "ui",
+    "translation": "反选"
+  },
+  {
+    "name": "Modify Selection",
+    "category": "ui",
+    "translation": "修改选择"
+  },
+  {
+    "name": "Grow Selection",
+    "category": "ui",
+    "translation": "扩展选择"
+  },
+  {
+    "name": "Grow Upstream",
+    "category": "ui",
+    "translation": "扩展上游"
+  },
+  {
+    "name": "Grow Downstream",
+    "category": "ui",
+    "translation": "扩展下游"
+  },
+  {
+    "name": "Shift Upstream",
+    "category": "ui",
+    "translation": "移到上游"
+  },
+  {
+    "name": "Shift Downstream",
+    "category": "ui",
+    "translation": "移到下游"
+  },
+  {
+    "name": "Arrange",
+    "category": "ui",
+    "translation": "排列"
+  },
+  {
+    "name": "Put To Back",
+    "category": "ui",
+    "translation": "置底"
+  },
+  {
+    "name": "Bring To Front",
+    "category": "ui",
+    "translation": "置顶"
+  },
+  {
+    "name": "Move Backwards",
+    "category": "ui",
+    "translation": "后移"
+  },
+  {
+    "name": "Move Forwards",
+    "category": "ui",
+    "translation": "前移"
+  },
+  {
+    "name": "Align Selection",
+    "category": "ui",
+    "translation": "对齐所选"
+  },
+  {
+    "name": "Ungroup",
+    "category": "ui",
+    "translation": "解组"
+  },
+  {
+    "name": "Create…",
+    "category": "ui",
+    "translation": "创建"
+  },
+  {
+    "name": "View",
+    "category": "ui",
+    "translation": "视图"
+  },
+  {
+    "name": "Reset Canvas…",
+    "category": "ui",
+    "translation": "重置画布"
+  },
+  {
+    "name": "Remote Control Panel",
+    "category": "ui",
+    "translation": "远程控制面板"
+  },
+  {
+    "name": "Canvas Toolbar",
+    "category": "ui",
+    "translation": "画布工具栏"
+  },
+  {
+    "name": "Component Tabs",
+    "category": "ui",
+    "translation": "组件选项卡"
+  },
+  {
+    "name": "Panel Separators",
+    "category": "ui",
+    "translation": "面板分隔线"
+  },
+  {
+    "name": "Obscure Components",
+    "category": "ui",
+    "translation": "生僻组件"
+  },
+  {
+    "name": "Data Viewer…",
+    "category": "ui",
+    "translation": "数据查看器"
+  },
+  {
+    "name": "Show Tooltip",
+    "category": "ui",
+    "translation": "显示工具提示"
+  },
+  {
+    "name": "Object Browser…",
+    "category": "ui",
+    "translation": "对象浏览器"
+  },
+  {
+    "name": "Store Current View…",
+    "category": "ui",
+    "translation": "存储当前视图"
+  },
+  {
+    "name": "Restore Named View",
+    "category": "ui",
+    "translation": "恢复命名视图"
+  },
+  {
+    "name": "No Named Views…",
+    "category": "ui",
+    "translation": "没有命名视图"
+  },
+  {
+    "name": "Zoom Extents",
+    "category": "ui",
+    "translation": "缩放到全部"
+  },
+  {
+    "name": "Focus Upper-Left",
+    "category": "ui",
+    "translation": "聚焦左上"
+  },
+  {
+    "name": "Focus Upper-Right",
+    "category": "ui",
+    "translation": "聚焦右上"
+  },
+  {
+    "name": "Focus Lower-Left",
+    "category": "ui",
+    "translation": "聚焦左下"
+  },
+  {
+    "name": "Focus Lower-Right",
+    "category": "ui",
+    "translation": "聚焦右下"
+  },
+  {
+    "name": "Canvas redraw speed",
+    "category": "ui",
+    "translation": "画布重绘速度"
+  },
+  {
+    "name": "Document Info…",
+    "category": "ui",
+    "translation": "文档信息"
+  },
+  {
+    "name": "Display",
+    "category": "ui",
+    "translation": "显示"
+  },
+  {
+    "name": "Draw Icons",
+    "category": "ui",
+    "translation": "绘制图标"
+  },
+  {
+    "name": "Draw Fancy Wires",
+    "category": "ui",
+    "translation": "绘制花式连线"
+  },
+  {
+    "name": "Draw Full Names",
+    "category": "ui",
+    "translation": "绘制全称"
+  },
+  {
+    "name": "Preview Mesh Settings",
+    "category": "ui",
+    "translation": "预览网格设置"
+  },
+  {
+    "name": "No Preview",
+    "category": "ui",
+    "translation": "无预览"
+  },
+  {
+    "name": "Wireframe Preview",
+    "category": "ui",
+    "translation": "线框预览"
+  },
+  {
+    "name": "Shaded Preview",
+    "category": "ui",
+    "translation": "着色预览"
+  },
+  {
+    "name": "Selected Only Preview",
+    "category": "ui",
+    "translation": "仅预览选中"
+  },
+  {
+    "name": "Preview Settings…",
+    "category": "ui",
+    "translation": "预览设置"
+  },
+  {
+    "name": "Preview Point Flavour",
+    "category": "ui",
+    "translation": "预览点样式"
+  },
+  {
+    "name": "Dot",
+    "category": "ui",
+    "translation": "圆点"
+  },
+  {
+    "name": "Point",
+    "category": "ui",
+    "translation": "点"
+  },
+  {
+    "name": "Cross",
+    "category": "ui",
+    "translation": "十字"
+  },
+  {
+    "name": "Preview Plane Size",
+    "category": "ui",
+    "translation": "预览平面尺寸"
+  },
+  {
+    "name": "Preview Mesh Edges",
+    "category": "ui",
+    "translation": "预览网格边"
+  },
+  {
+    "name": "Gumballs",
+    "category": "ui",
+    "translation": "操作轴"
+  },
+  {
+    "name": "Use OpenGL Sprites",
+    "category": "ui",
+    "translation": "使用 OpenGL 精灵"
+  },
+  {
+    "name": "Canvas Widgets",
+    "category": "ui",
+    "translation": "画布小部件"
+  },
+  {
+    "name": "No widgets loaded…",
+    "category": "ui",
+    "translation": "未加载小部件"
+  },
+  {
+    "name": "Solution",
+    "category": "ui",
+    "translation": "解算"
+  },
+  {
+    "name": "Clear",
+    "category": "ui",
+    "translation": "清除"
+  },
+  {
+    "name": "Clear Exceptions",
+    "category": "ui",
+    "translation": "清除异常"
+  },
+  {
+    "name": "Upgrade Components...",
+    "category": "ui",
+    "translation": "升级组件"
+  },
+  {
+    "name": "Insert",
+    "category": "ui",
+    "translation": "插入"
+  },
+  {
+    "name": "Bake Selected",
+    "category": "ui",
+    "translation": "烘焙所选"
+  },
+  {
+    "name": "Save State…",
+    "category": "ui",
+    "translation": "保存状态"
+  },
+  {
+    "name": "Restore State",
+    "category": "ui",
+    "translation": "恢复状态"
+  },
+  {
+    "name": "Delete State",
+    "category": "ui",
+    "translation": "删除状态"
+  },
+  {
+    "name": "Preview Selected On",
+    "category": "ui",
+    "translation": "开启所选预览"
+  },
+  {
+    "name": "Preview Selected Off",
+    "category": "ui",
+    "translation": "关闭所选预览"
+  },
+  {
+    "name": "Toggle Preview",
+    "category": "ui",
+    "translation": "切换预览"
+  },
+  {
+    "name": "Enable Selected",
+    "category": "ui",
+    "translation": "启用所选"
+  },
+  {
+    "name": "Disable Selected",
+    "category": "ui",
+    "translation": "禁用所选"
+  },
+  {
+    "name": "Toggle Enable Selected",
+    "category": "ui",
+    "translation": "切换启用状态"
+  },
+  {
+    "name": "Help",
+    "category": "ui",
+    "translation": "帮助"
+  },
+  {
+    "name": "Tutorial Files",
+    "category": "ui",
+    "translation": "教程文件"
+  },
+  {
+    "name": "Grasshopper Support",
+    "category": "ui",
+    "translation": "Grasshopper 支持"
+  },
+  {
+    "name": "Learn Grasshopper",
+    "category": "ui",
+    "translation": "学习 Grasshopper"
+  },
+  {
+    "name": "Online Reference",
+    "category": "ui",
+    "translation": "在线参考"
+  },
+  {
+    "name": "Export Help…",
+    "category": "ui",
+    "translation": "导出帮助"
+  },
+  {
+    "name": "Download SDK Help…",
+    "category": "ui",
+    "translation": "下载 SDK 帮助"
+  },
+  {
+    "name": "Version History",
+    "category": "ui",
+    "translation": "版本历史"
+  },
+  {
+    "name": "About…",
+    "category": "ui",
+    "translation": "关于"
+  },
+  {
+    "name": "Preview Boundary",
+    "category": "ui",
+    "translation": "预览边界"
+  },
+  {
+    "name": "Grasshopper - unnamed*",
+    "category": "ui",
+    "translation": "Grasshopper - 未命名*"
+  },
+  {
+    "name": "Load External File",
+    "category": "ui",
+    "translation": "加载外部文件"
+  },
+  {
+    "name": "Load this version of the file and ignore the other one for now.",
+    "category": "ui",
+    "translation": "载入此版本文件，暂时忽略另一个。"
+  },
+  {
+    "name": "Delete External File",
+    "category": "ui",
+    "translation": "删除外部文件"
+  },
+  {
+    "name": "External File",
+    "category": "ui",
+    "translation": "外部文件"
+  },
+  {
+    "name": "Click here to view the external file in Windows Explorer.",
+    "category": "ui",
+    "translation": "单击此处在资源管理器中查看外部文件。"
+  },
+  {
+    "name": "Add Path",
+    "category": "ui",
+    "translation": "添加路径"
+  },
+  {
+    "name": "Click here to add a new path to the end of the list.",
+    "category": "ui",
+    "translation": "单击此处在列表末尾添加新路径。"
+  },
+  {
+    "name": "Add Item",
+    "category": "ui",
+    "translation": "添加项"
+  },
+  {
+    "name": "Click here to add a new item to the end of the list.",
+    "category": "ui",
+    "translation": "单击此处在列表末尾添加新项。"
+  },
+  {
+    "name": "Delete Selection",
+    "category": "ui",
+    "translation": "删除所选"
+  },
+  {
+    "name": "Click here to delete all selected items and paths.",
+    "category": "ui",
+    "translation": "单击此处删除所有选中项和路径。"
+  },
+  {
+    "name": "Data Path",
+    "category": "ui",
+    "translation": "数据路径"
+  },
+  {
+    "name": "Represents a path in the data tree. Double click to edit.",
+    "category": "ui",
+    "translation": "表示数据树中的一条路径。双击编辑。"
+  },
+  {
+    "name": "This path is not valid and will be omitted unless fixed.",
+    "category": "ui",
+    "translation": "此路径无效，若不修正将被忽略。"
+  },
+  {
+    "name": "Paths must have at least one element.",
+    "category": "ui",
+    "translation": "路径至少要有一个元素。"
+  },
+  {
+    "name": "Negative integers are not allowed as path elements.",
+    "category": "ui",
+    "translation": "路径元素不允许为负整数。"
+  },
+  {
+    "name": "Data Item",
+    "category": "ui",
+    "translation": "数据项"
+  },
+  {
+    "name": "There is no data stored inside this item.",
+    "category": "ui",
+    "translation": "此项内没有存储数据。"
+  },
+  {
+    "name": "Double click to edit this item.",
+    "category": "ui",
+    "translation": "双击编辑此项。"
+  },
+  {
+    "name": "This item cannot be edited by double clicking.",
+    "category": "ui",
+    "translation": "此项无法通过双击编辑。"
+  },
+  {
+    "name": "Conflicting dll location:",
+    "category": "ui",
+    "translation": "冲突的 DLL 位置："
+  },
+  {
+    "name": "CopyLocal Alert",
+    "category": "ui",
+    "translation": "CopyLocal 警告"
+  },
+  {
+    "name": "Mask",
+    "category": "ui",
+    "translation": "掩码"
+  },
+  {
+    "name": "Enter your Lexical mask here. Lexical masks must adhere to strict rules. See the Path Lexer object helpfile for further details.",
+    "category": "ui",
+    "translation": "在此输入词法掩码。词法掩码须遵循严格规则，详见路径词法器对象帮助。"
+  },
+  {
+    "name": "Lexical Mask Editor",
+    "category": "ui",
+    "translation": "词法掩码编辑器"
+  },
+  {
+    "name": "Grasshopper Plug-in Load Protection",
+    "category": "ui",
+    "translation": "Grasshopper 插件加载保护"
+  },
+  {
+    "name": "Multi colour picker",
+    "category": "ui",
+    "translation": "多色拾取器"
+  },
+  {
+    "name": "Multi colour interface",
+    "category": "ui",
+    "translation": "多色界面"
+  },
+  {
+    "name": "This dialog allows you to add, delete and edit colours in a colour parameter. All the colours currently stored in the parameter are displayed on the right in the palette list. You can add colours either by clicking the green ADD button, or by double clicking the colour picker. <BR> <BR>When you press the red DELETE button, all selected colour swatches will be deleted. ",
+    "category": "ui",
+    "translation": "此对话框用于添加、删除和编辑颜色参数中的颜色。参数中当前存储的颜色显示在右侧调色板列表。单击绿色“添加”按钮或双击拾色器可添加颜色；按红色“删除”按钮将删除所有选中色块。"
+  },
+  {
+    "name": "Slider snapping values",
+    "category": "ui",
+    "translation": "滑块吸附值"
+  },
+  {
+    "name": "Align Center",
+    "category": "ui",
+    "translation": "居中对齐"
+  },
+  {
+    "name": "Change Colour",
+    "category": "ui",
+    "translation": "修改颜色"
+  },
+  {
+    "name": "Assign a different background colour to the panel",
+    "category": "ui",
+    "translation": "为面板指定其他背景色"
+  },
+  {
+    "name": "Wrap Items",
+    "category": "ui",
+    "translation": "项目换行"
+  },
+  {
+    "name": "Wrap wide entries if they exceed the width of the panel",
+    "category": "ui",
+    "translation": "内容超出面板宽度时换行"
+  },
+  {
+    "name": "Multiline Items",
+    "category": "ui",
+    "translation": "多行项"
+  },
+  {
+    "name": "(Only applies to panels without incoming wires)",
+    "category": "ui",
+    "translation": "（仅适用于没有输入连线的面板）"
+  },
+  {
+    "name": "Special Codes",
+    "category": "ui",
+    "translation": "特殊代码"
+  },
+  {
+    "name": "Convert special codes in the text: {space}, {tab}, {newline}",
+    "category": "ui",
+    "translation": "转换文本中的特殊代码：{space}、{tab}、{newline}"
+  },
+  {
+    "name": "Message",
+    "category": "ui",
+    "translation": "消息"
+  },
+  {
+    "name": "Ratio",
+    "category": "ui",
+    "translation": "比例"
+  },
+  {
+    "name": "Reference type",
+    "category": "ui",
+    "translation": "引用类型"
+  },
+  {
+    "name": "Point Reference properties",
+    "category": "ui",
+    "translation": "点引用属性"
+  },
+  {
+    "name": "Distance",
+    "category": "ui",
+    "translation": "距离"
+  },
+  {
+    "name": "loose end...",
+    "category": "ui",
+    "translation": "悬空端"
+  },
+  {
+    "name": "New Layout",
+    "category": "ui",
+    "translation": "新建布局"
+  },
+  {
+    "name": "Default Layout",
+    "category": "ui",
+    "translation": "默认布局"
+  },
+  {
+    "name": "Open Layout...",
+    "category": "ui",
+    "translation": "打开布局"
+  },
+  {
+    "name": "Recent Layouts",
+    "category": "ui",
+    "translation": "最近布局"
+  },
+  {
+    "name": "Save Layout",
+    "category": "ui",
+    "translation": "保存布局"
+  },
+  {
+    "name": "Save Layout As...",
+    "category": "ui",
+    "translation": "布局另存为"
+  },
+  {
+    "name": "Ribbon Layout Editor",
+    "category": "ui",
+    "translation": "功能区布局编辑器"
+  },
+  {
+    "name": "Editor Font",
+    "category": "ui",
+    "translation": "编辑器字体"
+  },
+  {
+    "name": "Set editor font",
+    "category": "ui",
+    "translation": "设置编辑器字体"
+  },
+  {
+    "name": "SolveInstance Overrides",
+    "category": "ui",
+    "translation": "SolveInstance 重写"
+  },
+  {
+    "name": "Click to insert before/after solve override methods",
+    "category": "ui",
+    "translation": "单击插入解算前/后重写方法"
+  },
+  {
+    "name": "Preview Overrides",
+    "category": "ui",
+    "translation": "预览重写"
+  },
+  {
+    "name": "Click to insert preview override methods",
+    "category": "ui",
+    "translation": "单击插入预览重写方法"
+  },
+  {
+    "name": "Shrink Script Editor",
+    "category": "ui",
+    "translation": "收缩脚本编辑器"
+  },
+  {
+    "name": "When checked, the editor will be shrunk if it loses focus",
+    "category": "ui",
+    "translation": "勾选后，编辑器失去焦点时收缩"
+  },
+  {
+    "name": "Referenced Assemblies",
+    "category": "ui",
+    "translation": "引用的程序集"
+  },
+  {
+    "name": "Add",
+    "category": "ui",
+    "translation": "添加"
+  },
+  {
+    "name": "Recent Assemblies",
+    "category": "ui",
+    "translation": "最近的程序集"
+  },
+  {
+    "name": "Extra Assemblies",
+    "category": "ui",
+    "translation": "附加程序集"
+  },
+  {
+    "name": "Assembly References",
+    "category": "ui",
+    "translation": "程序集引用"
+  },
+  {
+    "name": "Grasshopper Custom Tooltip",
+    "category": "ui",
+    "translation": "Grasshopper 自定义工具提示"
+  },
+  {
+    "name": "Click to (de)activate this upgrader",
+    "category": "ui",
+    "translation": "单击启用/停用此升级器"
+  },
+  {
+    "name": "Upgrade",
+    "category": "ui",
+    "translation": "升级"
+  },
+  {
+    "name": "Continue without saving",
+    "category": "ui",
+    "translation": "不保存继续"
+  },
+  {
+    "name": "Save and continue",
+    "category": "ui",
+    "translation": "保存并继续"
+  },
+  {
+    "name": "Component auto-upgrading cannot be undone. You should make sure that your file is properly saved before you continue.",
+    "category": "ui",
+    "translation": "组件自动升级无法撤销。继续前请确保文件已妥善保存。"
+  },
+  {
+    "name": "Abort",
+    "category": "ui",
+    "translation": "中止"
+  },
+  {
+    "name": "Upgrade Warning",
+    "category": "ui",
+    "translation": "升级警告"
+  },
+  {
+    "name": "Variable Parameters",
+    "category": "ui",
+    "translation": "可变参数"
+  },
+  {
+    "name": "Unspecified version",
+    "category": "ui",
+    "translation": "未指定版本"
+  },
+  {
+    "name": "Voronoi Overdose Warning",
+    "category": "ui",
+    "translation": "Voronoi 过量警告"
+  },
+  {
+    "name": "Preview Wireframe",
+    "category": "ui",
+    "translation": "线框预览"
+  },
+  {
+    "name": "Preview Shaded",
+    "category": "ui",
+    "translation": "着色预览"
+  },
+  {
+    "name": "Edit Panel",
+    "category": "ui",
+    "translation": "编辑面板"
+  },
+  {
+    "name": "Add Group",
+    "category": "ui",
+    "translation": "添加组"
+  },
+  {
+    "name": "Add Separator",
+    "category": "ui",
+    "translation": "添加分隔线"
+  },
+  {
+    "name": "Library",
+    "category": "ui",
+    "translation": "库"
+  },
+  {
+    "name": "Author",
+    "category": "ui",
+    "translation": "作者"
+  },
+  {
+    "name": "GHA Information",
+    "category": "ui",
+    "translation": "GHA 信息"
+  },
+  {
+    "name": "Unknown loading mechanism",
+    "category": "ui",
+    "translation": "未知加载机制"
+  },
+  {
+    "name": "Loaded from file data",
+    "category": "ui",
+    "translation": "从文件数据加载"
+  },
+  {
+    "name": "Loaded from COFF data",
+    "category": "ui",
+    "translation": "从 COFF 数据加载"
+  },
+  {
+    "name": "No description available",
+    "category": "ui",
+    "translation": "无说明"
+  },
+  {
+    "name": "No author data available",
+    "category": "ui",
+    "translation": "无作者信息"
+  },
+  {
+    "name": "No author contact available",
+    "category": "ui",
+    "translation": "无作者联系方式"
+  },
+  {
+    "name": "GHA Loading options",
+    "category": "ui",
+    "translation": "GHA 加载选项"
+  },
+  {
+    "name": "Click here to set loading options for this GHA library",
+    "category": "ui",
+    "translation": "单击此处设置此 GHA 库的加载选项"
+  },
+  {
+    "name": "Do not show this message again",
+    "category": "ui",
+    "translation": "不再显示此消息"
+  },
+  {
+    "name": "Assert message",
+    "category": "ui",
+    "translation": "断言消息"
+  },
+  {
+    "name": "Breakpoint call stack information:",
+    "category": "ui",
+    "translation": "断点调用堆栈信息："
+  },
+  {
+    "name": "Method",
+    "category": "ui",
+    "translation": "方法"
+  },
+  {
+    "name": "Grasshopper breakpoint",
+    "category": "ui",
+    "translation": "Grasshopper 断点"
+  },
+  {
+    "name": "The file you're opening is associated with an autosaved recovery file. This is your last chance to rescue that data.\r\n\r\nWhat do you want to do?",
+    "category": "ui",
+    "translation": "要打开的文件关联了一个自动保存的恢复文件。这是挽救数据的最后机会。\r\n\r\n要如何处理？"
+  },
+  {
+    "name": "Ignore Recovery File",
+    "category": "ui",
+    "translation": "忽略恢复文件"
+  },
+  {
+    "name": "Save Recovery File",
+    "category": "ui",
+    "translation": "保存恢复文件"
+  },
+  {
+    "name": "Open Recovery File",
+    "category": "ui",
+    "translation": "打开恢复文件"
+  },
+  {
+    "name": "Last Chance Recovery",
+    "category": "ui",
+    "translation": "最后的恢复机会"
+  },
+  {
+    "name": "Description",
+    "category": "ui",
+    "translation": "说明"
+  },
+  {
+    "name": "Nickname",
+    "category": "ui",
+    "translation": "昵称"
+  },
+  {
+    "name": "Cluster Properties",
+    "category": "ui",
+    "translation": "电池组属性"
+  },
+  {
+    "name": "New Password",
+    "category": "ui",
+    "translation": "新密码"
+  },
+  {
+    "name": "Enter the new password for this cluster or leave blank to remove password protection:",
+    "category": "ui",
+    "translation": "输入此电池组的新密码，留空则移除密码保护："
+  },
+  {
+    "name": "Current Password",
+    "category": "ui",
+    "translation": "当前密码"
+  },
+  {
+    "name": "Enter the current password to unlock access to this cluster:",
+    "category": "ui",
+    "translation": "输入当前密码以解锁此电池组："
+  },
+  {
+    "name": "Password",
+    "category": "ui",
+    "translation": "密码"
+  },
+  {
+    "name": "Icon",
+    "category": "ui",
+    "translation": "图标"
+  },
+  {
+    "name": "Type:",
+    "category": "ui",
+    "translation": "类型："
+  },
+  {
+    "name": "Assembly:",
+    "category": "ui",
+    "translation": "程序集："
+  },
+  {
+    "name": "Version:",
+    "category": "ui",
+    "translation": "版本："
+  },
+  {
+    "name": "Skip All",
+    "category": "ui",
+    "translation": "全部跳过"
+  },
+  {
+    "name": "Replace All",
+    "category": "ui",
+    "translation": "全部替换"
+  },
+  {
+    "name": "Conflicting Component",
+    "category": "ui",
+    "translation": "冲突组件"
+  },
+  {
+    "name": "Loaded Component",
+    "category": "ui",
+    "translation": "已加载组件"
+  },
+  {
+    "name": "Component ID conflict",
+    "category": "ui",
+    "translation": "组件 ID 冲突"
+  },
+  {
+    "name": "Decimals",
+    "category": "ui",
+    "translation": "小数位"
+  },
+  {
+    "name": "Range",
+    "category": "ui",
+    "translation": "范围"
+  },
+  {
+    "name": "Value",
+    "category": "ui",
+    "translation": "值"
+  },
+  {
+    "name": "Maximum",
+    "category": "ui",
+    "translation": "最大值"
+  },
+  {
+    "name": "Minimum",
+    "category": "ui",
+    "translation": "最小值"
+  },
+  {
+    "name": "Knob",
+    "category": "ui",
+    "translation": "旋钮"
+  },
+  {
+    "name": "Limit Knob value",
+    "category": "ui",
+    "translation": "限制旋钮值"
+  },
+  {
+    "name": "Control Knob Settings",
+    "category": "ui",
+    "translation": "控制旋钮设置"
+  },
+  {
+    "name": "All",
+    "category": "ui",
+    "translation": "全部"
+  },
+  {
+    "name": "Invert",
+    "category": "ui",
+    "translation": "反转"
+  },
+  {
+    "name": "State name",
+    "category": "ui",
+    "translation": "状态名称"
+  },
+  {
+    "name": "State Manager",
+    "category": "ui",
+    "translation": "状态管理器"
+  },
+  {
+    "name": "Assembly Loading",
+    "category": "ui",
+    "translation": "程序集加载"
+  },
+  {
+    "name": "Memory load *.GHA assemblies using COFF byte arrays",
+    "category": "ui",
+    "translation": "使用 COFF 字节数组将 *.GHA 程序集加载到内存"
+  },
+  {
+    "name": "Library Folders",
+    "category": "ui",
+    "translation": "库文件夹"
+  },
+  {
+    "name": "Add Folder",
+    "category": "ui",
+    "translation": "添加文件夹"
+  },
+  {
+    "name": "Valid Folders",
+    "category": "ui",
+    "translation": "有效文件夹"
+  },
+  {
+    "name": "Grasshopper Developer settings",
+    "category": "ui",
+    "translation": "Grasshopper 开发者设置"
+  },
+  {
+    "name": "Revisions",
+    "category": "ui",
+    "translation": "修订"
+  },
+  {
+    "name": "Add Revision…",
+    "category": "ui",
+    "translation": "添加修订"
+  },
+  {
+    "name": "Set Icon...",
+    "category": "ui",
+    "translation": "设置图标"
+  },
+  {
+    "name": "Date",
+    "category": "ui",
+    "translation": "日期"
+  },
+  {
+    "name": "Keep open after command completes",
+    "category": "ui",
+    "translation": "命令完成后保持打开"
+  },
+  {
+    "name": "Preview",
+    "category": "ui",
+    "translation": "预览"
+  },
+  {
+    "name": "No syntax errors detected in expression",
+    "category": "ui",
+    "translation": "表达式中未检测到语法错误"
+  },
+  {
+    "name": "Errors",
+    "category": "ui",
+    "translation": "错误"
+  },
+  {
+    "name": "Variables",
+    "category": "ui",
+    "translation": "变量"
+  },
+  {
+    "name": "Expression Designer",
+    "category": "ui",
+    "translation": "表达式设计器"
+  },
+  {
+    "name": "Expression did not return a value…",
+    "category": "ui",
+    "translation": "表达式没有返回值"
+  },
+  {
+    "name": "File Conflict",
+    "category": "ui",
+    "translation": "文件冲突"
+  },
+  {
+    "name": "                We're terribly sorry, but it seems a requested Font is not available on your computer.\r\n                You can specify a font substitution here.",
+    "category": "ui",
+    "translation": "很抱歉，您的电脑上没有所需的字体。\r\n可在此指定替代字体。"
+  },
+  {
+    "name": "Requested Font",
+    "category": "ui",
+    "translation": "所需字体"
+  },
+  {
+    "name": "Substituted Font",
+    "category": "ui",
+    "translation": "替代字体"
+  },
+  {
+    "name": "Grasshopper Font Mapper",
+    "category": "ui",
+    "translation": "Grasshopper 字体映射器"
+  },
+  {
+    "name": "Style:",
+    "category": "ui",
+    "translation": "样式："
+  },
+  {
+    "name": "Size:",
+    "category": "ui",
+    "translation": "大小："
+  },
+  {
+    "name": "Italic",
+    "category": "ui",
+    "translation": "斜体"
+  },
+  {
+    "name": "Bold",
+    "category": "ui",
+    "translation": "粗体"
+  },
+  {
+    "name": "Generic list manager",
+    "category": "ui",
+    "translation": "通用列表管理器"
+  },
+  {
+    "name": "This window is the generic data viewer. Most parameters support direct viewing of their persistent data, and this is the window of choice. On the left you'll see the list of all data items. If the data is in a format which can be parsed from text, you can manually edit the list. If you can't, then this list will be read-only. If you select a single item in the list on the left, its properties will be loaded on the right. Some of these might be editable, others are readonly.",
+    "category": "ui",
+    "translation": "此窗口是通用数据查看器。多数参数支持直接查看持久数据。左侧是所有数据项列表，可由文本解析的数据可手动编辑，否则只读。选中单项后右侧显示其属性，部分可编辑。"
+  },
+  {
+    "name": "Gradient Editor",
+    "category": "ui",
+    "translation": "渐变编辑器"
+  },
+  {
+    "name": "Graph Editor",
+    "category": "ui",
+    "translation": "图表编辑器"
+  },
+  {
+    "name": "Canvas Background",
+    "category": "ui",
+    "translation": "画布背景"
+  },
+  {
+    "name": "Image file",
+    "category": "ui",
+    "translation": "图像文件"
+  },
+  {
+    "name": "Image Export Options",
+    "category": "ui",
+    "translation": "图像导出选项"
+  },
+  {
+    "name": "Save in file",
+    "category": "ui",
+    "translation": "保存到文件中"
+  },
+  {
+    "name": "Channel",
+    "category": "ui",
+    "translation": "通道"
+  },
+  {
+    "name": "File path",
+    "category": "ui",
+    "translation": "文件路径"
+  },
+  {
+    "name": "Auto update",
+    "category": "ui",
+    "translation": "自动更新"
+  },
+  {
+    "name": "Tiling",
+    "category": "ui",
+    "translation": "平铺"
+  },
+  {
+    "name": "Y Domain",
+    "category": "ui",
+    "translation": "Y 区间"
+  },
+  {
+    "name": "X Domain",
+    "category": "ui",
+    "translation": "X 区间"
+  },
+  {
+    "name": "Interpolate",
+    "category": "ui",
+    "translation": "插值"
+  },
+  {
+    "name": "Image Sampler Settings",
+    "category": "ui",
+    "translation": "图像采样器设置"
+  },
+  {
+    "name": "0.0 To 1.0",
+    "category": "ui",
+    "translation": "0.0 到 1.0"
+  },
+  {
+    "name": "  V-Domain",
+    "category": "ui",
+    "translation": "  V 区间"
+  },
+  {
+    "name": "  U-Domain",
+    "category": "ui",
+    "translation": "  U 区间"
+  },
+  {
+    "name": "Target",
+    "category": "ui",
+    "translation": "目标"
+  },
+  {
+    "name": "Source",
+    "category": "ui",
+    "translation": "来源"
+  },
+  {
+    "name": "Lexer Combo Editor",
+    "category": "ui",
+    "translation": "词法组合编辑器"
+  },
+  {
+    "name": "Copy As Text",
+    "category": "ui",
+    "translation": "复制为文本"
+  },
+  {
+    "name": "Export…",
+    "category": "ui",
+    "translation": "导出"
+  },
+  {
+    "name": "Grasshopper Loading Errors",
+    "category": "ui",
+    "translation": "Grasshopper 加载错误"
+  },
+  {
+    "name": "Grasshopper Loading Exceptions Export",
+    "category": "ui",
+    "translation": "Grasshopper 加载异常导出"
+  },
+  {
+    "name": "Z-Domain",
+    "category": "ui",
+    "translation": "Z 区间"
+  },
+  {
+    "name": "Y-Domain",
+    "category": "ui",
+    "translation": "Y 区间"
+  },
+  {
+    "name": "Three-dimensional GUI",
+    "category": "ui",
+    "translation": "三维界面"
+  },
+  {
+    "name": "X-Domain",
+    "category": "ui",
+    "translation": "X 区间"
+  },
+  {
+    "name": "Multi-dimensional slider properties",
+    "category": "ui",
+    "translation": "多维滑块属性"
+  },
+  {
+    "name": "Post Process Effects",
+    "category": "ui",
+    "translation": "后处理效果"
+  },
+  {
+    "name": "Jagged Seams",
+    "category": "ui",
+    "translation": "锯齿接缝"
+  },
+  {
+    "name": "Simple Planes",
+    "category": "ui",
+    "translation": "简单平面"
+  },
+  {
+    "name": "Refinement",
+    "category": "ui",
+    "translation": "细化"
+  },
+  {
+    "name": "Refine Base-Grid",
+    "category": "ui",
+    "translation": "细化基础网格"
+  },
+  {
+    "name": "Base Sampling Grid",
+    "category": "ui",
+    "translation": "基础采样网格"
+  },
+  {
+    "name": "Mesh Parameters",
+    "category": "ui",
+    "translation": "网格参数"
+  },
+  {
+    "name": "You have unsaved documents. This is your last chance to save changes.",
+    "category": "ui",
+    "translation": "有未保存的文档。这是保存更改的最后机会。"
+  },
+  {
+    "name": "Grasshopper multi-save",
+    "category": "ui",
+    "translation": "Grasshopper 批量保存"
+  },
+  {
+    "name": "Panel Properties",
+    "category": "ui",
+    "translation": "面板属性"
+  },
+  {
+    "name": "Rounding",
+    "category": "ui",
+    "translation": "舍入"
+  },
+  {
+    "name": "Digits",
+    "category": "ui",
+    "translation": "位数"
+  },
+  {
+    "name": "Slider accuracy",
+    "category": "ui",
+    "translation": "滑块精度"
+  },
+  {
+    "name": "Numeric domain",
+    "category": "ui",
+    "translation": "数值区间"
+  },
+  {
+    "name": "Numeric value",
+    "category": "ui",
+    "translation": "数值"
+  },
+  {
+    "name": "Properties",
+    "category": "ui",
+    "translation": "属性"
+  },
+  {
+    "name": "Grip Style",
+    "category": "ui",
+    "translation": "端点样式"
+  },
+  {
+    "name": "Slider:",
+    "category": "ui",
+    "translation": "滑块："
+  },
+  {
+    "name": "Number slider popup",
+    "category": "ui",
+    "translation": "数字滑块弹窗"
+  },
+  {
+    "name": "Don't show again",
+    "category": "ui",
+    "translation": "不再显示"
+  },
+  {
+    "name": "Component Exception",
+    "category": "ui",
+    "translation": "组件异常"
+  },
+  {
+    "name": "Topology",
+    "category": "ui",
+    "translation": "拓扑"
+  },
+  {
+    "name": "Data",
+    "category": "ui",
+    "translation": "数据"
+  },
+  {
+    "name": "Grasshopper Parameter topology",
+    "category": "ui",
+    "translation": "Grasshopper 参数拓扑"
+  },
+  {
+    "name": "Grasshopper Parameter data",
+    "category": "ui",
+    "translation": "Grasshopper 参数数据"
+  },
+  {
+    "name": "Assign Target",
+    "category": "ui",
+    "translation": "指定目标"
+  },
+  {
+    "name": "Click+Drag from here to assign a new target parameter",
+    "category": "ui",
+    "translation": "从此处按住拖动以指定新目标参数"
+  },
+  {
+    "name": "Signature",
+    "category": "ui",
+    "translation": "签名"
+  },
+  {
+    "name": "Expression function list",
+    "category": "ui",
+    "translation": "表达式函数列表"
+  },
+  {
+    "name": "Save...",
+    "category": "ui",
+    "translation": "保存"
+  },
+  {
+    "name": "Quick Image Editor",
+    "category": "ui",
+    "translation": "快速图像编辑器"
+  },
+  {
+    "name": "Cropping Frame",
+    "category": "ui",
+    "translation": "裁剪框"
+  },
+  {
+    "name": "Click to toggle the cropping frame",
+    "category": "ui",
+    "translation": "单击开关裁剪框"
+  },
+  {
+    "name": "The exported image will be limited to the cropping frame.",
+    "category": "ui",
+    "translation": "导出的图像限制在裁剪框内。"
+  },
+  {
+    "name": "Focus Frame",
+    "category": "ui",
+    "translation": "焦点框"
+  },
+  {
+    "name": "Click to toggle the focus frame",
+    "category": "ui",
+    "translation": "单击开关焦点框"
+  },
+  {
+    "name": "Everything outside the focus frame will be drawn slightly subdued.",
+    "category": "ui",
+    "translation": "焦点框外的内容稍作淡化。"
+  },
+  {
+    "name": "Viewport Frame",
+    "category": "ui",
+    "translation": "视口框"
+  },
+  {
+    "name": "Click to toggle the Rhino viewport frame",
+    "category": "ui",
+    "translation": "单击开关 Rhino 视口框"
+  },
+  {
+    "name": "The viewport frame will contain a copy of the currently active viewport.",
+    "category": "ui",
+    "translation": "视口框内包含当前活动视口的副本。"
+  },
+  {
+    "name": "Version Code",
+    "category": "ui",
+    "translation": "版本号"
+  },
+  {
+    "name": "Click to toggle the Grasshopper version code",
+    "category": "ui",
+    "translation": "单击开关 Grasshopper 版本号"
+  },
+  {
+    "name": "Erase Custom Settings",
+    "category": "ui",
+    "translation": "清除自定义设置"
+  },
+  {
+    "name": "Revert all frame and cropping settings to default",
+    "category": "ui",
+    "translation": "将所有框和裁剪设置恢复默认"
+  },
+  {
+    "name": "Click and drag to define a new cropping frame",
+    "category": "ui",
+    "translation": "按住拖动定义新裁剪框"
+  },
+  {
+    "name": "Click and drag to move the cropping frame",
+    "category": "ui",
+    "translation": "按住拖动移动裁剪框"
+  },
+  {
+    "name": "Click and drag to adjust the cropping frame left edge",
+    "category": "ui",
+    "translation": "按住拖动调整裁剪框左边"
+  },
+  {
+    "name": "Click and drag to adjust the cropping frame right edge",
+    "category": "ui",
+    "translation": "按住拖动调整裁剪框右边"
+  },
+  {
+    "name": "Click and drag to adjust the cropping frame top edge",
+    "category": "ui",
+    "translation": "按住拖动调整裁剪框上边"
+  },
+  {
+    "name": "Click and drag to adjust the cropping frame bottom edge",
+    "category": "ui",
+    "translation": "按住拖动调整裁剪框下边"
+  },
+  {
+    "name": "Click and drag to adjust the cropping frame corner",
+    "category": "ui",
+    "translation": "按住拖动调整裁剪框角点"
+  },
+  {
+    "name": "Click and drag to move the viewport frame",
+    "category": "ui",
+    "translation": "按住拖动移动视口框"
+  },
+  {
+    "name": "Hold Control or Shift to move the frame without rotation",
+    "category": "ui",
+    "translation": "按住 Control 或 Shift 移动框时不旋转"
+  },
+  {
+    "name": "Click and drag to move the corners of the viewport frame",
+    "category": "ui",
+    "translation": "按住拖动移动视口框角点"
+  },
+  {
+    "name": "Click and drag to move the focus frame",
+    "category": "ui",
+    "translation": "按住拖动移动焦点框"
+  },
+  {
+    "name": "Click and drag to move the corners of the focus frame",
+    "category": "ui",
+    "translation": "按住拖动移动焦点框角点"
+  },
+  {
+    "name": "Grasshopper Canvas Image",
+    "category": "ui",
+    "translation": "Grasshopper 画布图像"
+  },
+  {
+    "name": "Revision Date: {0}",
+    "category": "ui",
+    "translation": "修订日期：{0}"
+  },
+  {
+    "name": "Revision Editor",
+    "category": "ui",
+    "translation": "修订编辑器"
+  },
+  {
+    "name": "User Text",
+    "category": "ui",
+    "translation": "用户文本"
+  },
+  {
+    "name": "Yes, please",
+    "category": "ui",
+    "translation": "好的"
+  },
+  {
+    "name": "Mode",
+    "category": "ui",
+    "translation": "模式"
+  },
+  {
+    "name": "Decorations",
+    "category": "ui",
+    "translation": "装饰"
+  },
+  {
+    "name": "Layer",
+    "category": "ui",
+    "translation": "图层"
+  },
+  {
+    "name": "By Layer",
+    "category": "ui",
+    "translation": "按图层"
+  },
+  {
+    "name": "Attributes",
+    "category": "ui",
+    "translation": "属性"
+  },
+  {
+    "name": "Font",
+    "category": "ui",
+    "translation": "字体"
+  },
+  {
+    "name": "Text",
+    "category": "ui",
+    "translation": "文本"
+  },
+  {
+    "name": "Scribble Properties",
+    "category": "ui",
+    "translation": "手写标注属性"
+  },
+  {
+    "name": "Grasshopper Settings",
+    "category": "ui",
+    "translation": "Grasshopper 设置"
+  },
+  {
+    "name": "Changes affect the database directly and cannot be undone!",
+    "category": "ui",
+    "translation": "更改直接影响数据库且无法撤销！"
+  },
+  {
+    "name": "search",
+    "category": "ui",
+    "translation": "搜索"
+  },
+  {
+    "name": "Browse...",
+    "category": "ui",
+    "translation": "浏览"
+  },
+  {
+    "name": "Filename template",
+    "category": "ui",
+    "translation": "文件名模板"
+  },
+  {
+    "name": "Frame count",
+    "category": "ui",
+    "translation": "帧数"
+  },
+  {
+    "name": "Resolution",
+    "category": "ui",
+    "translation": "分辨率"
+  },
+  {
+    "name": "Source and Resolution",
+    "category": "ui",
+    "translation": "来源与分辨率"
+  },
+  {
+    "name": "Viewport",
+    "category": "ui",
+    "translation": "视口"
+  },
+  {
+    "name": "Frame tag",
+    "category": "ui",
+    "translation": "帧标签"
+  },
+  {
+    "name": "Include tag",
+    "category": "ui",
+    "translation": "包含标签"
+  },
+  {
+    "name": "Animation controls",
+    "category": "ui",
+    "translation": "动画控制"
+  },
+  {
+    "name": "Invalid formatting template",
+    "category": "ui",
+    "translation": "格式模板无效"
+  },
+  {
+    "name": "Redo records",
+    "category": "ui",
+    "translation": "重做记录"
+  },
+  {
+    "name": "Undo records",
+    "category": "ui",
+    "translation": "撤销记录"
+  },
+  {
+    "name": "Grasshopper Undo/Redo record browser",
+    "category": "ui",
+    "translation": "Grasshopper 撤销/重做记录浏览器"
+  },
+  {
+    "name": "Download and Install",
+    "category": "ui",
+    "translation": "下载并安装"
+  },
+  {
+    "name": "Object",
+    "category": "ui",
+    "translation": "对象"
+  },
+  {
+    "name": "Plug-in",
+    "category": "ui",
+    "translation": "插件"
+  },
+  {
+    "name": "Unrecognized Objects",
+    "category": "ui",
+    "translation": "无法识别的对象"
+  },
+  {
+    "name": "No",
+    "category": "ui",
+    "translation": "否"
+  },
+  {
+    "name": "Yes",
+    "category": "ui",
+    "translation": "是"
+  },
+  {
+    "name": "Yeah yeah, delete...undo...bin. I get it.",
+    "category": "ui",
+    "translation": "好了好了，删吧，撤销不了，我明白。"
+  },
+  {
+    "name": "Delete User Object Confirmation",
+    "category": "ui",
+    "translation": "确认删除用户对象"
+  },
+  {
+    "name": "Category",
+    "category": "ui",
+    "translation": "类别"
+  },
+  {
+    "name": "Sub-Category",
+    "category": "ui",
+    "translation": "子类别"
+  },
+  {
+    "name": "Exposure",
+    "category": "ui",
+    "translation": "显示级别"
+  },
+  {
+    "name": "Limit to dropdown",
+    "category": "ui",
+    "translation": "仅限下拉列表"
+  },
+  {
+    "name": "Hide object",
+    "category": "ui",
+    "translation": "隐藏对象"
+  },
+  {
+    "name": "Panel Section",
+    "category": "ui",
+    "translation": "面板分区"
+  },
+  {
+    "name": "User Object Properties",
+    "category": "ui",
+    "translation": "用户对象属性"
+  },
+  {
+    "name": "Value List Constants",
+    "category": "ui",
+    "translation": "值列表常量"
+  },
+  {
+    "name": "Copy to Clipboard",
+    "category": "ui",
+    "translation": "复制到剪贴板"
+  },
+  {
+    "name": "Grasshopper Version History",
+    "category": "ui",
+    "translation": "Grasshopper 版本历史"
+  },
+  {
+    "name": "Folder for Grasshopper helpfile dump",
+    "category": "ui",
+    "translation": "Grasshopper 帮助文件导出文件夹"
+  },
+  {
+    "name": "Save Grasshopper SDK Documentation As...",
+    "category": "ui",
+    "translation": "Grasshopper SDK 文档另存为"
+  },
+  {
+    "name": "Space and Radial Menu changes",
+    "category": "ui",
+    "translation": "空格键与径向菜单变更"
+  },
+  {
+    "name": "Space used to show the radial menu rather than the search box. You can still get the radial menu via the Middle Mouse-Button or by pressing Control+Space.",
+    "category": "ui",
+    "translation": "空格键以前用于显示径向菜单而非搜索框。仍可用鼠标中键或 Control+空格打开径向菜单。"
+  },
+  {
+    "name": "Randomize order",
+    "category": "ui",
+    "translation": "随机顺序"
+  },
+  {
+    "name": "Use remote images",
+    "category": "ui",
+    "translation": "使用远程图像"
+  },
+  {
+    "name": "Use local images",
+    "category": "ui",
+    "translation": "使用本地图像"
+  },
+  {
+    "name": "Settings",
+    "category": "ui",
+    "translation": "设置"
+  },
+  {
+    "name": "Remote Image Urls",
+    "category": "ui",
+    "translation": "远程图像网址"
+  },
+  {
+    "name": "Local Image Data",
+    "category": "ui",
+    "translation": "本地图像数据"
+  },
+  {
+    "name": "Image Gallery Editor",
+    "category": "ui",
+    "translation": "图库编辑器"
+  },
+  {
+    "name": "Knot spacing (0=uniform, 1=chord, 2=sqrtchord)",
+    "category": "ui",
+    "translation": "节点间距（0=均匀，1=弦长，2=弦长平方根）"
+  },
+  {
+    "name": "True if curve is periodic",
+    "category": "ui",
+    "translation": "曲线为周期曲线时为 True"
+  },
+  {
+    "name": "Average of polyline edges",
+    "category": "ui",
+    "translation": "多段线各边的平均"
+  },
+  {
+    "name": "Area centroid of polyline shape",
+    "category": "ui",
+    "translation": "多段线形状的面积形心"
+  },
+  {
+    "name": "Note: Derivative vectors in viewport\nonly indicate direction, not magnitude.",
+    "category": "ui",
+    "translation": "注意：视口中的导数向量\n仅表示方向，不表示大小。"
+  },
+  {
+    "name": "Galapagos Genetic Input",
+    "category": "ui",
+    "translation": "Galapagos 基因输入"
+  },
+  {
+    "name": "Define all the sliders that are part of the Genome.",
+    "category": "ui",
+    "translation": "定义构成基因组的所有滑块。"
+  },
+  {
+    "name": "Galapagos Fitness Input",
+    "category": "ui",
+    "translation": "Galapagos 适应度输入"
+  },
+  {
+    "name": "Define the numbers that represent the fitness.",
+    "category": "ui",
+    "translation": "定义代表适应度的数值。"
+  },
+  {
+    "name": "Galapagos Evolutionary Solver",
+    "category": "ui",
+    "translation": "Galapagos 进化解算器"
+  },
+  {
+    "name": "Double click to open the Galapagos editor.",
+    "category": "ui",
+    "translation": "双击打开 Galapagos 编辑器。"
+  },
+  {
+    "name": "Strength",
+    "category": "ui",
+    "translation": "强度"
+  },
+  {
+    "name": "Frequency",
+    "category": "ui",
+    "translation": "频率"
+  },
+  {
+    "name": "Display Options",
+    "category": "ui",
+    "translation": "显示选项"
+  },
+  {
+    "name": "Reinstate",
+    "category": "ui",
+    "translation": "恢复"
+  },
+  {
+    "name": "SolverTools",
+    "category": "ui",
+    "translation": "解算工具"
+  },
+  {
+    "name": "Evolutionary Solver",
+    "category": "ui",
+    "translation": "进化解算器"
+  },
+  {
+    "name": "Annealing Solver",
+    "category": "ui",
+    "translation": "退火解算器"
+  },
+  {
+    "name": "Start Solver",
+    "category": "ui",
+    "translation": "启动解算器"
+  },
+  {
+    "name": "Start From Slider Setup",
+    "category": "ui",
+    "translation": "从滑块设置启动"
+  },
+  {
+    "name": "Start From Selected Genome",
+    "category": "ui",
+    "translation": "从选中基因组启动"
+  },
+  {
+    "name": "Stop Solver",
+    "category": "ui",
+    "translation": "停止解算器"
+  },
+  {
+    "name": "Preview Best Genomes",
+    "category": "ui",
+    "translation": "预览最优基因组"
+  },
+  {
+    "name": "Preview All Genomes",
+    "category": "ui",
+    "translation": "预览所有基因组"
+  },
+  {
+    "name": "Options",
+    "category": "ui",
+    "translation": "选项"
+  },
+  {
+    "name": "Solvers",
+    "category": "ui",
+    "translation": "解算器"
+  },
+  {
+    "name": "Record",
+    "category": "ui",
+    "translation": "记录"
+  },
+  {
+    "name": "Galapagos Species Record",
+    "category": "ui",
+    "translation": "Galapagos 物种记录"
+  },
+  {
+    "name": "Galapagos Editor",
+    "category": "ui",
+    "translation": "Galapagos 编辑器"
+  },
+  {
+    "name": "Galapagos Blog Posts",
+    "category": "ui",
+    "translation": "Galapagos 博客文章"
+  },
+  {
+    "name": "Evolutionary Solver started...",
+    "category": "ui",
+    "translation": "进化解算器已启动"
+  },
+  {
+    "name": "Simulated Annealing Solver started...",
+    "category": "ui",
+    "translation": "模拟退火解算器已启动"
+  },
+  {
+    "name": "Gene Count",
+    "category": "ui",
+    "translation": "基因数"
+  },
+  {
+    "name": "GeneList Editor",
+    "category": "ui",
+    "translation": "基因列表编辑器"
+  },
+  {
+    "name": "Temperature",
+    "category": "ui",
+    "translation": "温度"
+  },
+  {
+    "name": "Cooling",
+    "category": "ui",
+    "translation": "冷却"
+  },
+  {
+    "name": "Drift Rate",
+    "category": "ui",
+    "translation": "漂移率"
+  },
+  {
+    "name": "Inbreeding",
+    "category": "ui",
+    "translation": "近亲繁殖"
+  },
+  {
+    "name": "Maintain",
+    "category": "ui",
+    "translation": "保持"
+  },
+  {
+    "name": "Initial Boost",
+    "category": "ui",
+    "translation": "初始倍增"
+  },
+  {
+    "name": "Max. Stagnant",
+    "category": "ui",
+    "translation": "最大停滞代数"
+  },
+  {
+    "name": "Population",
+    "category": "ui",
+    "translation": "种群"
+  },
+  {
+    "name": "Generic",
+    "category": "ui",
+    "translation": "通用"
+  },
+  {
+    "name": "Max. Duration",
+    "category": "ui",
+    "translation": "最长时长"
+  },
+  {
+    "name": "Runtime Limit",
+    "category": "ui",
+    "translation": "运行时间限制"
+  },
+  {
+    "name": "Fitness",
+    "category": "ui",
+    "translation": "适应度"
+  },
+  {
+    "name": "Threshold",
+    "category": "ui",
+    "translation": "阈值"
+  },
+  {
+    "name": "Gene blending",
+    "category": "ui",
+    "translation": "基因混合"
+  },
+  {
+    "name": "Minimize",
+    "category": "ui",
+    "translation": "最小化"
+  },
+  {
+    "name": "Maximize",
+    "category": "ui",
+    "translation": "最大化"
+  },
+  {
+    "name": "Python script to execute",
+    "category": "ui",
+    "translation": "要执行的 Python 脚本"
+  },
+  {
+    "name": "The execution information, as output and error streams",
+    "category": "ui",
+    "translation": "执行信息（输出和错误流）"
+  },
+  {
+    "name": "GhPython provides a Python script component",
+    "category": "ui",
+    "translation": "GhPython 提供 Python 脚本组件"
+  },
+  {
+    "name": "Compile",
+    "category": "ui",
+    "translation": "编译"
+  },
+  {
+    "name": "Subcategory",
+    "category": "ui",
+    "translation": "子类别"
+  },
+  {
+    "name": "GhPython Compilation Details",
+    "category": "ui",
+    "translation": "GhPython 编译详情"
+  },
+  {
+    "name": "no compile errors",
+    "category": "ui",
+    "translation": "无编译错误"
+  },
+  {
+    "name": "There is dynamic inherited input that overrides this components behaviour.\nPlease unlink the first input to see the result.",
+    "category": "ui",
+    "translation": "存在动态继承输入覆盖了此组件行为。\n请断开第一个输入以查看结果。"
+  },
+  {
+    "name": "Window is disabled because linked component was deleted.",
+    "category": "ui",
+    "translation": "链接的组件已删除，窗口已禁用。"
+  },
+  {
+    "name": "GhPython component code",
+    "category": "ui",
+    "translation": "GhPython 组件代码"
+  },
+  {
+    "name": "Set &Template Code...",
+    "category": "ui",
+    "translation": "设置模板代码"
+  },
+  {
+    "name": "Remove &Template Code...",
+    "category": "ui",
+    "translation": "移除模板代码"
+  },
+  {
+    "name": "&OK (Test and Close)",
+    "category": "ui",
+    "translation": "确定（测试并关闭）"
+  },
+  {
+    "name": "&Import From...",
+    "category": "ui",
+    "translation": "导入"
+  },
+  {
+    "name": "&Export As....",
+    "category": "ui",
+    "translation": "导出为"
+  },
+  {
+    "name": "&Save (Test and Save definition)",
+    "category": "ui",
+    "translation": "保存（测试并保存定义）"
+  },
+  {
+    "name": "&Tools",
+    "category": "ui",
+    "translation": "工具"
+  },
+  {
+    "name": "&Find && Replace...",
+    "category": "ui",
+    "translation": "查找和替换"
+  },
+  {
+    "name": "Font &Options...",
+    "category": "ui",
+    "translation": "字体选项"
+  },
+  {
+    "name": "Procedural Script Mode",
+    "category": "ui",
+    "translation": "过程脚本模式"
+  },
+  {
+    "name": "GH_Component SDK Mode",
+    "category": "ui",
+    "translation": "GH_Component SDK 模式"
+  },
+  {
+    "name": "Output panel prints as text",
+    "category": "ui",
+    "translation": "输出面板以文本显示"
+  },
+  {
+    "name": "&Copy Compilable Code...",
+    "category": "ui",
+    "translation": "复制可编译代码"
+  },
+  {
+    "name": "GhPython Component Help",
+    "category": "ui",
+    "translation": "GhPython 组件帮助"
+  },
+  {
+    "name": "&Help for rhinoscriptsyntax",
+    "category": "ui",
+    "translation": "rhinoscriptsyntax 帮助"
+  },
+  {
+    "name": "&Samples",
+    "category": "ui",
+    "translation": "示例"
+  },
+  {
+    "name": "rhinoscriptsyntax basics",
+    "category": "ui",
+    "translation": "rhinoscriptsyntax 基础"
+  },
+  {
+    "name": "RhinoCommon basics",
+    "category": "ui",
+    "translation": "RhinoCommon 基础"
+  },
+  {
+    "name": "Standard Grasshopper functions",
+    "category": "ui",
+    "translation": "标准 Grasshopper 函数"
+  },
+  {
+    "name": "&Rhino.Python Forum",
+    "category": "ui",
+    "translation": "Rhino.Python 论坛"
+  },
+  {
+    "name": "&Grasshopper Developer Forum",
+    "category": "ui",
+    "translation": "Grasshopper 开发者论坛"
+  },
+  {
+    "name": "&Python.org Documentation",
+    "category": "ui",
+    "translation": "Python.org 文档"
+  },
+  {
+    "name": "Cycle",
+    "category": "ui",
+    "translation": "周期"
+  },
+  {
+    "name": "AutoSolve",
+    "category": "ui",
+    "translation": "自动解算"
+  },
+  {
+    "name": "Grasshopper Python Script Editor",
+    "category": "ui",
+    "translation": "Grasshopper Python 脚本编辑器"
+  },
+  {
+    "name": "GhPython has found two identical files. Only one of these can be loaded. You can either choose to load one of these files this time and be confronted with this message again the next time Grasshopper starts, or you can choose to delete one of them now.",
+    "category": "ui",
+    "translation": "GhPython 发现两个相同的文件，只能载入其中一个。可以本次载入其一（下次启动仍会提示），或现在删除其中一个。"
+  },
+  {
+    "name": "GhPython has found two different files with the same name. It is technically possible that they represent two different files entirely but it is more likely they are two different versions of the same file.",
+    "category": "ui",
+    "translation": "GhPython 发现两个同名的不同文件。它们可能是完全不同的文件，但更可能是同一文件的两个版本。"
+  },
+  {
+    "name": "There must be a unique PythonAssemblyInfo-derived type in __grasshopper__ module.",
+    "category": "ui",
+    "translation": "__grasshopper__ 模块中必须有唯一的 PythonAssemblyInfo 派生类型。"
+  },
+  {
+    "name": "GhPython external addon error",
+    "category": "ui",
+    "translation": "GhPython 外部插件错误"
+  },
+  {
+    "name": "GhPython compilation error",
+    "category": "ui",
+    "translation": "GhPython 编译错误"
+  },
+  {
+    "name": "Whether or not data should pass",
+    "category": "ui",
+    "translation": "数据是否通过"
+  },
+  {
+    "name": "Amount of skipped solutions",
+    "category": "ui",
+    "translation": "跳过的解算次数"
+  },
+  {
+    "name": "Provides a list of action values to choose from.",
+    "category": "ui",
+    "translation": "提供一组可选的操作值。"
+  },
+  {
+    "name": "An optional font family name to filter. A wildcard (*) input will return all available fonts.",
+    "category": "ui",
+    "translation": "要过滤的可选字体族名称。输入通配符 (*) 返回所有可用字体。"
+  },
+  {
+    "name": "Local image location",
+    "category": "ui",
+    "translation": "本地图像位置"
+  },
+  {
+    "name": "Pick a location for data streaming",
+    "category": "ui",
+    "translation": "选择数据流输出位置"
+  },
+  {
+    "name": "Data to include in the file.",
+    "category": "ui",
+    "translation": "要写入文件的数据。"
+  },
+  {
+    "name": "Pick a location for data reading",
+    "category": "ui",
+    "translation": "选择数据读取位置"
+  },
+  {
+    "name": "Data read from the file.",
+    "category": "ui",
+    "translation": "从文件读取的数据。"
+  },
+  {
+    "name": "Context Bake Component",
+    "category": "ui",
+    "translation": "上下文烘焙组件"
+  },
+  {
+    "name": "Context Print Component",
+    "category": "ui",
+    "translation": "上下文打印组件"
+  },
+  {
+    "name": "Get Point Contextual Parameter",
+    "category": "ui",
+    "translation": "获取点上下文参数"
+  },
+  {
+    "name": "Get Plane Contextual Parameter",
+    "category": "ui",
+    "translation": "获取平面上下文参数"
+  },
+  {
+    "name": "Get Line Contextual Parameter",
+    "category": "ui",
+    "translation": "获取直线上下文参数"
+  },
+  {
+    "name": "Get Model Object Contextual Parameter",
+    "category": "ui",
+    "translation": "获取模型对象上下文参数"
+  },
+  {
+    "name": "Get Geometry Contextual Parameter",
+    "category": "ui",
+    "translation": "获取几何体上下文参数"
+  },
+  {
+    "name": "Get Number Contextual Parameter",
+    "category": "ui",
+    "translation": "获取数字上下文参数"
+  },
+  {
+    "name": "Get Integer Contextual Parameter",
+    "category": "ui",
+    "translation": "获取整数上下文参数"
+  },
+  {
+    "name": "Get String Contextual Parameter",
+    "category": "ui",
+    "translation": "获取文本上下文参数"
+  },
+  {
+    "name": "Get Data Contextual Parameter",
+    "category": "ui",
+    "translation": "获取数据上下文参数"
+  },
+  {
+    "name": "Get Boolean Contextual Parameter",
+    "category": "ui",
+    "translation": "获取布尔上下文参数"
+  },
+  {
+    "name": "Get File Path Contextual Parameter",
+    "category": "ui",
+    "translation": "获取文件路径上下文参数"
+  },
+  {
+    "name": "At least",
+    "category": "ui",
+    "translation": "最少"
+  },
+  {
+    "name": "At most",
+    "category": "ui",
+    "translation": "最多"
+  },
+  {
+    "name": "Tree Access",
+    "category": "ui",
+    "translation": "树形访问"
+  },
+  {
+    "name": "Hide Parameters",
+    "category": "ui",
+    "translation": "隐藏参数"
+  },
+  {
+    "name": "Hide all unused parameters.\nCtrl + Dbl Click",
+    "category": "ui",
+    "translation": "隐藏所有未使用的参数。\nCtrl + 双击"
+  },
+  {
+    "name": "Show Parameters",
+    "category": "ui",
+    "translation": "显示参数"
+  },
+  {
+    "name": "Show all available parameters.\nShift + Dbl Click",
+    "category": "ui",
+    "translation": "显示所有可用参数。\nShift + 双击"
+  },
+  {
+    "name": "Click here to purge the input content from the Rhino model.",
+    "category": "ui",
+    "translation": "单击此处从 Rhino 模型中清除输入内容。"
+  },
+  {
+    "name": "Click here to purge the cache content from the Rhino model.",
+    "category": "ui",
+    "translation": "单击此处从 Rhino 模型中清除缓存内容。"
+  },
+  {
+    "name": "Click here to pull the input content from the Rhino model.",
+    "category": "ui",
+    "translation": "单击此处从 Rhino 模型拉取输入内容。"
+  },
+  {
+    "name": "Click here to pull the cache content from the Rhino model.",
+    "category": "ui",
+    "translation": "单击此处从 Rhino 模型拉取缓存内容。"
+  },
+  {
+    "name": "Click here to push the input content into the Rhino model.",
+    "category": "ui",
+    "translation": "单击此处将输入内容推送到 Rhino 模型。"
+  },
+  {
+    "name": "Click here to push the cache content into the Rhino model.",
+    "category": "ui",
+    "translation": "单击此处将缓存内容推送到 Rhino 模型。"
+  },
+  {
+    "name": "Click here to bake the input content into the Rhino model.",
+    "category": "ui",
+    "translation": "单击此处将输入内容烘焙到 Rhino 模型。"
+  },
+  {
+    "name": "Click here to bake the cache content into the Rhino model.",
+    "category": "ui",
+    "translation": "单击此处将缓存内容烘焙到 Rhino 模型。"
+  },
+  {
+    "name": "Value for comparison",
+    "category": "ui",
+    "translation": "用于比较的值"
+  },
+  {
+    "name": "A textual description of the object state",
+    "category": "ui",
+    "translation": "对象状态的文字描述"
+  },
+  {
+    "name": "Data to combine",
+    "category": "ui",
+    "translation": "要合并的数据"
+  },
+  {
+    "name": "Optional list of values to sort synchronously",
+    "category": "ui",
+    "translation": "要同步排序的可选值列表"
+  },
+  {
+    "name": "First boolean for AND operation",
+    "category": "ui",
+    "translation": "与运算的第一个布尔值"
+  },
+  {
+    "name": "Second boolean for AND operation",
+    "category": "ui",
+    "translation": "与运算的第二个布尔值"
+  },
+  {
+    "name": "Third boolean for AND operation",
+    "category": "ui",
+    "translation": "与运算的第三个布尔值"
+  },
+  {
+    "name": "Additional boolean for AND operation",
+    "category": "ui",
+    "translation": "与运算的附加布尔值"
+  },
+  {
+    "name": "First boolean for OR operation",
+    "category": "ui",
+    "translation": "或运算的第一个布尔值"
+  },
+  {
+    "name": "Second boolean for OR operation",
+    "category": "ui",
+    "translation": "或运算的第二个布尔值"
+  },
+  {
+    "name": "Third boolean for OR operation",
+    "category": "ui",
+    "translation": "或运算的第三个布尔值"
+  },
+  {
+    "name": "Additional boolean for OR operation",
+    "category": "ui",
+    "translation": "或运算的附加布尔值"
+  },
+  {
+    "name": "Remapped and clipped number",
+    "category": "ui",
+    "translation": "重映射并裁剪后的数值"
+  },
+  {
+    "name": "Double click to edit the expression",
+    "category": "ui",
+    "translation": "双击编辑表达式"
+  },
+  {
+    "name": "Expression Variant parameter",
+    "category": "ui",
+    "translation": "表达式变量参数"
+  },
+  {
+    "name": "Represents a list of Expression Variants. Expressions in Explicit History can deal with several different data types such as: numbers, booleans, text and points (incomplete list). The Expression Variant parameter collects and attempts to convert all data into these types so they can be used as expression variables.",
+    "category": "ui",
+    "translation": "表示一组表达式变量。表达式可处理数字、布尔、文本和点等多种数据类型，表达式变量参数收集数据并尝试转换为这些类型以用作变量。"
+  },
+  {
+    "name": "Expression parameter",
+    "category": "ui",
+    "translation": "表达式参数"
+  },
+  {
+    "name": "Represents a list of Expressions. Explicit History ships with an expression language for numeric and geometric computations. This parameter type is used by components that implement these expressions.",
+    "category": "ui",
+    "translation": "表示一组表达式。内置表达式语言用于数值和几何计算，此参数类型供实现表达式的组件使用。"
+  },
+  {
+    "name": "Data to entwine",
+    "category": "ui",
+    "translation": "要缠绕的数据"
+  },
+  {
+    "name": "Data for set Union.",
+    "category": "ui",
+    "translation": "并集数据。"
+  },
+  {
+    "name": "Data for set Intersection",
+    "category": "ui",
+    "translation": "交集数据"
+  },
+  {
+    "name": "First text fragment",
+    "category": "ui",
+    "translation": "第一段文本"
+  },
+  {
+    "name": "Second text fragment",
+    "category": "ui",
+    "translation": "第二段文本"
+  },
+  {
+    "name": "Third text fragment",
+    "category": "ui",
+    "translation": "第三段文本"
+  },
+  {
+    "name": "Additional text fragment",
+    "category": "ui",
+    "translation": "附加文本"
+  },
+  {
+    "name": "Click and drag to change the hour",
+    "category": "ui",
+    "translation": "按住拖动修改小时"
+  },
+  {
+    "name": "Click and drag to change the minute",
+    "category": "ui",
+    "translation": "按住拖动修改分钟"
+  },
+  {
+    "name": "Click and drag to change the second",
+    "category": "ui",
+    "translation": "按住拖动修改秒"
+  },
+  {
+    "name": "C# Scripting",
+    "category": "ui",
+    "translation": "C# 脚本"
+  },
+  {
+    "name": "This component attempts to compile and run user specified C# code. By default, the component contains no code. You can supply code by double-clicking the component or by picking the \"Edit…\" menu item. <BR><BR>Any errors that occur during compilation are sent to the 'out' output parameter and the component menu. <BR><BR> By default, there are two input parameters {x,y} and one output parameter {A}, all of which are of type <a href=\"http://msdn.microsoft.com/en-us/library/system.object.aspx\" target=\"_blank\">System.Object</a>. Input and output parameters can be added, deleted and renamed through the component menu.",
+    "category": "ui",
+    "translation": "此组件编译并运行用户指定的 C# 代码。默认不含代码，可双击组件或选择“编辑”菜单项输入代码。编译错误会发送到 out 输出参数和组件菜单。默认有两个输入参数 {x,y} 和一个输出参数 {A}，类型均为 System.Object。可通过组件菜单增删改名。"
+  },
+  {
+    "name": "Print, Reflect and Error streams",
+    "category": "ui",
+    "translation": "打印、反射和错误流"
+  },
+  {
+    "name": "VB.NET Scripting",
+    "category": "ui",
+    "translation": "VB.NET 脚本"
+  },
+  {
+    "name": "This component attempts to compile and run user specified VB.NET code. By default, the component contains no code. You can supply code by double-clicking the component or by picking the \"Edit…\" menu item. <BR><BR>Any errors that occur during compilation are sent to the 'out' output parameter and the component menu. <BR><BR> By default, there are two input parameters {x,y} and one output parameter {A}, all of which are of type <a href=\"http://msdn.microsoft.com/en-us/library/system.object.aspx\" target=\"_blank\">System.Object</a>. Input and output parameters can be added, deleted and renamed through the component menu.",
+    "category": "ui",
+    "translation": "此组件编译并运行用户指定的 VB.NET 代码。默认不含代码，可双击组件或选择“编辑”菜单项输入代码。编译错误会发送到 out 输出参数和组件菜单。默认有两个输入参数 {x,y} 和一个输出参数 {A}，类型均为 System.Object。可通过组件菜单增删改名。"
+  },
+  {
+    "name": "Run Script",
+    "category": "ui",
+    "translation": "运行脚本"
+  },
+  {
+    "name": "Run the current script without closing the editor",
+    "category": "ui",
+    "translation": "运行当前脚本但不关闭编辑器"
+  },
+  {
+    "name": "Copy Script",
+    "category": "ui",
+    "translation": "复制脚本"
+  },
+  {
+    "name": "Copy the entire script",
+    "category": "ui",
+    "translation": "复制整个脚本"
+  },
+  {
+    "name": "Loft options",
+    "category": "ui",
+    "translation": "放样选项"
+  },
+  {
+    "name": "Align sections",
+    "category": "ui",
+    "translation": "对齐截面"
+  },
+  {
+    "name": "Closed loft",
+    "category": "ui",
+    "translation": "封闭放样"
+  },
+  {
+    "name": "Count",
+    "category": "ui",
+    "translation": "数量"
+  },
+  {
+    "name": "Unset",
+    "category": "ui",
+    "translation": "未设置"
+  },
+  {
+    "name": "Tolerance",
+    "category": "ui",
+    "translation": "公差"
+  },
+  {
+    "name": "Mesh parameter for evaluation",
+    "category": "ui",
+    "translation": "用于求值的网格参数"
+  },
+  {
+    "name": "Twisted Box Parameter",
+    "category": "ui",
+    "translation": "扭曲长方体参数"
+  }
+]

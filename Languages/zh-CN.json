@@ -50,7 +50,7 @@
   },
   {
     "name": "Brep",
-    "translation": "边界表示体"
+    "translation": "Brep"
   },
   {
     "name": "Mesh Face",
@@ -58,15 +58,15 @@
   },
   {
     "name": "Twisted Box",
-    "translation": "扭曲立方体"
+    "translation": "扭曲长方体"
   },
   {
     "name": "Field",
-    "translation": "向量场"
+    "translation": "场"
   },
   {
     "name": "Geometry Cache",
-    "translation": "几何快取"
+    "translation": "几何缓存"
   },
   {
     "name": "Group",
@@ -78,19 +78,19 @@
   },
   {
     "name": "Geometry Pipeline",
-    "translation": "几何连结"
+    "translation": "几何管线"
   },
   {
     "name": "Transform",
-    "translation": "移动"
+    "translation": "变换"
   },
   {
     "name": "Boolean",
-    "translation": "布林"
+    "translation": "布尔值"
   },
   {
     "name": "Number",
-    "translation": "数字"
+    "translation": "数值"
   },
   {
     "name": "Integer",
@@ -98,7 +98,7 @@
   },
   {
     "name": "Text",
-    "translation": "文字"
+    "translation": "文本"
   },
   {
     "name": "Colour",
@@ -106,7 +106,7 @@
   },
   {
     "name": "Culture",
-    "translation": "文化特性"
+    "translation": "区域文化设置"
   },
   {
     "name": "Domain2",
@@ -126,7 +126,7 @@
   },
   {
     "name": "Guid",
-    "translation": "识别码"
+    "translation": "GUID"
   },
   {
     "name": "Time",
@@ -134,7 +134,7 @@
   },
   {
     "name": "Data",
-    "translation": "资讯"
+    "translation": "数据"
   },
   {
     "name": "File Path",
@@ -142,19 +142,19 @@
   },
   {
     "name": "Data Path",
-    "translation": "资料层路径"
+    "translation": "数据路径"
   },
   {
     "name": "Shader",
-    "translation": "着色器"
+    "translation": "显示材质"
   },
   {
     "name": "Control Knob",
-    "translation": "数值旋钮"
+    "translation": "控制旋钮"
   },
   {
     "name": "Value List",
-    "translation": "清单"
+    "translation": "值列表"
   },
   {
     "name": "Calendar",
@@ -162,15 +162,15 @@
   },
   {
     "name": "Colour Picker",
-    "translation": "调色"
+    "translation": "颜色选择器"
   },
   {
     "name": "Colour Wheel",
-    "translation": "色环"
+    "translation": "色轮"
   },
   {
     "name": "Graph Mapper",
-    "translation": "图表映射"
+    "translation": "图形映射器"
   },
   {
     "name": "Clock",
@@ -178,63 +178,63 @@
   },
   {
     "name": "Colour Swatch",
-    "translation": "色板"
+    "translation": "色样"
   },
   {
     "name": "Gradient",
-    "translation": "渐层"
+    "translation": "渐变"
   },
   {
     "name": "Image Sampler",
-    "translation": "影像取样"
+    "translation": "图像采样器"
   },
   {
     "name": "Import Coordinates",
-    "translation": "汇入坐标"
+    "translation": "导入坐标"
   },
   {
     "name": "Import PDB",
-    "translation": "汇入PDB"
+    "translation": "导入 PDB"
   },
   {
     "name": "Object Details",
-    "translation": "物件细节"
+    "translation": "对象详情"
   },
   {
     "name": "Import 3DM",
-    "translation": "汇入3DM"
+    "translation": "导入 3DM"
   },
   {
     "name": "Import Image",
-    "translation": "汇入图片"
+    "translation": "导入图像"
   },
   {
     "name": "Import SHP",
-    "translation": "汇入SHP"
+    "translation": "导入 SHP"
   },
   {
     "name": "Read File",
-    "translation": "读取档案"
+    "translation": "读取文件"
   },
   {
     "name": "Cherry Picker",
-    "translation": "完美单选"
+    "translation": "单项选取器"
   },
   {
     "name": "Param Viewer",
-    "translation": "显示资料结构"
+    "translation": "参数查看器"
   },
   {
     "name": "Jump",
-    "translation": "跳至"
+    "translation": "跳转"
   },
   {
     "name": "Data Dam",
-    "translation": "数据大坝"
+    "translation": "数据闸门"
   },
   {
     "name": "Relay",
-    "translation": "节点"
+    "translation": "接线中继"
   },
   {
     "name": "Timer",
@@ -242,31 +242,31 @@
   },
   {
     "name": "Trigger",
-    "translation": "计时器"
+    "translation": "触发器"
   },
   {
     "name": "Data Recorder",
-    "translation": "黑盒子"
+    "translation": "数据记录器"
   },
   {
     "name": "Suirify",
-    "translation": "资料结构最简化"
+    "translation": "Suire 数据树简化"
   },
   {
     "name": "Cluster Input",
-    "translation": "打包输入"
+    "translation": "群集输入"
   },
   {
     "name": "Data Input",
-    "translation": "资讯输入"
+    "translation": "数据输入"
   },
   {
     "name": "Cluster Output",
-    "translation": "打包输出"
+    "translation": "群集输出"
   },
   {
     "name": "Data Output",
-    "translation": "资讯输出"
+    "translation": "数据输出"
   },
   {
     "name": "Fitness Landscape",
@@ -282,15 +282,15 @@
   },
   {
     "name": "Construct Domain",
-    "translation": "创造区间"
+    "translation": "构造区间"
   },
   {
     "name": "Deconstruct Domain",
-    "translation": "区间界限"
+    "translation": "分解区间"
   },
   {
     "name": "Bounds",
-    "translation": "界限"
+    "translation": "数值范围"
   },
   {
     "name": "Consecutive Domains",
@@ -298,19 +298,19 @@
   },
   {
     "name": "Divide Domain",
-    "translation": "区间分割"
+    "translation": "分割区间"
   },
   {
     "name": "Find Domain",
-    "translation": "区间查询"
+    "translation": "查找区间"
   },
   {
     "name": "Includes",
-    "translation": "包含"
+    "translation": "区间包含判断"
   },
   {
     "name": "Remap Numbers",
-    "translation": "映射数字"
+    "translation": "数值重映射"
   },
   {
     "name": "Construct Domain2",
@@ -322,7 +322,7 @@
   },
   {
     "name": "Bounds 2D",
-    "translation": "界限2D"
+    "translation": "二维数值范围"
   },
   {
     "name": "Divide Domain2",
@@ -330,11 +330,11 @@
   },
   {
     "name": "Construct Matrix",
-    "translation": "建立矩阵"
+    "translation": "构造矩阵"
   },
   {
     "name": "Deconstruct Matrix",
-    "translation": "拆解矩阵"
+    "translation": "分解矩阵"
   },
   {
     "name": "Display Matrix",
@@ -342,7 +342,7 @@
   },
   {
     "name": "Invert Matrix",
-    "translation": "反矩阵"
+    "translation": "逆矩阵"
   },
   {
     "name": "Transpose Matrix",
@@ -366,7 +366,7 @@
   },
   {
     "name": "Power",
-    "translation": "次方"
+    "translation": "乘方"
   },
   {
     "name": "Division",
@@ -374,7 +374,7 @@
   },
   {
     "name": "Negative",
-    "translation": "相反数"
+    "translation": "取负"
   },
   {
     "name": "Subtraction",
@@ -394,67 +394,67 @@
   },
   {
     "name": "Modulus",
-    "translation": "模除"
+    "translation": "取模"
   },
   {
     "name": "Mass Addition",
-    "translation": "累加"
+    "translation": "批量相加"
   },
   {
     "name": "Relative Differences",
-    "translation": "相对差异"
+    "translation": "相对差值"
   },
   {
     "name": "Mass Multiplication",
-    "translation": "累乘"
+    "translation": "批量相乘"
   },
   {
     "name": "Equality",
-    "translation": "相等"
+    "translation": "相等判断"
   },
   {
     "name": "Similarity",
-    "translation": "相似"
+    "translation": "近似相等"
   },
   {
     "name": "Larger Than",
-    "translation": "大於"
+    "translation": "大于"
   },
   {
     "name": "Smaller Than",
-    "translation": "小於"
+    "translation": "小于"
   },
   {
     "name": "Gate And",
-    "translation": "及闸"
+    "translation": "与门"
   },
   {
     "name": "Gate Or",
-    "translation": "或闸"
+    "translation": "或门"
   },
   {
     "name": "Gate Not",
-    "translation": "反闸"
+    "translation": "非门"
   },
   {
     "name": "Gate Xor",
-    "translation": "互斥或闸"
+    "translation": "异或门"
   },
   {
     "name": "Gate Majority",
-    "translation": "多数闸"
+    "translation": "多数门"
   },
   {
     "name": "Gate Nor",
-    "translation": "反或闸"
+    "translation": "或非门"
   },
   {
     "name": "Gate Nand",
-    "translation": "反及闸"
+    "translation": "与非门"
   },
   {
     "name": "Gate Xnor",
-    "translation": "互斥反或闸"
+    "translation": "同或门"
   },
   {
     "name": "Cube",
@@ -474,19 +474,19 @@
   },
   {
     "name": "One Over X",
-    "translation": "X分之一"
+    "translation": "倒数"
   },
   {
     "name": "Power of 10",
-    "translation": "10次方"
+    "translation": "10 的幂"
   },
   {
     "name": "Power of 2",
-    "translation": "2次方"
+    "translation": "2 的幂"
   },
   {
     "name": "Power of E",
-    "translation": "E次方"
+    "translation": "e 的幂"
   },
   {
     "name": "Logarithm",
@@ -498,11 +498,11 @@
   },
   {
     "name": "Evaluate",
-    "translation": "公式计算"
+    "translation": "表达式求值"
   },
   {
     "name": "Expression",
-    "translation": "公式"
+    "translation": "表达式"
   },
   {
     "name": "C# Script",
@@ -518,35 +518,35 @@
   },
   {
     "name": "Construct Date",
-    "translation": "日期"
+    "translation": "构造日期"
   },
   {
     "name": "Construct Exotic Date",
-    "translation": "历法日期"
+    "translation": "构造历法日期"
   },
   {
     "name": "Construct Time",
-    "translation": "时间"
+    "translation": "构造时间"
   },
   {
     "name": "Deconstruct Date",
-    "translation": "拆解日期"
+    "translation": "分解日期"
   },
   {
     "name": "Combine Date & Time",
-    "translation": "合并日期时间"
+    "translation": "合并日期与时间"
   },
   {
     "name": "Date Range",
-    "translation": "时段"
+    "translation": "日期范围"
   },
   {
     "name": "Tangent",
-    "translation": "切线"
+    "translation": "正切"
   },
   {
     "name": "Degrees",
-    "translation": "度"
+    "translation": "角度"
   },
   {
     "name": "Radians",
@@ -570,11 +570,11 @@
   },
   {
     "name": "Round",
-    "translation": "四舍五入"
+    "translation": "取整"
   },
   {
     "name": "Average",
-    "translation": "平均"
+    "translation": "平均值"
   },
   {
     "name": "Truncate",
@@ -586,55 +586,55 @@
   },
   {
     "name": "Insert Items",
-    "translation": "插入清单"
+    "translation": "插入项"
   },
   {
     "name": "List Item",
-    "translation": "索引挑选"
+    "translation": "列表项"
   },
   {
     "name": "Partition List",
-    "translation": "分割清单"
+    "translation": "分段列表"
   },
   {
     "name": "Reverse List",
-    "translation": "反转清单"
+    "translation": "反转列表"
   },
   {
     "name": "Sort List",
-    "translation": "排序清单"
+    "translation": "列表排序"
   },
   {
     "name": "Sub List",
-    "translation": "子清单"
+    "translation": "子列表"
   },
   {
     "name": "Item Index",
-    "translation": "项目索引"
+    "translation": "项索引"
   },
   {
     "name": "List Length",
-    "translation": "清单长度"
+    "translation": "列表长度"
   },
   {
     "name": "Replace Items",
-    "translation": "更换项目"
+    "translation": "替换项"
   },
   {
     "name": "Shift List",
-    "translation": "清单平移"
+    "translation": "偏移列表"
   },
   {
     "name": "Split List",
-    "translation": "切割清单"
+    "translation": "拆分列表"
   },
   {
     "name": "Dispatch",
-    "translation": "分派"
+    "translation": "分流"
   },
   {
     "name": "Pick'n'Choose",
-    "translation": "挑选"
+    "translation": "按模式挑选"
   },
   {
     "name": "Weave",
@@ -642,31 +642,31 @@
   },
   {
     "name": "Null Item",
-    "translation": "无效检验"
+    "translation": "空项检测"
   },
   {
     "name": "Replace Nulls",
-    "translation": "更换无效"
+    "translation": "替换空值"
   },
   {
     "name": "Combine Data",
-    "translation": "合并资料"
+    "translation": "合并数据"
   },
   {
     "name": "Sift Pattern",
-    "translation": "资料分流"
+    "translation": "按模式筛分"
   },
   {
     "name": "Cross Reference",
-    "translation": "交叉参考"
+    "translation": "交叉引用"
   },
   {
     "name": "Shortest List",
-    "translation": "最短清单"
+    "translation": "最短列表"
   },
   {
     "name": "Longest List",
-    "translation": "最长清单"
+    "translation": "最长列表"
   },
   {
     "name": "Cull Index",
@@ -674,7 +674,7 @@
   },
   {
     "name": "Cull Nth",
-    "translation": "剔除第N个"
+    "translation": "每隔 N 项剔除"
   },
   {
     "name": "Cull Pattern",
@@ -682,7 +682,7 @@
   },
   {
     "name": "Random Reduce",
-    "translation": "随机减少"
+    "translation": "随机删减"
   },
   {
     "name": "Char Sequence",
@@ -690,39 +690,39 @@
   },
   {
     "name": "Duplicate Data",
-    "translation": "资料复制"
+    "translation": "复制数据"
   },
   {
     "name": "Range",
-    "translation": "范围"
+    "translation": "范围等分"
   },
   {
     "name": "Repeat Data",
-    "translation": "重复资料"
+    "translation": "重复数据"
   },
   {
     "name": "Series",
-    "translation": "数列"
+    "translation": "等差数列"
   },
   {
     "name": "Stack Data",
-    "translation": "资料堆叠"
+    "translation": "堆叠数据"
   },
   {
     "name": "Jitter",
-    "translation": "打散"
+    "translation": "打乱顺序"
   },
   {
     "name": "Random",
-    "translation": "随机"
+    "translation": "随机数"
   },
   {
     "name": "Create Set",
-    "translation": "创造字典"
+    "translation": "创建集合"
   },
   {
     "name": "Set Difference",
-    "translation": "字典去除"
+    "translation": "差集"
   },
   {
     "name": "Set Difference(S)",
@@ -730,35 +730,35 @@
   },
   {
     "name": "Set Intersection",
-    "translation": "字典相交"
+    "translation": "交集"
   },
   {
     "name": "Set Majority",
-    "translation": "字典多数"
+    "translation": "多数集"
   },
   {
     "name": "Set Union",
-    "translation": "字典相加"
+    "translation": "并集"
   },
   {
     "name": "Carthesian Product",
-    "translation": "配对"
+    "translation": "笛卡尔积"
   },
   {
     "name": "Member Index",
-    "translation": "单字索引"
+    "translation": "成员索引"
   },
   {
     "name": "Replace Members",
-    "translation": "更换单字"
+    "translation": "替换成员"
   },
   {
     "name": "SubSet",
-    "translation": "子集"
+    "translation": "子集判断"
   },
   {
     "name": "Delete Consecutive",
-    "translation": "删除连续"
+    "translation": "删除连续重复"
   },
   {
     "name": "Find Similar member",
@@ -766,63 +766,63 @@
   },
   {
     "name": "Key/Value Search",
-    "translation": "关键字值搜索"
+    "translation": "键值查找"
   },
   {
     "name": "Characters",
-    "translation": "字元"
+    "translation": "拆分字符"
   },
   {
     "name": "Concatenate",
-    "translation": "字串合并"
+    "translation": "连接字符串"
   },
   {
     "name": "Text Join",
-    "translation": "字串连接"
+    "translation": "合并文本"
   },
   {
     "name": "Text Length",
-    "translation": "字串长度"
+    "translation": "文本长度"
   },
   {
     "name": "Text Split",
-    "translation": "切割字串"
+    "translation": "分割文本"
   },
   {
     "name": "Format",
-    "translation": "格式"
+    "translation": "格式化文本"
   },
   {
     "name": "Text Case",
-    "translation": "大小写"
+    "translation": "大小写转换"
   },
   {
     "name": "Text Fragment",
-    "translation": "字串片段"
+    "translation": "截取文本"
   },
   {
     "name": "Text Trim",
-    "translation": "文字修饰"
+    "translation": "修剪文本首尾"
   },
   {
     "name": "Match Text",
-    "translation": "正规表达式"
+    "translation": "文本匹配"
   },
   {
     "name": "Replace Text",
-    "translation": "更换字串"
+    "translation": "替换文本"
   },
   {
     "name": "Sort Text",
-    "translation": "字串排序"
+    "translation": "文本排序"
   },
   {
     "name": "Text Distance",
-    "translation": "字串距离"
+    "translation": "文本编辑距离"
   },
   {
     "name": "Clean Tree",
-    "translation": "清理资料结构"
+    "translation": "清理数据树"
   },
   {
     "name": "Graft Tree",
@@ -834,35 +834,35 @@
   },
   {
     "name": "Trim Tree",
-    "translation": "回推资料结构层"
+    "translation": "收缩数据树层级"
   },
   {
     "name": "Flatten Tree",
-    "translation": "扁平化数据树"
+    "translation": "拍平数据树"
   },
   {
     "name": "Prune Tree",
-    "translation": "修剪资料结构"
+    "translation": "修剪分支"
   },
   {
     "name": "Tree Statistics",
-    "translation": "资料结构资讯"
+    "translation": "数据树统计"
   },
   {
     "name": "Unflatten Tree",
-    "translation": "重创资料结构"
+    "translation": "还原数据树"
   },
   {
     "name": "Entwine",
-    "translation": "压平编层"
+    "translation": "组合为树"
   },
   {
     "name": "Flip Matrix",
-    "translation": "层次转置"
+    "translation": "翻转矩阵"
   },
   {
     "name": "Explode Tree",
-    "translation": "层次爆炸"
+    "translation": "拆分数据树"
   },
   {
     "name": "Merge",
@@ -870,143 +870,143 @@
   },
   {
     "name": "Match Tree",
-    "translation": "层次相配"
+    "translation": "匹配数据树"
   },
   {
     "name": "Shift Paths",
-    "translation": "剔除资料结构层"
+    "translation": "偏移路径"
   },
   {
     "name": "Path Mapper",
-    "translation": "编层"
+    "translation": "路径映射器"
   },
   {
     "name": "Split Tree",
-    "translation": "资料结构层筛选"
+    "translation": "分割数据树"
   },
   {
     "name": "Stream Filter",
-    "translation": "选取资料流"
+    "translation": "数据流筛选器"
   },
   {
     "name": "Stream Gate",
-    "translation": "分流闸"
+    "translation": "数据流分流闸"
   },
   {
     "name": "Relative Item",
-    "translation": "相对选取"
+    "translation": "相对项"
   },
   {
     "name": "Tree Branch",
-    "translation": "资料结构层选取"
+    "translation": "提取树分支"
   },
   {
     "name": "Relative Items",
-    "translation": "相对流选取"
+    "translation": "相对多树项"
   },
   {
     "name": "Tree Item",
-    "translation": "挑选"
+    "translation": "提取树项"
   },
   {
     "name": "Construct Path",
-    "translation": "创层次字串"
+    "translation": "构造路径"
   },
   {
     "name": "Deconstruct Path",
-    "translation": "拆解层次字串"
+    "translation": "分解路径"
   },
   {
     "name": "Replace Paths",
-    "translation": "更换层次标号"
+    "translation": "替换路径"
   },
   {
     "name": "Hexagonal",
-    "translation": "六角型阵列"
+    "translation": "六边形网格阵列"
   },
   {
     "name": "Radial",
-    "translation": "放射型阵列"
+    "translation": "径向网格"
   },
   {
     "name": "Rectangular",
-    "translation": "矩形阵列"
+    "translation": "矩形网格"
   },
   {
     "name": "Triangular",
-    "translation": "三角形阵列"
+    "translation": "三角形网格阵列"
   },
   {
     "name": "Populate 2D",
-    "translation": "随机创点2D"
+    "translation": "二维随机布点"
   },
   {
     "name": "Populate 3D",
-    "translation": "随机创点3D"
+    "translation": "三维随机布点"
   },
   {
     "name": "Populate Geometry",
-    "translation": "形内随机创点"
+    "translation": "几何内随机布点"
   },
   {
     "name": "Deconstruct Plane",
-    "translation": "拆解平面"
+    "translation": "分解平面"
   },
   {
     "name": "XZ Plane",
-    "translation": "XZ平面"
+    "translation": "XZ 平面"
   },
   {
     "name": "XY Plane",
-    "translation": "XY平面"
+    "translation": "XY 平面"
   },
   {
     "name": "YZ Plane",
-    "translation": "YZ平面"
+    "translation": "YZ 平面"
   },
   {
     "name": "Construct Plane",
-    "translation": "创造平面"
+    "translation": "构造平面"
   },
   {
     "name": "Line + Pt",
-    "translation": "线点创平面"
+    "translation": "线与点定平面"
   },
   {
     "name": "Plane Fit",
-    "translation": "平面切合点"
+    "translation": "拟合平面"
   },
   {
     "name": "Plane Offset",
-    "translation": "平面偏移"
+    "translation": "偏移平面"
   },
   {
     "name": "Line + Line",
-    "translation": "线线创平面"
+    "translation": "两线定平面"
   },
   {
     "name": "Plane 3Pt",
-    "translation": "3点创平面"
+    "translation": "三点定平面"
   },
   {
     "name": "Plane Normal",
-    "translation": "法线创平面"
+    "translation": "法向平面"
   },
   {
     "name": "Plane Origin",
-    "translation": "平面移原点"
+    "translation": "设置平面原点"
   },
   {
     "name": "Adjust Plane",
-    "translation": "对齐平面法线"
+    "translation": "调整平面"
   },
   {
     "name": "Align Planes",
-    "translation": "平面对齐平面"
+    "translation": "批量对齐平面"
   },
   {
     "name": "Plane Closest Point",
-    "translation": "平面最点"
+    "translation": "平面最近点"
   },
   {
     "name": "Rotate Plane",
@@ -1022,7 +1022,7 @@
   },
   {
     "name": "Plane Coordinates",
-    "translation": "新座标系统"
+    "translation": "平面坐标"
   },
   {
     "name": "Construct Point",
@@ -1030,23 +1030,23 @@
   },
   {
     "name": "Numbers to Points",
-    "translation": "座标创点"
+    "translation": "数值转点"
   },
   {
     "name": "Deconstruct",
-    "translation": "拆解点"
+    "translation": "分解点"
   },
   {
     "name": "Points to Numbers",
-    "translation": "点座标"
+    "translation": "点转数值"
   },
   {
     "name": "Point Cylindrical",
-    "translation": "圆柱座标系点"
+    "translation": "柱坐标点"
   },
   {
     "name": "Point Polar",
-    "translation": "极座标系点"
+    "translation": "极坐标点"
   },
   {
     "name": "Distance",
@@ -1054,11 +1054,11 @@
   },
   {
     "name": "Point Oriented",
-    "translation": "平面座标点"
+    "translation": "平面定位点"
   },
   {
     "name": "To Polar",
-    "translation": "极座标系"
+    "translation": "转极坐标"
   },
   {
     "name": "Closest Point",
@@ -1078,27 +1078,27 @@
   },
   {
     "name": "Closest Points",
-    "translation": "最近点"
+    "translation": "多个最近点"
   },
   {
     "name": "Point Groups",
-    "translation": "点群组"
+    "translation": "点分组"
   },
   {
     "name": "Pull Point",
-    "translation": "拉点"
+    "translation": "拉回点"
   },
   {
     "name": "Sort Points",
-    "translation": "排序点"
+    "translation": "点排序"
   },
   {
     "name": "Deconstruct Vector",
-    "translation": "拆解向量"
+    "translation": "分解向量"
   },
   {
     "name": "Vector XYZ",
-    "translation": "向量XYZ"
+    "translation": "XYZ 向量"
   },
   {
     "name": "Unit Vector",
@@ -1106,23 +1106,23 @@
   },
   {
     "name": "Unit X",
-    "translation": "X向量"
+    "translation": "X 单位向量"
   },
   {
     "name": "Unit Y",
-    "translation": "Y向量"
+    "translation": "Y 单位向量"
   },
   {
     "name": "Unit Z",
-    "translation": "Z向量"
+    "translation": "Z 单位向量"
   },
   {
     "name": "Amplitude",
-    "translation": "向量幅度"
+    "translation": "设定向量长度"
   },
   {
     "name": "Angle",
-    "translation": "角度"
+    "translation": "夹角"
   },
   {
     "name": "Cross Product",
@@ -1130,15 +1130,15 @@
   },
   {
     "name": "Dot Product",
-    "translation": "内积"
+    "translation": "点积"
   },
   {
     "name": "Reverse",
-    "translation": "逆向向量"
+    "translation": "反向"
   },
   {
     "name": "Vector 2Pt",
-    "translation": "2点向量"
+    "translation": "两点向量"
   },
   {
     "name": "Vector Length",
@@ -1150,11 +1150,11 @@
   },
   {
     "name": "Curve Middle",
-    "translation": "线中点"
+    "translation": "曲线中点"
   },
   {
     "name": "Deconstruct Rectangle",
-    "translation": "拆解矩形"
+    "translation": "分解矩形"
   },
   {
     "name": "Polygon Center",
@@ -1162,35 +1162,35 @@
   },
   {
     "name": "Control Polygon",
-    "translation": "多边形控制点"
+    "translation": "控制多边形"
   },
   {
     "name": "Deconstruct Arc",
-    "translation": "拆解弧"
+    "translation": "分解圆弧"
   },
   {
     "name": "End Points",
-    "translation": "终点"
+    "translation": "端点"
   },
   {
     "name": "Closed",
-    "translation": "是封闭"
+    "translation": "闭合判断"
   },
   {
     "name": "Curve Closest Point",
-    "translation": "线最近点"
+    "translation": "曲线最近点"
   },
   {
     "name": "Curve Proximity",
-    "translation": "线最近处"
+    "translation": "曲线邻近点"
   },
   {
     "name": "Discontinuity",
-    "translation": "不连续性处"
+    "translation": "不连续点"
   },
   {
     "name": "Planar",
-    "translation": "是平面"
+    "translation": "平面曲线判断"
   },
   {
     "name": "Curvature Graph",
@@ -1198,11 +1198,11 @@
   },
   {
     "name": "Curve Nearest Object",
-    "translation": "线最近物"
+    "translation": "曲线最近对象"
   },
   {
     "name": "Curve Side",
-    "translation": "线左右"
+    "translation": "点在曲线哪侧"
   },
   {
     "name": "Curvature",
@@ -1214,43 +1214,43 @@
   },
   {
     "name": "Horizontal Frame",
-    "translation": "水平平面"
+    "translation": "水平标架"
   },
   {
     "name": "Horizontal Frames",
-    "translation": "水平平面"
+    "translation": "水平标架组"
   },
   {
     "name": "Point On Curve",
-    "translation": "线上点"
+    "translation": "曲线上的点"
   },
   {
     "name": "Curve Frame",
-    "translation": "线条平面"
+    "translation": "曲线标架"
   },
   {
     "name": "Curve Frames",
-    "translation": "线条平面"
+    "translation": "曲线标架组"
   },
   {
     "name": "Evaluate Curve",
-    "translation": "评估线"
+    "translation": "曲线求值"
   },
   {
     "name": "Perp Frame",
-    "translation": "垂直平面"
+    "translation": "垂直标架"
   },
   {
     "name": "Perp Frames",
-    "translation": "垂直平面"
+    "translation": "垂直标架组"
   },
   {
     "name": "Torsion",
-    "translation": "扭转"
+    "translation": "挠率"
   },
   {
     "name": "Curve Domain",
-    "translation": "映射线条区间"
+    "translation": "曲线区间"
   },
   {
     "name": "Length",
@@ -1258,11 +1258,11 @@
   },
   {
     "name": "Length Parameter",
-    "translation": "参数长度"
+    "translation": "长度参数"
   },
   {
     "name": "Evaluate Length",
-    "translation": "评估长度"
+    "translation": "按长度求值"
   },
   {
     "name": "Length Domain",
@@ -1270,15 +1270,15 @@
   },
   {
     "name": "Segment Lengths",
-    "translation": "线段最长短"
+    "translation": "线段长度"
   },
   {
     "name": "Point In Curve",
-    "translation": "线内点"
+    "translation": "点与曲线包含关系"
   },
   {
     "name": "Point in Curves",
-    "translation": "线内点"
+    "translation": "点与多曲线包含关系"
   },
   {
     "name": "Contour",
@@ -1286,43 +1286,43 @@
   },
   {
     "name": "Contour (ex)",
-    "translation": "等高线(进阶)"
+    "translation": "等高线（扩展）"
   },
   {
     "name": "Dash Pattern",
-    "translation": "虚线"
+    "translation": "虚线样式"
   },
   {
     "name": "Divide Curve",
-    "translation": "等长分割"
+    "translation": "按段数分割曲线"
   },
   {
     "name": "Divide Distance",
-    "translation": "等距分割"
+    "translation": "按弦长分割"
   },
   {
     "name": "Divide Length",
-    "translation": "长度分割"
+    "translation": "按长度分割"
   },
   {
     "name": "Shatter",
-    "translation": "打碎"
+    "translation": "打断"
   },
   {
     "name": "Fit Line",
-    "translation": "线切合点"
+    "translation": "拟合直线"
   },
   {
     "name": "Line 2Plane",
-    "translation": "平面连接线"
+    "translation": "两平面交线段"
   },
   {
     "name": "Line SDL",
-    "translation": "线始向长"
+    "translation": "起点方向长度直线"
   },
   {
     "name": "Tangent Lines",
-    "translation": "点圆切线"
+    "translation": "点到圆切线"
   },
   {
     "name": "Tangent Lines (Ex)",
@@ -1334,15 +1334,15 @@
   },
   {
     "name": "Line 4Pt",
-    "translation": "线点点线"
+    "translation": "四点直线"
   },
   {
     "name": "Circle CNR",
-    "translation": "圆中法半"
+    "translation": "中心法向半径圆"
   },
   {
     "name": "Circle TanTan",
-    "translation": "圆圆切线圆"
+    "translation": "两切圆"
   },
   {
     "name": "InEllipse",
@@ -1350,15 +1350,15 @@
   },
   {
     "name": "Circle 3Pt",
-    "translation": "3点圆"
+    "translation": "三点圆"
   },
   {
     "name": "Circle Fit",
-    "translation": "圆切合点"
+    "translation": "拟合圆"
   },
   {
     "name": "Circle TanTanTan",
-    "translation": "圆圆圆切线圆"
+    "translation": "三切圆"
   },
   {
     "name": "Ellipse",
@@ -1370,7 +1370,7 @@
   },
   {
     "name": "Arc SED",
-    "translation": "弧结点方向"
+    "translation": "起点终点方向圆弧"
   },
   {
     "name": "Arc",
@@ -1378,19 +1378,19 @@
   },
   {
     "name": "Modified Arc",
-    "translation": "对照圆弧"
+    "translation": "修改圆弧"
   },
   {
     "name": "Arc 3Pt",
-    "translation": "3点圆弧"
+    "translation": "三点圆弧"
   },
   {
     "name": "BiArc",
-    "translation": "双弧"
+    "translation": "双圆弧"
   },
   {
     "name": "Tangent Arcs",
-    "translation": "圆圆切线弧"
+    "translation": "相切圆弧"
   },
   {
     "name": "Polygon",
@@ -1398,31 +1398,31 @@
   },
   {
     "name": "Rectangle 3Pt",
-    "translation": "3点矩形"
+    "translation": "三点矩形"
   },
   {
     "name": "Polygon Edge",
-    "translation": "多边形单边"
+    "translation": "按边画多边形"
   },
   {
     "name": "Rectangle 2Pt",
-    "translation": "2点矩形"
+    "translation": "两点矩形"
   },
   {
     "name": "Bezier Span",
-    "translation": "2点贝兹曲线"
+    "translation": "贝塞尔曲线段"
   },
   {
     "name": "Interpolate (t)",
-    "translation": "切线内插点曲线"
+    "translation": "带切向内插曲线"
   },
   {
     "name": "Nurbs Curve",
-    "translation": "非均匀有理B样曲线"
+    "translation": "NURBS 曲线"
   },
   {
     "name": "PolyLine",
-    "translation": "聚合线"
+    "translation": "多段线"
   },
   {
     "name": "Interpolate",
@@ -1430,23 +1430,23 @@
   },
   {
     "name": "Kinky Curve",
-    "translation": "混合式连接线"
+    "translation": "折角曲线"
   },
   {
     "name": "Tangent Curve",
-    "translation": "点切线连接线"
+    "translation": "切向曲线"
   },
   {
     "name": "Curve On Surface",
-    "translation": "面上连接线"
+    "translation": "曲面上的曲线"
   },
   {
     "name": "Iso Curve",
-    "translation": "等值线"
+    "translation": "结构线"
   },
   {
     "name": "Tween Curve",
-    "translation": "线间线"
+    "translation": "中间曲线"
   },
   {
     "name": "Geodesic",
@@ -1454,15 +1454,15 @@
   },
   {
     "name": "Sub Curve",
-    "translation": "子线段"
+    "translation": "子曲线"
   },
   {
     "name": "Blend Curve",
-    "translation": "混和曲线"
+    "translation": "混接曲线"
   },
   {
     "name": "Blend Curve Pt",
-    "translation": "点混合曲线"
+    "translation": "过点混接曲线"
   },
   {
     "name": "Catenary",
@@ -1474,19 +1474,19 @@
   },
   {
     "name": "Explode",
-    "translation": "爆炸"
+    "translation": "分解曲线"
   },
   {
     "name": "Flip Curve",
-    "translation": "线条反向"
+    "translation": "反转曲线方向"
   },
   {
     "name": "Extend Curve",
-    "translation": "延伸线条"
+    "translation": "延伸曲线"
   },
   {
     "name": "Join Curves",
-    "translation": "接合线条"
+    "translation": "合并曲线"
   },
   {
     "name": "Fillet",
@@ -1494,7 +1494,7 @@
   },
   {
     "name": "Fillet Distance",
-    "translation": "圆角距离"
+    "translation": "按距离圆角"
   },
   {
     "name": "Fillet Edge",
@@ -1502,11 +1502,11 @@
   },
   {
     "name": "Offset Curve Loose",
-    "translation": "线条偏移(简单)"
+    "translation": "松弛偏移曲线"
   },
   {
     "name": "Offset Curve",
-    "translation": "曲线偏移"
+    "translation": "偏移曲线"
   },
   {
     "name": "Project",
@@ -1514,83 +1514,83 @@
   },
   {
     "name": "Seam",
-    "translation": "接缝"
+    "translation": "调整接缝"
   },
   {
     "name": "Offset on Srf",
-    "translation": "面上偏移"
+    "translation": "曲面上偏移"
   },
   {
     "name": "Pull Curve",
-    "translation": "线拉至面"
+    "translation": "拉回曲线"
   },
   {
     "name": "Curve To Polyline",
-    "translation": "转换为聚合线"
+    "translation": "曲线转多段线"
   },
   {
     "name": "Polyline Collapse",
-    "translation": "简化聚合线"
+    "translation": "折叠短线段"
   },
   {
     "name": "Reduce",
-    "translation": "剔杂点"
+    "translation": "删减控制点"
   },
   {
     "name": "Smooth Polyline",
-    "translation": "平滑聚合线"
+    "translation": "平滑多段线"
   },
   {
     "name": "Fit Curve",
-    "translation": "曲线切合点"
+    "translation": "拟合曲线"
   },
   {
     "name": "Rebuild Curve",
-    "translation": "重建线条"
+    "translation": "重建曲线"
   },
   {
     "name": "Simplify Curve",
-    "translation": "简化线条"
+    "translation": "简化曲线"
   },
   {
     "name": "Box Corners",
-    "translation": "立方体角"
+    "translation": "包围盒角点"
   },
   {
     "name": "Deconstruct Box",
-    "translation": "拆解立方体"
+    "translation": "分解长方体"
   },
   {
     "name": "Box Properties",
-    "translation": "立方体属性"
+    "translation": "长方体属性"
   },
   {
     "name": "Evaluate Box",
-    "translation": "评立方体"
+    "translation": "长方体求值"
   },
   {
     "name": "Brep Edges",
-    "translation": "几何边"
+    "translation": "Brep 边缘"
   },
   {
     "name": "Brep Wireframe",
-    "translation": "几何边框"
+    "translation": "Brep 线框"
   },
   {
     "name": "Dimensions",
-    "translation": "UV尺寸"
+    "translation": "曲面尺寸"
   },
   {
     "name": "Surface Points",
-    "translation": "面控制点"
+    "translation": "曲面控制点"
   },
   {
     "name": "Deconstruct Brep",
-    "translation": "拆解几何"
+    "translation": "分解 Brep"
   },
   {
     "name": "Is Planar",
-    "translation": "是平面"
+    "translation": "平面判断"
   },
   {
     "name": "Area",
@@ -1602,31 +1602,31 @@
   },
   {
     "name": "Brep Closest Point",
-    "translation": "几何最近点"
+    "translation": "Brep 最近点"
   },
   {
     "name": "Surface Closest Point",
-    "translation": "面最近点"
+    "translation": "曲面最近点"
   },
   {
     "name": "Point In Brep",
-    "translation": "点在几何内"
+    "translation": "点在 Brep 内判断"
   },
   {
     "name": "Point In Trim",
-    "translation": "点在显示面内"
+    "translation": "点在修剪面内判断"
   },
   {
     "name": "Point In Breps",
-    "translation": "点在几何内"
+    "translation": "点在多 Brep 内判断"
   },
   {
     "name": "Shape In Brep",
-    "translation": "几何在几何内"
+    "translation": "形体在 Brep 内判断"
   },
   {
     "name": "Evaluate Surface",
-    "translation": "评估面"
+    "translation": "曲面求值"
   },
   {
     "name": "Principal Curvature",
@@ -1634,51 +1634,51 @@
   },
   {
     "name": "Surface Curvature",
-    "translation": "表面曲率"
+    "translation": "曲面曲率"
   },
   {
     "name": "4Point Surface",
-    "translation": "面4点"
+    "translation": "四点曲面"
   },
   {
     "name": "Surface From Points",
-    "translation": "点创面"
+    "translation": "点阵生成曲面"
   },
   {
     "name": "Boundary Surfaces",
-    "translation": "边界创平面"
+    "translation": "边界曲面"
   },
   {
     "name": "Edge Surface",
-    "translation": "边缘创面"
+    "translation": "边缘曲面"
   },
   {
     "name": "Loft",
-    "translation": "断面混成"
+    "translation": "放样"
   },
   {
     "name": "Network Surface",
-    "translation": "网络线创面"
+    "translation": "网线曲面"
   },
   {
     "name": "Sum Surface",
-    "translation": "简单扫掠"
+    "translation": "叠加曲面"
   },
   {
     "name": "Control Point Loft",
-    "translation": "控制点断面混成"
+    "translation": "控制点放样"
   },
   {
     "name": "Fit Loft",
-    "translation": "断面混成切合"
+    "translation": "拟合放样"
   },
   {
     "name": "Loft Options",
-    "translation": "断面混成选项"
+    "translation": "放样选项"
   },
   {
     "name": "Ruled Surface",
-    "translation": "直纹表面"
+    "translation": "直纹曲面"
   },
   {
     "name": "Extrude",
@@ -1690,7 +1690,7 @@
   },
   {
     "name": "Extrude Along",
-    "translation": "沿着挤出"
+    "translation": "沿曲线挤出"
   },
   {
     "name": "Extrude Point",
@@ -1698,11 +1698,11 @@
   },
   {
     "name": "Patch",
-    "translation": "补丁"
+    "translation": "嵌面"
   },
   {
     "name": "Fragment Patch",
-    "translation": "片段补丁"
+    "translation": "分片嵌面"
   },
   {
     "name": "Pipe",
@@ -1710,47 +1710,47 @@
   },
   {
     "name": "Sweep1",
-    "translation": "扫掠"
+    "translation": "单轨扫掠"
   },
   {
     "name": "Sweep2",
-    "translation": "扫掠2"
+    "translation": "双轨扫掠"
   },
   {
     "name": "Pipe Variable",
-    "translation": "变形圆管"
+    "translation": "变径圆管"
   },
   {
     "name": "Plane Surface",
-    "translation": "平面创面"
+    "translation": "平面曲面"
   },
   {
     "name": "Plane Through Shape",
-    "translation": "投影面积"
+    "translation": "过形体的平面"
   },
   {
     "name": "Bounding Box",
-    "translation": "边界立方体"
+    "translation": "包围盒"
   },
   {
     "name": "Box 2Pt",
-    "translation": "2点立方体"
+    "translation": "两点长方体"
   },
   {
     "name": "Box Rectangle",
-    "translation": "矩形立方体"
+    "translation": "矩形长方体"
   },
   {
     "name": "Center Box",
-    "translation": "中心立方体"
+    "translation": "中心长方体"
   },
   {
     "name": "Domain Box",
-    "translation": "区间立方体"
+    "translation": "区间长方体"
   },
   {
     "name": "Cone",
-    "translation": "锥体"
+    "translation": "圆锥"
   },
   {
     "name": "Cylinder",
@@ -1758,7 +1758,7 @@
   },
   {
     "name": "Quad Sphere",
-    "translation": "球体"
+    "translation": "四边面球体"
   },
   {
     "name": "Sphere",
@@ -1766,75 +1766,75 @@
   },
   {
     "name": "Sphere 4Pt",
-    "translation": "4点球体"
+    "translation": "四点球体"
   },
   {
     "name": "Sphere Fit",
-    "translation": "球体切合点"
+    "translation": "拟合球体"
   },
   {
     "name": "Divide Surface",
-    "translation": "面UV点"
+    "translation": "细分曲面取点"
   },
   {
     "name": "Surface Frames",
-    "translation": "面UV平面"
+    "translation": "曲面标架"
   },
   {
     "name": "Copy Trim",
-    "translation": "复制UV裁切"
+    "translation": "复制修剪"
   },
   {
     "name": "Retrim",
-    "translation": "重新裁切"
+    "translation": "重新修剪"
   },
   {
     "name": "Isotrim",
-    "translation": "区间子面"
+    "translation": "提取子曲面"
   },
   {
     "name": "Untrim",
-    "translation": "显示完整面"
+    "translation": "取消修剪"
   },
   {
     "name": "Brep Join",
-    "translation": "接合几何"
+    "translation": "组合 Brep"
   },
   {
     "name": "Cap Holes Ex",
-    "translation": "封口(进阶)"
+    "translation": "封闭孔洞（扩展）"
   },
   {
     "name": "Cap Holes",
-    "translation": "封口"
+    "translation": "封闭孔洞"
   },
   {
     "name": "Merge Faces",
-    "translation": "结合面"
+    "translation": "合并面"
   },
   {
     "name": "Flip",
-    "translation": "翻面"
+    "translation": "翻转曲面"
   },
   {
     "name": "Offset Surface Loose",
-    "translation": "偏移面(简单)"
+    "translation": "松弛偏移曲面"
   },
   {
     "name": "Offset Surface",
-    "translation": "偏移面"
+    "translation": "偏移曲面"
   },
   {
     "name": "Convex Edges",
-    "translation": "凹凸边"
+    "translation": "凸边检测"
   },
   {
     "name": "Deconstruct Face",
-    "translation": "拆解网格面"
+    "translation": "分解网格面"
   },
   {
     "name": "Deconstruct Mesh",
-    "translation": "拆解网格"
+    "translation": "分解网格"
   },
   {
     "name": "Face Normals",
@@ -1842,7 +1842,7 @@
   },
   {
     "name": "Mesh Edges",
-    "translation": "网格边"
+    "translation": "网格边缘"
   },
   {
     "name": "Face Boundaries",
@@ -1850,7 +1850,7 @@
   },
   {
     "name": "Mesh Inclusion",
-    "translation": "点在网格内"
+    "translation": "网格包含判断"
   },
   {
     "name": "Mesh Closest Point",
@@ -1858,31 +1858,31 @@
   },
   {
     "name": "Mesh Eval",
-    "translation": "评估网格"
+    "translation": "网格求值"
   },
   {
     "name": "Construct Mesh",
-    "translation": "创造网格"
+    "translation": "构造网格"
   },
   {
     "name": "Mesh Colours",
-    "translation": "网格颜色"
+    "translation": "网格着色"
   },
   {
     "name": "Mesh Quad",
-    "translation": "四边形网格"
+    "translation": "四边形网格面"
   },
   {
     "name": "Mesh Spray",
-    "translation": "网格喷漆"
+    "translation": "网格喷洒布点"
   },
   {
     "name": "Mesh Triangle",
-    "translation": "三角形网格"
+    "translation": "三角形网格面"
   },
   {
     "name": "Mesh Box",
-    "translation": "网格立方体"
+    "translation": "网格长方体"
   },
   {
     "name": "Mesh Plane",
@@ -1890,7 +1890,7 @@
   },
   {
     "name": "Mesh Sphere",
-    "translation": "网格球体"
+    "translation": "网格球"
   },
   {
     "name": "MeshSphere Ex",
@@ -1902,47 +1902,47 @@
   },
   {
     "name": "Delaunay Mesh",
-    "translation": "德劳内三角化"
+    "translation": "Delaunay 网格"
   },
   {
     "name": "Delaunay Edges",
-    "translation": "德劳内边缘"
+    "translation": "Delaunay 边"
   },
   {
     "name": "Facet Dome",
-    "translation": "刻面圆顶"
+    "translation": "刻面穹顶"
   },
   {
     "name": "Voronoi 3D",
-    "translation": "沃罗诺伊3D"
+    "translation": "三维 Voronoi"
   },
   {
     "name": "Voronoi Groups",
-    "translation": "自定沃罗诺伊"
+    "translation": "分组 Voronoi"
   },
   {
     "name": "Voronoi",
-    "translation": "沃罗诺伊图"
+    "translation": "Voronoi 图"
   },
   {
     "name": "Voronoi Cell",
-    "translation": "沃罗诺伊细胞"
+    "translation": "Voronoi 单元"
   },
   {
     "name": "OcTree",
-    "translation": "八元树"
+    "translation": "八叉树"
   },
   {
     "name": "Proximity 3D",
-    "translation": "相近3D"
+    "translation": "三维邻近点"
   },
   {
     "name": "Proximity 2D",
-    "translation": "相近2D"
+    "translation": "二维邻近点"
   },
   {
     "name": "QuadTree",
-    "translation": "四元树"
+    "translation": "四叉树"
   },
   {
     "name": "MetaBall",
@@ -1950,39 +1950,39 @@
   },
   {
     "name": "MetaBall(t) Custom",
-    "translation": "自定元球"
+    "translation": "自定义元球(t)"
   },
   {
     "name": "MetaBall(t)",
-    "translation": "参数元球"
+    "translation": "元球(t)"
   },
   {
     "name": "Mesh Brep",
-    "translation": "几何创网格"
+    "translation": "Brep 网格化"
   },
   {
     "name": "Settings (Custom)",
-    "translation": "网格自定设定"
+    "translation": "网格设置（自定义）"
   },
   {
     "name": "Settings (Speed)",
-    "translation": "网格快速设定"
+    "translation": "网格设置（速度）"
   },
   {
     "name": "Settings (Quality)",
-    "translation": "网格优质设定"
+    "translation": "网格设置（质量）"
   },
   {
     "name": "Mesh Surface",
-    "translation": "面创网格"
+    "translation": "曲面转网格"
   },
   {
     "name": "Simple Mesh",
-    "translation": "简单网格"
+    "translation": "简易网格"
   },
   {
     "name": "Blur Mesh",
-    "translation": "网格混色"
+    "translation": "网格颜色模糊"
   },
   {
     "name": "Cull Vertices",
@@ -1994,7 +1994,7 @@
   },
   {
     "name": "Mesh Join",
-    "translation": "网格接合"
+    "translation": "合并网格"
   },
   {
     "name": "Mesh Split Plane",
@@ -2010,7 +2010,7 @@
   },
   {
     "name": "Disjoint Mesh",
-    "translation": "不相交的网格"
+    "translation": "分离网格"
   },
   {
     "name": "Mesh Shadow",
@@ -2026,19 +2026,19 @@
   },
   {
     "name": "Quadrangulate",
-    "translation": "简化为四边形网格"
+    "translation": "转为四边面"
   },
   {
     "name": "Triangulate",
-    "translation": "简化为三角形网格"
+    "translation": "三角化"
   },
   {
     "name": "Unify Mesh",
-    "translation": "统一法线"
+    "translation": "统一网格法线"
   },
   {
     "name": "Weld Mesh",
-    "translation": "简化网格"
+    "translation": "焊接网格"
   },
   {
     "name": "Flip Mesh",
@@ -2046,67 +2046,67 @@
   },
   {
     "name": "Unweld Mesh",
-    "translation": "网格摺痕"
+    "translation": "分离网格焊接"
   },
   {
     "name": "Brep | Line",
-    "translation": "几何 | 线"
+    "translation": "Brep 与直线求交"
   },
   {
     "name": "Line | Line",
-    "translation": "线 | 线"
+    "translation": "直线与直线求交"
   },
   {
     "name": "Surface | Line",
-    "translation": "面 | 线"
+    "translation": "曲面与直线求交"
   },
   {
     "name": "Curve | Line",
-    "translation": "曲线 | 线"
+    "translation": "曲线与直线求交"
   },
   {
     "name": "Mesh | Ray",
-    "translation": "网眼 | 射线"
+    "translation": "网格与射线求交"
   },
   {
     "name": "Brep | Plane",
-    "translation": "几何 | 平面"
+    "translation": "Brep 与平面求交"
   },
   {
     "name": "Line | Plane",
-    "translation": "线 | 平面"
+    "translation": "直线与平面求交"
   },
   {
     "name": "Plane | Plane",
-    "translation": "平面| 平面"
+    "translation": "两平面求交"
   },
   {
     "name": "Plane Region",
-    "translation": "平面交集区"
+    "translation": "平面区域求交"
   },
   {
     "name": "Curve | Plane",
-    "translation": "曲线 | 平面"
+    "translation": "曲线与平面求交"
   },
   {
     "name": "Mesh | Plane",
-    "translation": "网格 | 平面"
+    "translation": "网格与平面求交"
   },
   {
     "name": "Plane | Plane | Plane",
-    "translation": " 平面 | 平面 | 平面"
+    "translation": "三平面求交"
   },
   {
     "name": "IsoVist",
-    "translation": "视域"
+    "translation": "等视域分析"
   },
   {
     "name": "IsoVist Ray",
-    "translation": "视域射线"
+    "translation": "等视域射线"
   },
   {
     "name": "Curve | Curve",
-    "translation": "曲线 | 曲线"
+    "translation": "曲线与曲线求交"
   },
   {
     "name": "Curve | Self",
@@ -2114,31 +2114,31 @@
   },
   {
     "name": "Multiple Curves",
-    "translation": "多线交集"
+    "translation": "多曲线求交"
   },
   {
     "name": "Brep | Brep",
-    "translation": "几何 | 几何"
+    "translation": "Brep 与 Brep 求交"
   },
   {
     "name": "Brep | Curve",
-    "translation": "几何 | 曲线"
+    "translation": "Brep 与曲线求交"
   },
   {
     "name": "Surface | Curve",
-    "translation": "面 | 曲线"
+    "translation": "曲面与曲线求交"
   },
   {
     "name": "Surface Split",
-    "translation": "面切割"
+    "translation": "分割曲面"
   },
   {
     "name": "Mesh | Curve",
-    "translation": "网格 | 曲线"
+    "translation": "网格与曲线求交"
   },
   {
     "name": "Mesh | Mesh",
-    "translation": "网格 | 网格 "
+    "translation": "网格与网格求交"
   },
   {
     "name": "Collision Many|Many",
@@ -2150,55 +2150,55 @@
   },
   {
     "name": "Split with Brep",
-    "translation": "几何切线"
+    "translation": "用 Brep 分割曲线"
   },
   {
     "name": "Split with Breps",
-    "translation": "几何切线段"
+    "translation": "用多个 Brep 分割曲线"
   },
   {
     "name": "Trim with Brep",
-    "translation": "几何删线"
+    "translation": "用 Brep 修剪曲线"
   },
   {
     "name": "Trim with Breps",
-    "translation": "几何删线段"
+    "translation": "用多个 Brep 修剪曲线"
   },
   {
     "name": "Trim with Region",
-    "translation": "区域删线"
+    "translation": "用区域修剪曲线"
   },
   {
     "name": "Trim with Regions",
-    "translation": "区域删线段"
+    "translation": "用多个区域修剪曲线"
   },
   {
     "name": "Boundary Volume",
-    "translation": "边界多面体"
+    "translation": "边界体积"
   },
   {
     "name": "Solid Intersection",
-    "translation": "布林交集"
+    "translation": "实体交集"
   },
   {
     "name": "Split Brep",
-    "translation": "布林分割"
+    "translation": "分割 Brep"
   },
   {
     "name": "Trim Solid",
-    "translation": "布林修剪"
+    "translation": "修剪实体"
   },
   {
     "name": "Solid Difference",
-    "translation": "布林差集"
+    "translation": "实体差集"
   },
   {
     "name": "Solid Union",
-    "translation": "布林联集"
+    "translation": "实体并集"
   },
   {
     "name": "Split Brep Multiple",
-    "translation": "布林分割多"
+    "translation": "多对象分割 Brep"
   },
   {
     "name": "Region Difference",
@@ -2206,7 +2206,7 @@
   },
   {
     "name": "Region Union",
-    "translation": "区域联集"
+    "translation": "区域并集"
   },
   {
     "name": "Region Intersection",
@@ -2218,55 +2218,55 @@
   },
   {
     "name": "Mesh Difference",
-    "translation": "网格布林差集"
+    "translation": "网格布尔差集"
   },
   {
     "name": "Mesh Split",
-    "translation": "网格布林分割"
+    "translation": "网格布尔分割"
   },
   {
     "name": "Mesh Intersection",
-    "translation": "网格布林交集"
+    "translation": "网格布尔交集"
   },
   {
     "name": "Mesh Union",
-    "translation": "网格布林联集"
+    "translation": "网格布尔并集"
   },
   {
     "name": "Box Slits",
-    "translation": "榫接"
+    "translation": "插槽开缝"
   },
   {
     "name": "Camera Obscura",
-    "translation": "暗箱"
+    "translation": "暗箱成像"
   },
   {
     "name": "Scale",
-    "translation": "等比例缩放"
+    "translation": "缩放"
   },
   {
     "name": "Scale NU",
-    "translation": "不等比例缩放"
+    "translation": "非等比缩放"
   },
   {
     "name": "Shear",
-    "translation": "剪力"
+    "translation": "错切"
   },
   {
     "name": "Shear Angle",
-    "translation": "剪切角"
+    "translation": "按角度错切"
   },
   {
     "name": "Box Mapping",
-    "translation": "立方体映射"
+    "translation": "长方体映射"
   },
   {
     "name": "Orient Direction",
-    "translation": "定位方向"
+    "translation": "按方向定位"
   },
   {
     "name": "Project Along",
-    "translation": "投影方向"
+    "translation": "沿方向投影"
   },
   {
     "name": "Rectangle Mapping",
@@ -2278,19 +2278,19 @@
   },
   {
     "name": "Rectangular Array",
-    "translation": "长方形阵列"
+    "translation": "矩形阵列"
   },
   {
     "name": "Box Array",
-    "translation": "立方体阵列"
+    "translation": "长方体阵列"
   },
   {
     "name": "Curve Array",
-    "translation": "曲线阵列"
+    "translation": "沿曲线阵列"
   },
   {
     "name": "Linear Array",
-    "translation": "阵列"
+    "translation": "线性阵列"
   },
   {
     "name": "Polar Array",
@@ -2306,7 +2306,7 @@
   },
   {
     "name": "Mirror",
-    "translation": "镜射"
+    "translation": "镜像"
   },
   {
     "name": "Move",
@@ -2314,7 +2314,7 @@
   },
   {
     "name": "Move Away From",
-    "translation": "从...移开"
+    "translation": "远离移动"
   },
   {
     "name": "Move To Plane",
@@ -2330,23 +2330,23 @@
   },
   {
     "name": "Rotate 3D",
-    "translation": "3D旋转"
+    "translation": "三维旋转"
   },
   {
     "name": "Rotate Axis",
-    "translation": "定轴旋转"
+    "translation": "绕轴旋转"
   },
   {
     "name": "Rotate Direction",
-    "translation": "旋转至"
+    "translation": "按方向旋转"
   },
   {
     "name": "Surface Box",
-    "translation": "面上立方体"
+    "translation": "曲面盒"
   },
   {
     "name": "Box Morph",
-    "translation": "立方体变形"
+    "translation": "长方体变形"
   },
   {
     "name": "Bend Deform",
@@ -2354,11 +2354,11 @@
   },
   {
     "name": "Mirror Surface",
-    "translation": "面镜射"
+    "translation": "沿曲面镜像"
   },
   {
     "name": "Sporph",
-    "translation": "变形至"
+    "translation": "曲面间变形"
   },
   {
     "name": "Twist",
@@ -2366,91 +2366,91 @@
   },
   {
     "name": "Flow",
-    "translation": "沿着"
+    "translation": "沿曲线流动"
   },
   {
     "name": "Mirror Curve",
-    "translation": "线镜射"
+    "translation": "沿曲线镜像"
   },
   {
     "name": "Splop",
-    "translation": "包"
+    "translation": "沿面缠绕变形"
   },
   {
     "name": "Stretch",
-    "translation": "伸展"
+    "translation": "拉伸"
   },
   {
     "name": "Taper",
-    "translation": "渐缩"
+    "translation": "锥化"
   },
   {
     "name": "Map to Surface",
-    "translation": "贴至"
+    "translation": "映射至曲面"
   },
   {
     "name": "Point Deform",
-    "translation": "控制点变形"
+    "translation": "点变形"
   },
   {
     "name": "Transform Matrix",
-    "translation": "移动矩阵"
+    "translation": "矩阵变换"
   },
   {
     "name": "Ungroup",
-    "translation": "分解群组"
+    "translation": "解组"
   },
   {
     "name": "Merge Group",
-    "translation": "合并群组"
+    "translation": "合并组"
   },
   {
     "name": "Split Group",
-    "translation": "拆分群组"
+    "translation": "拆分组"
   },
   {
     "name": "Colour CMYK",
-    "translation": "颜色CMYK"
+    "translation": "CMYK 颜色"
   },
   {
     "name": "Colour HSL",
-    "translation": "颜色HSL"
+    "translation": "HSL 颜色"
   },
   {
     "name": "Colour HSV",
-    "translation": "颜色HSV"
+    "translation": "HSV 颜色"
   },
   {
     "name": "Colour L*ab",
-    "translation": "颜色L*ab"
+    "translation": "L*ab 颜色"
   },
   {
     "name": "Colour LCH",
-    "translation": "颜色LCH"
+    "translation": "LCH 颜色"
   },
   {
     "name": "Colour RGB",
-    "translation": "颜色RGB"
+    "translation": "RGB 颜色"
   },
   {
     "name": "Colour RGB (f)",
-    "translation": "颜色RGB(f)"
+    "translation": "RGB 颜色（小数）"
   },
   {
     "name": "Colour XYZ",
-    "translation": "颜色XYZ"
+    "translation": "XYZ 颜色"
   },
   {
     "name": "Split AHSL",
-    "translation": "拆分AHSL"
+    "translation": "拆分 AHSL"
   },
   {
     "name": "Split AHSV",
-    "translation": "拆分AHSV"
+    "translation": "拆分 AHSV"
   },
   {
     "name": "Split ARGB",
-    "translation": "拆分ARGB"
+    "translation": "拆分 ARGB"
   },
   {
     "name": "Text Tag",
@@ -2458,27 +2458,27 @@
   },
   {
     "name": "Text Tag 3D",
-    "translation": "3D文字标签"
+    "translation": "三维文字标签"
   },
   {
     "name": "Make2D",
-    "translation": "投影图"
+    "translation": "二维投影图"
   },
   {
     "name": "Make2D Parallel View",
-    "translation": "平行投影图"
+    "translation": "平行视图二维投影"
   },
   {
     "name": "Make2D Perspective View",
-    "translation": "透视投影图"
+    "translation": "透视视图二维投影"
   },
   {
     "name": "Make2D Rhino View",
-    "translation": "Rhino投影图"
+    "translation": "Rhino 视图二维投影"
   },
   {
     "name": "Bar Graph",
-    "translation": "条状图"
+    "translation": "条形图"
   },
   {
     "name": "Legend",
@@ -2486,7 +2486,7 @@
   },
   {
     "name": "Pie Chart",
-    "translation": "饼形图"
+    "translation": "饼图"
   },
   {
     "name": "Quick Graph",
@@ -2498,15 +2498,15 @@
   },
   {
     "name": "Value Tracker",
-    "translation": "数值追踪"
+    "translation": "数值追踪器"
   },
   {
     "name": "Create Material",
-    "translation": "自定材料"
+    "translation": "创建材质"
   },
   {
     "name": "Custom Preview",
-    "translation": "上色显示"
+    "translation": "自定义预览"
   },
   {
     "name": "Cloud Display",
@@ -2514,15 +2514,15 @@
   },
   {
     "name": "Dot Display",
-    "translation": "点显示"
+    "translation": "圆点显示"
   },
   {
     "name": "Symbol (Advanced)",
-    "translation": "符号(进阶)"
+    "translation": "符号（高级）"
   },
   {
     "name": "Symbol (Simple)",
-    "translation": "符号(简单)"
+    "translation": "符号（简单）"
   },
   {
     "name": "Symbol Display",
@@ -2530,11 +2530,11 @@
   },
   {
     "name": "Point List",
-    "translation": "点列表"
+    "translation": "点编号列表"
   },
   {
     "name": "Point Order",
-    "translation": "点路径"
+    "translation": "点顺序"
   },
   {
     "name": "Vector Display",
@@ -2542,7 +2542,7 @@
   },
   {
     "name": "Vector Display Ex",
-    "translation": "向量显示(进阶)"
+    "translation": "向量显示（扩展）"
   },
   {
     "name": "*Translator*",
@@ -2636,7 +2636,7 @@
   {
     "name": "Brep",
     "category": "Params",
-    "translation": "边界表示体"
+    "translation": "Brep"
   },
   {
     "name": "Colour",
@@ -2666,7 +2666,7 @@
   {
     "name": "Field",
     "category": "Params",
-    "translation": "向量场"
+    "translation": "场"
   },
   {
     "name": "File Path",
@@ -2686,7 +2686,7 @@
   {
     "name": "Guid",
     "category": "Params",
-    "translation": "全局唯一标识符"
+    "translation": "GUID"
   },
   {
     "name": "Integer",
@@ -2771,7 +2771,7 @@
   {
     "name": "SubD",
     "category": "Params",
-    "translation": "细分曲面"
+    "translation": "SubD"
   },
   {
     "name": "Surface",
@@ -3137,5 +3137,5380 @@
     "name": "Object Render",
     "category": "Params",
     "translation": "对象渲染属性"
+  },
+  {
+    "name": "Addition",
+    "category": "Complex",
+    "translation": "加法"
+  },
+  {
+    "name": "Division",
+    "category": "Complex",
+    "translation": "除法"
+  },
+  {
+    "name": "Multiplication",
+    "category": "Complex",
+    "translation": "乘法"
+  },
+  {
+    "name": "Subtraction",
+    "category": "Complex",
+    "translation": "减法"
+  },
+  {
+    "name": "Exponential",
+    "category": "Complex",
+    "translation": "指数"
+  },
+  {
+    "name": "Logarithm",
+    "category": "Complex",
+    "translation": "对数"
+  },
+  {
+    "name": "Power",
+    "category": "Complex",
+    "translation": "乘方"
+  },
+  {
+    "name": "Square",
+    "category": "Complex",
+    "translation": "平方"
+  },
+  {
+    "name": "Square Root",
+    "category": "Complex",
+    "translation": "平方根"
+  },
+  {
+    "name": "ArcCosine",
+    "category": "Complex",
+    "translation": "反余弦"
+  },
+  {
+    "name": "ArcSine",
+    "category": "Complex",
+    "translation": "反正弦"
+  },
+  {
+    "name": "ArcTangent",
+    "category": "Complex",
+    "translation": "反正切"
+  },
+  {
+    "name": "CoTangent",
+    "category": "Complex",
+    "translation": "余切"
+  },
+  {
+    "name": "Cosecant",
+    "category": "Complex",
+    "translation": "余割"
+  },
+  {
+    "name": "Cosine",
+    "category": "Complex",
+    "translation": "余弦"
+  },
+  {
+    "name": "Secant",
+    "category": "Complex",
+    "translation": "正割"
+  },
+  {
+    "name": "Sine",
+    "category": "Complex",
+    "translation": "正弦"
+  },
+  {
+    "name": "Tangent",
+    "category": "Complex",
+    "translation": "正切"
+  },
+  {
+    "name": "Center",
+    "category": "Curve",
+    "translation": "中心"
+  },
+  {
+    "name": "Closed",
+    "category": "Curve",
+    "translation": "闭合判断"
+  },
+  {
+    "name": "Closed [OBSOLETE]",
+    "category": "Curve",
+    "translation": "闭合判断（已弃用）"
+  },
+  {
+    "name": "Containment",
+    "category": "Curve",
+    "translation": "点包含判断"
+  },
+  {
+    "name": "Control Points",
+    "category": "Curve",
+    "translation": "控制点"
+  },
+  {
+    "name": "Control Polygon",
+    "category": "Curve",
+    "translation": "控制多边形"
+  },
+  {
+    "name": "Curvature",
+    "category": "Curve",
+    "translation": "曲率"
+  },
+  {
+    "name": "Curvature Graph",
+    "category": "Curve",
+    "translation": "曲率梳"
+  },
+  {
+    "name": "Curve Closest Point",
+    "category": "Curve",
+    "translation": "曲线最近点"
+  },
+  {
+    "name": "Curve Depth",
+    "category": "Curve",
+    "translation": "曲线深度"
+  },
+  {
+    "name": "Curve Domain",
+    "category": "Curve",
+    "translation": "曲线区间"
+  },
+  {
+    "name": "Curve Frame",
+    "category": "Curve",
+    "translation": "曲线标架"
+  },
+  {
+    "name": "Curve Middle",
+    "category": "Curve",
+    "translation": "曲线中点"
+  },
+  {
+    "name": "Curve Nearest Object",
+    "category": "Curve",
+    "translation": "曲线最近对象"
+  },
+  {
+    "name": "Curve Proximity",
+    "category": "Curve",
+    "translation": "曲线邻近点"
+  },
+  {
+    "name": "Curve Side",
+    "category": "Curve",
+    "translation": "点在曲线哪侧"
+  },
+  {
+    "name": "Deconstruct Arc",
+    "category": "Curve",
+    "translation": "分解圆弧"
+  },
+  {
+    "name": "Deconstruct Rectangle",
+    "category": "Curve",
+    "translation": "分解矩形"
+  },
+  {
+    "name": "Derivatives",
+    "category": "Curve",
+    "translation": "导数"
+  },
+  {
+    "name": "Discontinuity",
+    "category": "Curve",
+    "translation": "不连续点"
+  },
+  {
+    "name": "End Points",
+    "category": "Curve",
+    "translation": "端点"
+  },
+  {
+    "name": "Evaluate Curve",
+    "category": "Curve",
+    "translation": "曲线求值"
+  },
+  {
+    "name": "Evaluate Length",
+    "category": "Curve",
+    "translation": "按长度求值"
+  },
+  {
+    "name": "Extremes",
+    "category": "Curve",
+    "translation": "曲线极值点"
+  },
+  {
+    "name": "Horizontal Frame",
+    "category": "Curve",
+    "translation": "水平标架"
+  },
+  {
+    "name": "Length",
+    "category": "Curve",
+    "translation": "长度"
+  },
+  {
+    "name": "Length Domain",
+    "category": "Curve",
+    "translation": "区间长度"
+  },
+  {
+    "name": "Length Parameter",
+    "category": "Curve",
+    "translation": "长度参数"
+  },
+  {
+    "name": "Perp Frame",
+    "category": "Curve",
+    "translation": "垂直标架"
+  },
+  {
+    "name": "Planar",
+    "category": "Curve",
+    "translation": "平面曲线判断"
+  },
+  {
+    "name": "Point In Curve",
+    "category": "Curve",
+    "translation": "点与曲线包含关系"
+  },
+  {
+    "name": "Point On Curve",
+    "category": "Curve",
+    "translation": "曲线上的点"
+  },
+  {
+    "name": "Point in Curves",
+    "category": "Curve",
+    "translation": "点与多曲线包含关系"
+  },
+  {
+    "name": "Polygon Center",
+    "category": "Curve",
+    "translation": "多边形中心"
+  },
+  {
+    "name": "Segment Lengths",
+    "category": "Curve",
+    "translation": "线段长度"
+  },
+  {
+    "name": "Torsion",
+    "category": "Curve",
+    "translation": "挠率"
+  },
+  {
+    "name": "Contour (ex)",
+    "category": "Curve",
+    "translation": "等高线（扩展）"
+  },
+  {
+    "name": "Curve Contour",
+    "category": "Curve",
+    "translation": "曲线等分线"
+  },
+  {
+    "name": "Curve Frames",
+    "category": "Curve",
+    "translation": "曲线标架组"
+  },
+  {
+    "name": "Dash Pattern",
+    "category": "Curve",
+    "translation": "虚线样式"
+  },
+  {
+    "name": "Divide By Deviation",
+    "category": "Curve",
+    "translation": "按偏差分割"
+  },
+  {
+    "name": "Divide Curve",
+    "category": "Curve",
+    "translation": "按段数分割曲线"
+  },
+  {
+    "name": "Divide Distance",
+    "category": "Curve",
+    "translation": "按弦长分割"
+  },
+  {
+    "name": "Divide Length",
+    "category": "Curve",
+    "translation": "按长度分割"
+  },
+  {
+    "name": "Horizontal Frames",
+    "category": "Curve",
+    "translation": "水平标架组"
+  },
+  {
+    "name": "Perp Frames",
+    "category": "Curve",
+    "translation": "垂直标架组"
+  },
+  {
+    "name": "Shatter",
+    "category": "Curve",
+    "translation": "打断"
+  },
+  {
+    "name": "Arc",
+    "category": "Curve",
+    "translation": "圆弧"
+  },
+  {
+    "name": "Arc 3Pt",
+    "category": "Curve",
+    "translation": "三点圆弧"
+  },
+  {
+    "name": "Arc 3Pt [OBSOLETE]",
+    "category": "Curve",
+    "translation": "三点圆弧（已弃用）"
+  },
+  {
+    "name": "Arc SED",
+    "category": "Curve",
+    "translation": "起点终点方向圆弧"
+  },
+  {
+    "name": "Arc SED [OBSOLETE]",
+    "category": "Curve",
+    "translation": "起点终点方向圆弧（已弃用）"
+  },
+  {
+    "name": "Arc [OBSOLETE]",
+    "category": "Curve",
+    "translation": "圆弧（已弃用）"
+  },
+  {
+    "name": "BiArc",
+    "category": "Curve",
+    "translation": "双圆弧"
+  },
+  {
+    "name": "Circle",
+    "category": "Curve",
+    "translation": "圆"
+  },
+  {
+    "name": "Circle 3Pt",
+    "category": "Curve",
+    "translation": "三点圆"
+  },
+  {
+    "name": "Circle CNR",
+    "category": "Curve",
+    "translation": "中心法向半径圆"
+  },
+  {
+    "name": "Circle Fit",
+    "category": "Curve",
+    "translation": "拟合圆"
+  },
+  {
+    "name": "Circle TanTan",
+    "category": "Curve",
+    "translation": "两切圆"
+  },
+  {
+    "name": "Circle TanTanTan",
+    "category": "Curve",
+    "translation": "三切圆"
+  },
+  {
+    "name": "Ellipse",
+    "category": "Curve",
+    "translation": "椭圆"
+  },
+  {
+    "name": "Fit Line",
+    "category": "Curve",
+    "translation": "拟合直线"
+  },
+  {
+    "name": "InCircle",
+    "category": "Curve",
+    "translation": "内切圆"
+  },
+  {
+    "name": "InEllipse",
+    "category": "Curve",
+    "translation": "内切椭圆"
+  },
+  {
+    "name": "Line",
+    "category": "Curve",
+    "translation": "直线"
+  },
+  {
+    "name": "Line 2Plane",
+    "category": "Curve",
+    "translation": "两平面交线段"
+  },
+  {
+    "name": "Line 4Pt",
+    "category": "Curve",
+    "translation": "四点直线"
+  },
+  {
+    "name": "Line SDL",
+    "category": "Curve",
+    "translation": "起点方向长度直线"
+  },
+  {
+    "name": "Modified Arc",
+    "category": "Curve",
+    "translation": "修改圆弧"
+  },
+  {
+    "name": "Polygon",
+    "category": "Curve",
+    "translation": "多边形"
+  },
+  {
+    "name": "Polygon Edge",
+    "category": "Curve",
+    "translation": "按边画多边形"
+  },
+  {
+    "name": "Rectangle",
+    "category": "Curve",
+    "translation": "矩形"
+  },
+  {
+    "name": "Rectangle 2Pt",
+    "category": "Curve",
+    "translation": "两点矩形"
+  },
+  {
+    "name": "Rectangle 3Pt",
+    "category": "Curve",
+    "translation": "三点矩形"
+  },
+  {
+    "name": "Tangent Arcs",
+    "category": "Curve",
+    "translation": "相切圆弧"
+  },
+  {
+    "name": "Tangent Lines",
+    "category": "Curve",
+    "translation": "点到圆切线"
+  },
+  {
+    "name": "Tangent Lines (Ex)",
+    "category": "Curve",
+    "translation": "外公切线"
+  },
+  {
+    "name": "Tangent Lines (In)",
+    "category": "Curve",
+    "translation": "内公切线"
+  },
+  {
+    "name": "TwoByFourJam",
+    "category": "Curve",
+    "translation": "二乘四木料"
+  },
+  {
+    "name": "Bezier Span",
+    "category": "Curve",
+    "translation": "贝塞尔曲线段"
+  },
+  {
+    "name": "Blend Curve",
+    "category": "Curve",
+    "translation": "混接曲线"
+  },
+  {
+    "name": "Blend Curve Pt",
+    "category": "Curve",
+    "translation": "过点混接曲线"
+  },
+  {
+    "name": "Catenary",
+    "category": "Curve",
+    "translation": "悬链线"
+  },
+  {
+    "name": "Catenary Ex",
+    "category": "Curve",
+    "translation": "悬链线（扩展）"
+  },
+  {
+    "name": "Circle Fit [OBSOLETE]",
+    "category": "Curve",
+    "translation": "拟合圆（已弃用）"
+  },
+  {
+    "name": "Connect Curves",
+    "category": "Curve",
+    "translation": "连接曲线"
+  },
+  {
+    "name": "Curve On Surface",
+    "category": "Curve",
+    "translation": "曲面上的曲线"
+  },
+  {
+    "name": "Geodesic",
+    "category": "Curve",
+    "translation": "测地线"
+  },
+  {
+    "name": "Interpolate",
+    "category": "Curve",
+    "translation": "内插点曲线"
+  },
+  {
+    "name": "Interpolate (t)",
+    "category": "Curve",
+    "translation": "带切向内插曲线"
+  },
+  {
+    "name": "Iso Curve",
+    "category": "Curve",
+    "translation": "结构线"
+  },
+  {
+    "name": "Kinky Curve",
+    "category": "Curve",
+    "translation": "折角曲线"
+  },
+  {
+    "name": "Knot Vector",
+    "category": "Curve",
+    "translation": "节点向量"
+  },
+  {
+    "name": "Match Curve",
+    "category": "Curve",
+    "translation": "匹配曲线"
+  },
+  {
+    "name": "Nurbs Curve",
+    "category": "Curve",
+    "translation": "NURBS 曲线"
+  },
+  {
+    "name": "Nurbs Curve PWK",
+    "category": "Curve",
+    "translation": "带权重节点的 NURBS 曲线"
+  },
+  {
+    "name": "Poly Arc",
+    "category": "Curve",
+    "translation": "复合圆弧"
+  },
+  {
+    "name": "PolyArc",
+    "category": "Curve",
+    "translation": "复合圆弧"
+  },
+  {
+    "name": "PolyLine",
+    "category": "Curve",
+    "translation": "多段线"
+  },
+  {
+    "name": "Sub Curve",
+    "category": "Curve",
+    "translation": "子曲线"
+  },
+  {
+    "name": "Swing Arc",
+    "category": "Curve",
+    "translation": "摆动圆弧"
+  },
+  {
+    "name": "Tangent Curve",
+    "category": "Curve",
+    "translation": "切向曲线"
+  },
+  {
+    "name": "Tween Curve",
+    "category": "Curve",
+    "translation": "中间曲线"
+  },
+  {
+    "name": "Curve To Polyline",
+    "category": "Curve",
+    "translation": "曲线转多段线"
+  },
+  {
+    "name": "Divide curve [OBSOLETE]",
+    "category": "Curve",
+    "translation": "分割曲线（已弃用）"
+  },
+  {
+    "name": "Explode",
+    "category": "Curve",
+    "translation": "分解曲线"
+  },
+  {
+    "name": "Extend Curve",
+    "category": "Curve",
+    "translation": "延伸曲线"
+  },
+  {
+    "name": "Fillet",
+    "category": "Curve",
+    "translation": "圆角"
+  },
+  {
+    "name": "Fillet Distance",
+    "category": "Curve",
+    "translation": "按距离圆角"
+  },
+  {
+    "name": "Fit Curve",
+    "category": "Curve",
+    "translation": "拟合曲线"
+  },
+  {
+    "name": "Flip Curve",
+    "category": "Curve",
+    "translation": "反转曲线方向"
+  },
+  {
+    "name": "Join Curves",
+    "category": "Curve",
+    "translation": "合并曲线"
+  },
+  {
+    "name": "Offset Curve",
+    "category": "Curve",
+    "translation": "偏移曲线"
+  },
+  {
+    "name": "Offset Curve Loose",
+    "category": "Curve",
+    "translation": "松弛偏移曲线"
+  },
+  {
+    "name": "Offset Loose 3D",
+    "category": "Curve",
+    "translation": "松弛三维偏移"
+  },
+  {
+    "name": "Offset Polyline",
+    "category": "Curve",
+    "translation": "偏移多段线"
+  },
+  {
+    "name": "Offset on Srf",
+    "category": "Curve",
+    "translation": "曲面上偏移"
+  },
+  {
+    "name": "Perp Frames [OBSOLETE]",
+    "category": "Curve",
+    "translation": "垂直标架组（已弃用）"
+  },
+  {
+    "name": "Polyline Collapse",
+    "category": "Curve",
+    "translation": "折叠短线段"
+  },
+  {
+    "name": "Project Curve",
+    "category": "Curve",
+    "translation": "投影曲线"
+  },
+  {
+    "name": "Pull Curve",
+    "category": "Curve",
+    "translation": "拉回曲线"
+  },
+  {
+    "name": "Rebuild Curve",
+    "category": "Curve",
+    "translation": "重建曲线"
+  },
+  {
+    "name": "Reduce",
+    "category": "Curve",
+    "translation": "删减控制点"
+  },
+  {
+    "name": "Seam",
+    "category": "Curve",
+    "translation": "调整接缝"
+  },
+  {
+    "name": "Simplify Curve",
+    "category": "Curve",
+    "translation": "简化曲线"
+  },
+  {
+    "name": "Smooth Polyline",
+    "category": "Curve",
+    "translation": "平滑多段线"
+  },
+  {
+    "name": "Addition",
+    "category": "Display",
+    "translation": "颜色相加"
+  },
+  {
+    "name": "Colour CMYK",
+    "category": "Display",
+    "translation": "CMYK 颜色"
+  },
+  {
+    "name": "Colour HSL",
+    "category": "Display",
+    "translation": "HSL 颜色"
+  },
+  {
+    "name": "Colour HSV",
+    "category": "Display",
+    "translation": "HSV 颜色"
+  },
+  {
+    "name": "Colour L*ab",
+    "category": "Display",
+    "translation": "L*ab 颜色"
+  },
+  {
+    "name": "Colour LCH",
+    "category": "Display",
+    "translation": "LCH 颜色"
+  },
+  {
+    "name": "Colour RGB",
+    "category": "Display",
+    "translation": "RGB 颜色"
+  },
+  {
+    "name": "Colour RGB (f)",
+    "category": "Display",
+    "translation": "RGB 颜色（小数）"
+  },
+  {
+    "name": "Colour XYZ",
+    "category": "Display",
+    "translation": "XYZ 颜色"
+  },
+  {
+    "name": "Split AHSL",
+    "category": "Display",
+    "translation": "拆分 AHSL"
+  },
+  {
+    "name": "Split AHSV",
+    "category": "Display",
+    "translation": "拆分 AHSV"
+  },
+  {
+    "name": "Split ARGB",
+    "category": "Display",
+    "translation": "拆分 ARGB"
+  },
+  {
+    "name": "Aligned Dimension",
+    "category": "Display",
+    "translation": "对齐标注"
+  },
+  {
+    "name": "Angular Dimension",
+    "category": "Display",
+    "translation": "角度标注"
+  },
+  {
+    "name": "Angular Dimensions (Mesh)",
+    "category": "Display",
+    "translation": "角度标注（网格）"
+  },
+  {
+    "name": "Arc Dimension",
+    "category": "Display",
+    "translation": "弧长标注"
+  },
+  {
+    "name": "Circular Dimension",
+    "category": "Display",
+    "translation": "圆形标注"
+  },
+  {
+    "name": "Gradient Hatch",
+    "category": "Display",
+    "translation": "渐变填充"
+  },
+  {
+    "name": "Line Dimension",
+    "category": "Display",
+    "translation": "直线标注"
+  },
+  {
+    "name": "Linear Dimension",
+    "category": "Display",
+    "translation": "线性标注"
+  },
+  {
+    "name": "Make2D",
+    "category": "Display",
+    "translation": "二维投影图"
+  },
+  {
+    "name": "Make2D Parallel View",
+    "category": "Display",
+    "translation": "平行视图二维投影"
+  },
+  {
+    "name": "Make2D Perspective View",
+    "category": "Display",
+    "translation": "透视视图二维投影"
+  },
+  {
+    "name": "Make2D Rhino View",
+    "category": "Display",
+    "translation": "Rhino 视图二维投影"
+  },
+  {
+    "name": "Marker Dimension",
+    "category": "Display",
+    "translation": "标记标注"
+  },
+  {
+    "name": "Pattern Hatch",
+    "category": "Display",
+    "translation": "图案填充"
+  },
+  {
+    "name": "Serial Dimension",
+    "category": "Display",
+    "translation": "连续标注"
+  },
+  {
+    "name": "Text Tag",
+    "category": "Display",
+    "translation": "文字标签"
+  },
+  {
+    "name": "Text Tag 3D",
+    "category": "Display",
+    "translation": "三维文字标签"
+  },
+  {
+    "name": "Bar Graph",
+    "category": "Display",
+    "translation": "条形图"
+  },
+  {
+    "name": "Image Gallery",
+    "category": "Display",
+    "translation": "图片库"
+  },
+  {
+    "name": "Legend",
+    "category": "Display",
+    "translation": "图例"
+  },
+  {
+    "name": "Pie Chart",
+    "category": "Display",
+    "translation": "饼图"
+  },
+  {
+    "name": "Quick Graph",
+    "category": "Display",
+    "translation": "快速图表"
+  },
+  {
+    "name": "Value Tracker",
+    "category": "Display",
+    "translation": "数值追踪器"
+  },
+  {
+    "name": "Cloud Display",
+    "category": "Display",
+    "translation": "点云显示"
+  },
+  {
+    "name": "Create Material",
+    "category": "Display",
+    "translation": "创建材质"
+  },
+  {
+    "name": "Custom Curve Preview",
+    "category": "Display",
+    "translation": "自定义曲线预览"
+  },
+  {
+    "name": "Deconstruct Material",
+    "category": "Display",
+    "translation": "分解材质"
+  },
+  {
+    "name": "Dot Display",
+    "category": "Display",
+    "translation": "圆点显示"
+  },
+  {
+    "name": "Symbol (Advanced)",
+    "category": "Display",
+    "translation": "符号（高级）"
+  },
+  {
+    "name": "Symbol (Simple)",
+    "category": "Display",
+    "translation": "符号（简单）"
+  },
+  {
+    "name": "Symbol Display",
+    "category": "Display",
+    "translation": "符号显示"
+  },
+  {
+    "name": "Test Crash",
+    "category": "Display",
+    "translation": "崩溃测试"
+  },
+  {
+    "name": "Point List",
+    "category": "Display",
+    "translation": "点编号列表"
+  },
+  {
+    "name": "Point Order",
+    "category": "Display",
+    "translation": "点顺序"
+  },
+  {
+    "name": "Vector Display",
+    "category": "Display",
+    "translation": "向量显示"
+  },
+  {
+    "name": "Vector Display Ex",
+    "category": "Display",
+    "translation": "向量显示（扩展）"
+  },
+  {
+    "name": "Fancy Curves",
+    "category": "Display",
+    "translation": "花式曲线"
+  },
+  {
+    "name": "Brep | Line",
+    "category": "Intersect",
+    "translation": "Brep 与直线求交"
+  },
+  {
+    "name": "Brep | Plane",
+    "category": "Intersect",
+    "translation": "Brep 与平面求交"
+  },
+  {
+    "name": "Contour",
+    "category": "Intersect",
+    "translation": "等高线"
+  },
+  {
+    "name": "Contour (ex)",
+    "category": "Intersect",
+    "translation": "等高线（扩展）"
+  },
+  {
+    "name": "Curve | Line",
+    "category": "Intersect",
+    "translation": "曲线与直线求交"
+  },
+  {
+    "name": "Curve | Line [OBSOLETE]",
+    "category": "Intersect",
+    "translation": "曲线与直线求交（已弃用）"
+  },
+  {
+    "name": "Curve | Plane",
+    "category": "Intersect",
+    "translation": "曲线与平面求交"
+  },
+  {
+    "name": "IsoVist",
+    "category": "Intersect",
+    "translation": "等视域分析"
+  },
+  {
+    "name": "IsoVist Ray",
+    "category": "Intersect",
+    "translation": "等视域射线"
+  },
+  {
+    "name": "Line | Line",
+    "category": "Intersect",
+    "translation": "直线与直线求交"
+  },
+  {
+    "name": "Line | Plane",
+    "category": "Intersect",
+    "translation": "直线与平面求交"
+  },
+  {
+    "name": "Mesh | Plane",
+    "category": "Intersect",
+    "translation": "网格与平面求交"
+  },
+  {
+    "name": "Mesh | Ray",
+    "category": "Intersect",
+    "translation": "网格与射线求交"
+  },
+  {
+    "name": "Plane Region",
+    "category": "Intersect",
+    "translation": "平面区域求交"
+  },
+  {
+    "name": "Plane | Plane",
+    "category": "Intersect",
+    "translation": "两平面求交"
+  },
+  {
+    "name": "Plane | Plane | Plane",
+    "category": "Intersect",
+    "translation": "三平面求交"
+  },
+  {
+    "name": "Point Cloud Contour",
+    "category": "Intersect",
+    "translation": "点云等高线"
+  },
+  {
+    "name": "Point Cloud Section",
+    "category": "Intersect",
+    "translation": "点云截面"
+  },
+  {
+    "name": "Surface | Line",
+    "category": "Intersect",
+    "translation": "曲面与直线求交"
+  },
+  {
+    "name": "Brep | Brep",
+    "category": "Intersect",
+    "translation": "Brep 与 Brep 求交"
+  },
+  {
+    "name": "Brep | Curve",
+    "category": "Intersect",
+    "translation": "Brep 与曲线求交"
+  },
+  {
+    "name": "Clash",
+    "category": "Intersect",
+    "translation": "碰撞检测"
+  },
+  {
+    "name": "Collision Many|Many",
+    "category": "Intersect",
+    "translation": "多对多碰撞"
+  },
+  {
+    "name": "Collision One|Many",
+    "category": "Intersect",
+    "translation": "一对多碰撞"
+  },
+  {
+    "name": "Curve | Curve",
+    "category": "Intersect",
+    "translation": "曲线与曲线求交"
+  },
+  {
+    "name": "Curve | Self",
+    "category": "Intersect",
+    "translation": "曲线自交"
+  },
+  {
+    "name": "Mesh | Curve",
+    "category": "Intersect",
+    "translation": "网格与曲线求交"
+  },
+  {
+    "name": "Mesh | Mesh",
+    "category": "Intersect",
+    "translation": "网格与网格求交"
+  },
+  {
+    "name": "Multiple Curves",
+    "category": "Intersect",
+    "translation": "多曲线求交"
+  },
+  {
+    "name": "Surface Split",
+    "category": "Intersect",
+    "translation": "分割曲面"
+  },
+  {
+    "name": "Surface | Curve",
+    "category": "Intersect",
+    "translation": "曲面与曲线求交"
+  },
+  {
+    "name": "Split with Brep",
+    "category": "Intersect",
+    "translation": "用 Brep 分割曲线"
+  },
+  {
+    "name": "Split with Breps",
+    "category": "Intersect",
+    "translation": "用多个 Brep 分割曲线"
+  },
+  {
+    "name": "Trim with Brep",
+    "category": "Intersect",
+    "translation": "用 Brep 修剪曲线"
+  },
+  {
+    "name": "Trim with Breps",
+    "category": "Intersect",
+    "translation": "用多个 Brep 修剪曲线"
+  },
+  {
+    "name": "Trim with Region",
+    "category": "Intersect",
+    "translation": "用区域修剪曲线"
+  },
+  {
+    "name": "Trim with Regions",
+    "category": "Intersect",
+    "translation": "用多个区域修剪曲线"
+  },
+  {
+    "name": "Boundary Volume",
+    "category": "Intersect",
+    "translation": "边界体积"
+  },
+  {
+    "name": "Box Slits",
+    "category": "Intersect",
+    "translation": "插槽开缝"
+  },
+  {
+    "name": "Mesh Difference",
+    "category": "Intersect",
+    "translation": "网格布尔差集"
+  },
+  {
+    "name": "Mesh Intersection",
+    "category": "Intersect",
+    "translation": "网格布尔交集"
+  },
+  {
+    "name": "Mesh Split",
+    "category": "Intersect",
+    "translation": "网格布尔分割"
+  },
+  {
+    "name": "Mesh Union",
+    "category": "Intersect",
+    "translation": "网格布尔并集"
+  },
+  {
+    "name": "Region Difference",
+    "category": "Intersect",
+    "translation": "区域差集"
+  },
+  {
+    "name": "Region Intersection",
+    "category": "Intersect",
+    "translation": "区域交集"
+  },
+  {
+    "name": "Region Slits",
+    "category": "Intersect",
+    "translation": "区域开缝"
+  },
+  {
+    "name": "Region Union",
+    "category": "Intersect",
+    "translation": "区域并集"
+  },
+  {
+    "name": "Solid Difference",
+    "category": "Intersect",
+    "translation": "实体差集"
+  },
+  {
+    "name": "Solid Intersection",
+    "category": "Intersect",
+    "translation": "实体交集"
+  },
+  {
+    "name": "Solid Union",
+    "category": "Intersect",
+    "translation": "实体并集"
+  },
+  {
+    "name": "Split Brep",
+    "category": "Intersect",
+    "translation": "分割 Brep"
+  },
+  {
+    "name": "Split Brep Multiple",
+    "category": "Intersect",
+    "translation": "多对象分割 Brep"
+  },
+  {
+    "name": "Trim Solid",
+    "category": "Intersect",
+    "translation": "修剪实体"
+  },
+  {
+    "name": "Gate And",
+    "category": "Maths",
+    "translation": "与门"
+  },
+  {
+    "name": "Gate And Ternary",
+    "category": "Maths",
+    "translation": "三元与门"
+  },
+  {
+    "name": "Gate Or",
+    "category": "Maths",
+    "translation": "或门"
+  },
+  {
+    "name": "Gate Or Ternary",
+    "category": "Maths",
+    "translation": "三元或门"
+  },
+  {
+    "name": "Bounds",
+    "category": "Maths",
+    "translation": "数值范围"
+  },
+  {
+    "name": "Bounds 2D",
+    "category": "Maths",
+    "translation": "二维数值范围"
+  },
+  {
+    "name": "Consecutive Domains",
+    "category": "Maths",
+    "translation": "连续区间"
+  },
+  {
+    "name": "Construct Domain",
+    "category": "Maths",
+    "translation": "构造区间"
+  },
+  {
+    "name": "Construct Domain²",
+    "category": "Maths",
+    "translation": "构造二维区间"
+  },
+  {
+    "name": "Deconstruct Domain",
+    "category": "Maths",
+    "translation": "分解区间"
+  },
+  {
+    "name": "Deconstruct Domain²",
+    "category": "Maths",
+    "translation": "分解二维区间"
+  },
+  {
+    "name": "Divide Domain",
+    "category": "Maths",
+    "translation": "分割区间"
+  },
+  {
+    "name": "Divide Domain²",
+    "category": "Maths",
+    "translation": "分割二维区间"
+  },
+  {
+    "name": "Find Domain",
+    "category": "Maths",
+    "translation": "查找区间"
+  },
+  {
+    "name": "Includes",
+    "category": "Maths",
+    "translation": "区间包含判断"
+  },
+  {
+    "name": "Remap Numbers",
+    "category": "Maths",
+    "translation": "数值重映射"
+  },
+  {
+    "name": "Construct Matrix",
+    "category": "Maths",
+    "translation": "构造矩阵"
+  },
+  {
+    "name": "Deconstruct Matrix",
+    "category": "Maths",
+    "translation": "分解矩阵"
+  },
+  {
+    "name": "Display Matrix",
+    "category": "Maths",
+    "translation": "显示矩阵"
+  },
+  {
+    "name": "Invert Matrix",
+    "category": "Maths",
+    "translation": "逆矩阵"
+  },
+  {
+    "name": "Swap Columns",
+    "category": "Maths",
+    "translation": "交换列"
+  },
+  {
+    "name": "Swap Rows",
+    "category": "Maths",
+    "translation": "交换行"
+  },
+  {
+    "name": "Transpose Matrix",
+    "category": "Maths",
+    "translation": "转置矩阵"
+  },
+  {
+    "name": "Absolute",
+    "category": "Maths",
+    "translation": "绝对值"
+  },
+  {
+    "name": "Addition",
+    "category": "Maths",
+    "translation": "加法"
+  },
+  {
+    "name": "Division",
+    "category": "Maths",
+    "translation": "除法"
+  },
+  {
+    "name": "Equality",
+    "category": "Maths",
+    "translation": "相等判断"
+  },
+  {
+    "name": "Factorial",
+    "category": "Maths",
+    "translation": "阶乘"
+  },
+  {
+    "name": "Gate Majority",
+    "category": "Maths",
+    "translation": "多数门"
+  },
+  {
+    "name": "Gate Nand",
+    "category": "Maths",
+    "translation": "与非门"
+  },
+  {
+    "name": "Gate Nor",
+    "category": "Maths",
+    "translation": "或非门"
+  },
+  {
+    "name": "Gate Not",
+    "category": "Maths",
+    "translation": "非门"
+  },
+  {
+    "name": "Gate Xnor",
+    "category": "Maths",
+    "translation": "同或门"
+  },
+  {
+    "name": "Gate Xor",
+    "category": "Maths",
+    "translation": "异或门"
+  },
+  {
+    "name": "Integer Division",
+    "category": "Maths",
+    "translation": "整数除法"
+  },
+  {
+    "name": "Larger Than",
+    "category": "Maths",
+    "translation": "大于"
+  },
+  {
+    "name": "Mass Addition",
+    "category": "Maths",
+    "translation": "批量相加"
+  },
+  {
+    "name": "Mass Multiplication",
+    "category": "Maths",
+    "translation": "批量相乘"
+  },
+  {
+    "name": "Modulus",
+    "category": "Maths",
+    "translation": "取模"
+  },
+  {
+    "name": "Multiplication",
+    "category": "Maths",
+    "translation": "乘法"
+  },
+  {
+    "name": "Negative",
+    "category": "Maths",
+    "translation": "取负"
+  },
+  {
+    "name": "Power",
+    "category": "Maths",
+    "translation": "乘方"
+  },
+  {
+    "name": "Relative Differences",
+    "category": "Maths",
+    "translation": "相对差值"
+  },
+  {
+    "name": "Series Addition",
+    "category": "Maths",
+    "translation": "级数累加"
+  },
+  {
+    "name": "Similarity",
+    "category": "Maths",
+    "translation": "近似相等"
+  },
+  {
+    "name": "Smaller Than",
+    "category": "Maths",
+    "translation": "小于"
+  },
+  {
+    "name": "Subtraction",
+    "category": "Maths",
+    "translation": "减法"
+  },
+  {
+    "name": "Cube",
+    "category": "Maths",
+    "translation": "立方"
+  },
+  {
+    "name": "Cube Root",
+    "category": "Maths",
+    "translation": "立方根"
+  },
+  {
+    "name": "Log N",
+    "category": "Maths",
+    "translation": "以 N 为底对数"
+  },
+  {
+    "name": "Logarithm",
+    "category": "Maths",
+    "translation": "对数"
+  },
+  {
+    "name": "Natural logarithm",
+    "category": "Maths",
+    "translation": "自然对数"
+  },
+  {
+    "name": "One Over X",
+    "category": "Maths",
+    "translation": "倒数"
+  },
+  {
+    "name": "Power of 10",
+    "category": "Maths",
+    "translation": "10 的幂"
+  },
+  {
+    "name": "Power of 2",
+    "category": "Maths",
+    "translation": "2 的幂"
+  },
+  {
+    "name": "Power of E",
+    "category": "Maths",
+    "translation": "e 的幂"
+  },
+  {
+    "name": "Square",
+    "category": "Maths",
+    "translation": "平方"
+  },
+  {
+    "name": "Square Root",
+    "category": "Maths",
+    "translation": "平方根"
+  },
+  {
+    "name": "Eval [OBSOLETE]",
+    "category": "Maths",
+    "translation": "求值（已弃用）"
+  },
+  {
+    "name": "Evaluate",
+    "category": "Maths",
+    "translation": "表达式求值"
+  },
+  {
+    "name": "Evaluate Expression [OBSOLETE]",
+    "category": "Maths",
+    "translation": "表达式求值（已弃用）"
+  },
+  {
+    "name": "Expression",
+    "category": "Maths",
+    "translation": "表达式"
+  },
+  {
+    "name": "F(a,b,c,d) [OBSOLETE]",
+    "category": "Maths",
+    "translation": "F(a,b,c,d) 函数（已弃用）"
+  },
+  {
+    "name": "F(x) [OBSOLETE]",
+    "category": "Maths",
+    "translation": "F(x) 函数（已弃用）"
+  },
+  {
+    "name": "F(x,y) [OBSOLETE]",
+    "category": "Maths",
+    "translation": "F(x,y) 函数（已弃用）"
+  },
+  {
+    "name": "F(x,y,z) [OBSOLETE]",
+    "category": "Maths",
+    "translation": "F(x,y,z) 函数（已弃用）"
+  },
+  {
+    "name": "F1",
+    "category": "Maths",
+    "translation": "F1 函数"
+  },
+  {
+    "name": "F2",
+    "category": "Maths",
+    "translation": "F2 函数"
+  },
+  {
+    "name": "F3",
+    "category": "Maths",
+    "translation": "F3 函数"
+  },
+  {
+    "name": "F4",
+    "category": "Maths",
+    "translation": "F4 函数"
+  },
+  {
+    "name": "F5",
+    "category": "Maths",
+    "translation": "F5 函数"
+  },
+  {
+    "name": "F6",
+    "category": "Maths",
+    "translation": "F6 函数"
+  },
+  {
+    "name": "F7",
+    "category": "Maths",
+    "translation": "F7 函数"
+  },
+  {
+    "name": "F8",
+    "category": "Maths",
+    "translation": "F8 函数"
+  },
+  {
+    "name": "Variable",
+    "category": "Maths",
+    "translation": "变量"
+  },
+  {
+    "name": "Variable Expression",
+    "category": "Maths",
+    "translation": "变量表达式"
+  },
+  {
+    "name": "Combine Date & Time",
+    "category": "Maths",
+    "translation": "合并日期与时间"
+  },
+  {
+    "name": "Construct Date",
+    "category": "Maths",
+    "translation": "构造日期"
+  },
+  {
+    "name": "Construct Exotic Date",
+    "category": "Maths",
+    "translation": "构造历法日期"
+  },
+  {
+    "name": "Construct Smooth Time",
+    "category": "Maths",
+    "translation": "构造平滑时间"
+  },
+  {
+    "name": "Construct Time",
+    "category": "Maths",
+    "translation": "构造时间"
+  },
+  {
+    "name": "Date Range",
+    "category": "Maths",
+    "translation": "日期范围"
+  },
+  {
+    "name": "Deconstruct Date",
+    "category": "Maths",
+    "translation": "分解日期"
+  },
+  {
+    "name": "Interpolate Date",
+    "category": "Maths",
+    "translation": "日期插值"
+  },
+  {
+    "name": "ArcCosine",
+    "category": "Maths",
+    "translation": "反余弦"
+  },
+  {
+    "name": "ArcSine",
+    "category": "Maths",
+    "translation": "反正弦"
+  },
+  {
+    "name": "ArcTangent",
+    "category": "Maths",
+    "translation": "反正切"
+  },
+  {
+    "name": "Centroid",
+    "category": "Maths",
+    "translation": "重心"
+  },
+  {
+    "name": "Circumcentre",
+    "category": "Maths",
+    "translation": "外心"
+  },
+  {
+    "name": "CoSecant",
+    "category": "Maths",
+    "translation": "余割"
+  },
+  {
+    "name": "CoTangent",
+    "category": "Maths",
+    "translation": "余切"
+  },
+  {
+    "name": "Cosine",
+    "category": "Maths",
+    "translation": "余弦"
+  },
+  {
+    "name": "Degrees",
+    "category": "Maths",
+    "translation": "角度"
+  },
+  {
+    "name": "Incentre",
+    "category": "Maths",
+    "translation": "内心"
+  },
+  {
+    "name": "Orthocentre",
+    "category": "Maths",
+    "translation": "垂心"
+  },
+  {
+    "name": "Radians",
+    "category": "Maths",
+    "translation": "弧度"
+  },
+  {
+    "name": "Right Trigonometry",
+    "category": "Maths",
+    "translation": "直角三角函数"
+  },
+  {
+    "name": "Secant",
+    "category": "Maths",
+    "translation": "正割"
+  },
+  {
+    "name": "Sinc",
+    "category": "Maths",
+    "translation": "Sinc 函数"
+  },
+  {
+    "name": "Sine",
+    "category": "Maths",
+    "translation": "正弦"
+  },
+  {
+    "name": "Tangent",
+    "category": "Maths",
+    "translation": "正切"
+  },
+  {
+    "name": "Triangle Trigonometry",
+    "category": "Maths",
+    "translation": "三角形解算"
+  },
+  {
+    "name": "Average",
+    "category": "Maths",
+    "translation": "平均值"
+  },
+  {
+    "name": "Blur Numbers",
+    "category": "Maths",
+    "translation": "数值模糊"
+  },
+  {
+    "name": "Clamp",
+    "category": "Maths",
+    "translation": "限幅"
+  },
+  {
+    "name": "Complex Argument",
+    "category": "Maths",
+    "translation": "复数辐角"
+  },
+  {
+    "name": "Complex Components",
+    "category": "Maths",
+    "translation": "分解复数"
+  },
+  {
+    "name": "Complex Conjugate",
+    "category": "Maths",
+    "translation": "共轭复数"
+  },
+  {
+    "name": "Complex Modulus",
+    "category": "Maths",
+    "translation": "复数模"
+  },
+  {
+    "name": "Create Complex",
+    "category": "Maths",
+    "translation": "创建复数"
+  },
+  {
+    "name": "Epsilon",
+    "category": "Maths",
+    "translation": "极小量"
+  },
+  {
+    "name": "Extremes",
+    "category": "Maths",
+    "translation": "极值"
+  },
+  {
+    "name": "Golden Ratio",
+    "category": "Maths",
+    "translation": "黄金比例"
+  },
+  {
+    "name": "Interpolate data",
+    "category": "Maths",
+    "translation": "数据插值"
+  },
+  {
+    "name": "Maximum",
+    "category": "Maths",
+    "translation": "最大值"
+  },
+  {
+    "name": "Minimum",
+    "category": "Maths",
+    "translation": "最小值"
+  },
+  {
+    "name": "Pi",
+    "category": "Maths",
+    "translation": "圆周率"
+  },
+  {
+    "name": "Round",
+    "category": "Maths",
+    "translation": "取整"
+  },
+  {
+    "name": "Smooth Numbers",
+    "category": "Maths",
+    "translation": "数值平滑"
+  },
+  {
+    "name": "Truncate",
+    "category": "Maths",
+    "translation": "截尾"
+  },
+  {
+    "name": "Weighted Average",
+    "category": "Maths",
+    "translation": "加权平均"
+  },
+  {
+    "name": "Deconstruct Face",
+    "category": "Mesh",
+    "translation": "分解网格面"
+  },
+  {
+    "name": "Deconstruct Mesh",
+    "category": "Mesh",
+    "translation": "分解网格"
+  },
+  {
+    "name": "Face Boundaries",
+    "category": "Mesh",
+    "translation": "网格面边界"
+  },
+  {
+    "name": "Face Circles",
+    "category": "Mesh",
+    "translation": "网格面外接圆"
+  },
+  {
+    "name": "Face Normals",
+    "category": "Mesh",
+    "translation": "网格面法线"
+  },
+  {
+    "name": "Mesh Closest Point",
+    "category": "Mesh",
+    "translation": "网格最近点"
+  },
+  {
+    "name": "Mesh Depth",
+    "category": "Mesh",
+    "translation": "网格深度"
+  },
+  {
+    "name": "Mesh Edges",
+    "category": "Mesh",
+    "translation": "网格边缘"
+  },
+  {
+    "name": "Mesh Eval",
+    "category": "Mesh",
+    "translation": "网格求值"
+  },
+  {
+    "name": "Mesh Inclusion",
+    "category": "Mesh",
+    "translation": "网格包含判断"
+  },
+  {
+    "name": "Construct Mesh",
+    "category": "Mesh",
+    "translation": "构造网格"
+  },
+  {
+    "name": "Mesh Colours",
+    "category": "Mesh",
+    "translation": "网格着色"
+  },
+  {
+    "name": "Mesh Plane",
+    "category": "Mesh",
+    "translation": "网格平面"
+  },
+  {
+    "name": "Mesh Quad",
+    "category": "Mesh",
+    "translation": "四边形网格面"
+  },
+  {
+    "name": "Mesh Sphere",
+    "category": "Mesh",
+    "translation": "网格球"
+  },
+  {
+    "name": "Mesh Sphere Ex",
+    "category": "Mesh",
+    "translation": "网格球（扩展）"
+  },
+  {
+    "name": "Mesh Spray",
+    "category": "Mesh",
+    "translation": "网格喷洒布点"
+  },
+  {
+    "name": "Mesh Triangle",
+    "category": "Mesh",
+    "translation": "三角形网格面"
+  },
+  {
+    "name": "Convex Hull",
+    "category": "Mesh",
+    "translation": "凸包"
+  },
+  {
+    "name": "Convex Hull 3D",
+    "category": "Mesh",
+    "translation": "三维凸包"
+  },
+  {
+    "name": "Delaunay Edges",
+    "category": "Mesh",
+    "translation": "Delaunay 边"
+  },
+  {
+    "name": "Delaunay Mesh",
+    "category": "Mesh",
+    "translation": "Delaunay 网格"
+  },
+  {
+    "name": "Facet Dome",
+    "category": "Mesh",
+    "translation": "刻面穹顶"
+  },
+  {
+    "name": "MetaBall",
+    "category": "Mesh",
+    "translation": "元球"
+  },
+  {
+    "name": "MetaBall(t)",
+    "category": "Mesh",
+    "translation": "元球(t)"
+  },
+  {
+    "name": "MetaBall(t) Custom",
+    "category": "Mesh",
+    "translation": "自定义元球(t)"
+  },
+  {
+    "name": "OcTree",
+    "category": "Mesh",
+    "translation": "八叉树"
+  },
+  {
+    "name": "Proximity 2D",
+    "category": "Mesh",
+    "translation": "二维邻近点"
+  },
+  {
+    "name": "Proximity 3D",
+    "category": "Mesh",
+    "translation": "三维邻近点"
+  },
+  {
+    "name": "Quad Remesh",
+    "category": "Mesh",
+    "translation": "四边面重构网格"
+  },
+  {
+    "name": "Quad Remesh Settings",
+    "category": "Mesh",
+    "translation": "四边面重构设置"
+  },
+  {
+    "name": "QuadTree",
+    "category": "Mesh",
+    "translation": "四叉树"
+  },
+  {
+    "name": "Quadmesh Settings",
+    "category": "Mesh",
+    "translation": "四边网格设置"
+  },
+  {
+    "name": "ShrinkWrap",
+    "category": "Mesh",
+    "translation": "收缩包裹"
+  },
+  {
+    "name": "Substrate",
+    "category": "Mesh",
+    "translation": "基底分割"
+  },
+  {
+    "name": "Voronoi",
+    "category": "Mesh",
+    "translation": "Voronoi 图"
+  },
+  {
+    "name": "Voronoi 3D",
+    "category": "Mesh",
+    "translation": "三维 Voronoi"
+  },
+  {
+    "name": "Voronoi Cell",
+    "category": "Mesh",
+    "translation": "Voronoi 单元"
+  },
+  {
+    "name": "Voronoi Groups",
+    "category": "Mesh",
+    "translation": "分组 Voronoi"
+  },
+  {
+    "name": "Align Vertices",
+    "category": "Mesh",
+    "translation": "对齐顶点"
+  },
+  {
+    "name": "Blur Mesh",
+    "category": "Mesh",
+    "translation": "网格颜色模糊"
+  },
+  {
+    "name": "Cull Faces",
+    "category": "Mesh",
+    "translation": "剔除面"
+  },
+  {
+    "name": "Cull Vertices",
+    "category": "Mesh",
+    "translation": "剔除顶点"
+  },
+  {
+    "name": "Delete Faces",
+    "category": "Mesh",
+    "translation": "删除面"
+  },
+  {
+    "name": "Delete Vertices",
+    "category": "Mesh",
+    "translation": "删除顶点"
+  },
+  {
+    "name": "Disjoint Mesh",
+    "category": "Mesh",
+    "translation": "分离网格"
+  },
+  {
+    "name": "Exposure",
+    "category": "Mesh",
+    "translation": "曝光分析"
+  },
+  {
+    "name": "Flip Mesh",
+    "category": "Mesh",
+    "translation": "翻转网格"
+  },
+  {
+    "name": "Mesh Join",
+    "category": "Mesh",
+    "translation": "合并网格"
+  },
+  {
+    "name": "Mesh Shadow",
+    "category": "Mesh",
+    "translation": "网格阴影"
+  },
+  {
+    "name": "Mesh Split Plane",
+    "category": "Mesh",
+    "translation": "平面分割网格"
+  },
+  {
+    "name": "Mesh Surface",
+    "category": "Mesh",
+    "translation": "曲面转网格"
+  },
+  {
+    "name": "Occlusion",
+    "category": "Mesh",
+    "translation": "遮挡分析"
+  },
+  {
+    "name": "Quadrangulate",
+    "category": "Mesh",
+    "translation": "转为四边面"
+  },
+  {
+    "name": "Settings (Custom)",
+    "category": "Mesh",
+    "translation": "网格设置（自定义）"
+  },
+  {
+    "name": "Settings (Quality)",
+    "category": "Mesh",
+    "translation": "网格设置（质量）"
+  },
+  {
+    "name": "Settings (Speed)",
+    "category": "Mesh",
+    "translation": "网格设置（速度）"
+  },
+  {
+    "name": "Simple Mesh",
+    "category": "Mesh",
+    "translation": "简易网格"
+  },
+  {
+    "name": "Smooth Mesh",
+    "category": "Mesh",
+    "translation": "平滑网格"
+  },
+  {
+    "name": "Triangulate",
+    "category": "Mesh",
+    "translation": "三角化"
+  },
+  {
+    "name": "Unify Mesh",
+    "category": "Mesh",
+    "translation": "统一网格法线"
+  },
+  {
+    "name": "Unweld Mesh",
+    "category": "Mesh",
+    "translation": "分离网格焊接"
+  },
+  {
+    "name": "Weld Mesh",
+    "category": "Mesh",
+    "translation": "焊接网格"
+  },
+  {
+    "name": "Atom",
+    "category": "Params",
+    "translation": "原子"
+  },
+  {
+    "name": "Mesh Point",
+    "category": "Params",
+    "translation": "网格点"
+  },
+  {
+    "name": "Twisted Box",
+    "category": "Params",
+    "translation": "扭曲长方体"
+  },
+  {
+    "name": "Atom Data",
+    "category": "Params",
+    "translation": "原子数据"
+  },
+  {
+    "name": "Calendar",
+    "category": "Params",
+    "translation": "日历"
+  },
+  {
+    "name": "Clock",
+    "category": "Params",
+    "translation": "时钟"
+  },
+  {
+    "name": "Image Resource",
+    "category": "Params",
+    "translation": "图像资源"
+  },
+  {
+    "name": "Import 3DM",
+    "category": "Params",
+    "translation": "导入 3DM"
+  },
+  {
+    "name": "Import 3DM [OBSOLETE]",
+    "category": "Params",
+    "translation": "导入 3DM（已弃用）"
+  },
+  {
+    "name": "Import Coordinates",
+    "category": "Params",
+    "translation": "导入坐标"
+  },
+  {
+    "name": "Import Image",
+    "category": "Params",
+    "translation": "导入图像"
+  },
+  {
+    "name": "Import PDB",
+    "category": "Params",
+    "translation": "导入 PDB"
+  },
+  {
+    "name": "Import SHP",
+    "category": "Params",
+    "translation": "导入 SHP"
+  },
+  {
+    "name": "Object Details",
+    "category": "Params",
+    "translation": "对象详情"
+  },
+  {
+    "name": "Boolean Signal",
+    "category": "Params",
+    "translation": "布尔信号"
+  },
+  {
+    "name": "Symbol Display",
+    "category": "Params",
+    "translation": "符号显示"
+  },
+  {
+    "name": "Model Action",
+    "category": "Params",
+    "translation": "模型操作"
+  },
+  {
+    "name": "Context Bake",
+    "category": "Params",
+    "translation": "上下文烘焙"
+  },
+  {
+    "name": "Context Print",
+    "category": "Params",
+    "translation": "上下文输出"
+  },
+  {
+    "name": "Data Input",
+    "category": "Params",
+    "translation": "数据输入"
+  },
+  {
+    "name": "Data Output",
+    "category": "Params",
+    "translation": "数据输出"
+  },
+  {
+    "name": "Data Signal",
+    "category": "Params",
+    "translation": "数据信号"
+  },
+  {
+    "name": "Expression",
+    "category": "Params",
+    "translation": "表达式"
+  },
+  {
+    "name": "Get Boolean",
+    "category": "Params",
+    "translation": "获取布尔值"
+  },
+  {
+    "name": "Get Data",
+    "category": "Params",
+    "translation": "获取数据"
+  },
+  {
+    "name": "Get File Path",
+    "category": "Params",
+    "translation": "获取文件路径"
+  },
+  {
+    "name": "Get Geometry",
+    "category": "Params",
+    "translation": "获取几何"
+  },
+  {
+    "name": "Get Integer",
+    "category": "Params",
+    "translation": "获取整数"
+  },
+  {
+    "name": "Get Line",
+    "category": "Params",
+    "translation": "获取直线"
+  },
+  {
+    "name": "Get Number",
+    "category": "Params",
+    "translation": "获取数值"
+  },
+  {
+    "name": "Get Object",
+    "category": "Params",
+    "translation": "获取对象"
+  },
+  {
+    "name": "Get Plane",
+    "category": "Params",
+    "translation": "获取平面"
+  },
+  {
+    "name": "Get Point",
+    "category": "Params",
+    "translation": "获取点"
+  },
+  {
+    "name": "Get String",
+    "category": "Params",
+    "translation": "获取字符串"
+  },
+  {
+    "name": "Oh noes!",
+    "category": "Params",
+    "translation": "出错啦"
+  },
+  {
+    "name": "Variant",
+    "category": "Params",
+    "translation": "变体"
+  },
+  {
+    "name": "Aligned Dimension",
+    "category": "Rhino",
+    "translation": "对齐标注"
+  },
+  {
+    "name": "Angle Dimension (Arc)",
+    "category": "Rhino",
+    "translation": "角度标注（圆弧）"
+  },
+  {
+    "name": "Angle Dimension (Lines)",
+    "category": "Rhino",
+    "translation": "角度标注（直线）"
+  },
+  {
+    "name": "Angle Dimension (Points)",
+    "category": "Rhino",
+    "translation": "角度标注（点）"
+  },
+  {
+    "name": "Annotation Arrow Settings",
+    "category": "Rhino",
+    "translation": "标注箭头设置"
+  },
+  {
+    "name": "Annotation Dimension Settings",
+    "category": "Rhino",
+    "translation": "标注尺寸设置"
+  },
+  {
+    "name": "Annotation Dot",
+    "category": "Rhino",
+    "translation": "注释点"
+  },
+  {
+    "name": "Annotation Leader Settings",
+    "category": "Rhino",
+    "translation": "标注引线设置"
+  },
+  {
+    "name": "Annotation Style",
+    "category": "Rhino",
+    "translation": "标注样式"
+  },
+  {
+    "name": "Annotation Style Overrides",
+    "category": "Rhino",
+    "translation": "标注样式覆盖"
+  },
+  {
+    "name": "Annotation Text Overrides",
+    "category": "Rhino",
+    "translation": "标注文字覆盖"
+  },
+  {
+    "name": "Annotation Text Settings",
+    "category": "Rhino",
+    "translation": "标注文字设置"
+  },
+  {
+    "name": "Annotation Tolerance Settings",
+    "category": "Rhino",
+    "translation": "标注公差设置"
+  },
+  {
+    "name": "Annotation Units Settings",
+    "category": "Rhino",
+    "translation": "标注单位设置"
+  },
+  {
+    "name": "Centermark",
+    "category": "Rhino",
+    "translation": "中心标记"
+  },
+  {
+    "name": "Evaluate Annotation Text",
+    "category": "Rhino",
+    "translation": "解析标注文字"
+  },
+  {
+    "name": "Leader",
+    "category": "Rhino",
+    "translation": "引线"
+  },
+  {
+    "name": "Linear Dimension",
+    "category": "Rhino",
+    "translation": "线性标注"
+  },
+  {
+    "name": "Model Font",
+    "category": "Rhino",
+    "translation": "模型字体"
+  },
+  {
+    "name": "Ordinate Dimension",
+    "category": "Rhino",
+    "translation": "坐标标注"
+  },
+  {
+    "name": "Query Annotation Styles",
+    "category": "Rhino",
+    "translation": "查询标注样式"
+  },
+  {
+    "name": "Query Installed Fonts",
+    "category": "Rhino",
+    "translation": "查询已安装字体"
+  },
+  {
+    "name": "Radial Dimension",
+    "category": "Rhino",
+    "translation": "半径标注"
+  },
+  {
+    "name": "Text Entity",
+    "category": "Rhino",
+    "translation": "文字对象"
+  },
+  {
+    "name": "Contains Text Filter",
+    "category": "Rhino",
+    "translation": "文本包含过滤器"
+  },
+  {
+    "name": "Content Cache",
+    "category": "Rhino",
+    "translation": "内容缓存"
+  },
+  {
+    "name": "Content Identity",
+    "category": "Rhino",
+    "translation": "内容标识"
+  },
+  {
+    "name": "Content Information",
+    "category": "Rhino",
+    "translation": "内容信息"
+  },
+  {
+    "name": "Convert Units",
+    "category": "Rhino",
+    "translation": "单位换算"
+  },
+  {
+    "name": "Duplicate Content",
+    "category": "Rhino",
+    "translation": "复制内容"
+  },
+  {
+    "name": "Equality Filter",
+    "category": "Rhino",
+    "translation": "相等过滤器"
+  },
+  {
+    "name": "Evaluate Text Fields",
+    "category": "Rhino",
+    "translation": "解析文本字段"
+  },
+  {
+    "name": "Filter Content",
+    "category": "Rhino",
+    "translation": "过滤内容"
+  },
+  {
+    "name": "Greater Than Filter",
+    "category": "Rhino",
+    "translation": "大于过滤器"
+  },
+  {
+    "name": "Group Content",
+    "category": "Rhino",
+    "translation": "内容编组"
+  },
+  {
+    "name": "Import Content",
+    "category": "Rhino",
+    "translation": "导入内容"
+  },
+  {
+    "name": "Intersection Filter",
+    "category": "Rhino",
+    "translation": "交集过滤器"
+  },
+  {
+    "name": "Less Than Filter",
+    "category": "Rhino",
+    "translation": "小于过滤器"
+  },
+  {
+    "name": "Logical And Filter",
+    "category": "Rhino",
+    "translation": "逻辑与过滤器"
+  },
+  {
+    "name": "Logical Not Filter",
+    "category": "Rhino",
+    "translation": "逻辑非过滤器"
+  },
+  {
+    "name": "Logical Or Filter",
+    "category": "Rhino",
+    "translation": "逻辑或过滤器"
+  },
+  {
+    "name": "Match Text Filter",
+    "category": "Rhino",
+    "translation": "文本匹配过滤器"
+  },
+  {
+    "name": "Order Content",
+    "category": "Rhino",
+    "translation": "内容排序"
+  },
+  {
+    "name": "Text Field Expression",
+    "category": "Rhino",
+    "translation": "文本字段表达式"
+  },
+  {
+    "name": "Union Filter",
+    "category": "Rhino",
+    "translation": "并集过滤器"
+  },
+  {
+    "name": "Unit System",
+    "category": "Rhino",
+    "translation": "单位制"
+  },
+  {
+    "name": "User Text",
+    "category": "Rhino",
+    "translation": "用户文本"
+  },
+  {
+    "name": "Colour Gradient",
+    "category": "Rhino",
+    "translation": "颜色渐变"
+  },
+  {
+    "name": "Drafting Scale",
+    "category": "Rhino",
+    "translation": "制图比例"
+  },
+  {
+    "name": "Export Hatch Pattern",
+    "category": "Rhino",
+    "translation": "导出填充图案"
+  },
+  {
+    "name": "Gradient Colour Stop",
+    "category": "Rhino",
+    "translation": "渐变色标"
+  },
+  {
+    "name": "Import Hatch Pattern",
+    "category": "Rhino",
+    "translation": "导入填充图案"
+  },
+  {
+    "name": "Model Hatch",
+    "category": "Rhino",
+    "translation": "模型填充"
+  },
+  {
+    "name": "Model Hatch Line",
+    "category": "Rhino",
+    "translation": "模型填充线"
+  },
+  {
+    "name": "Model Hatch Pattern",
+    "category": "Rhino",
+    "translation": "模型填充图案"
+  },
+  {
+    "name": "Model Linetype",
+    "category": "Rhino",
+    "translation": "模型线型"
+  },
+  {
+    "name": "Query Model Hatch Patterns",
+    "category": "Rhino",
+    "translation": "查询模型填充图案"
+  },
+  {
+    "name": "Query Model Linetypes",
+    "category": "Rhino",
+    "translation": "查询模型线型"
+  },
+  {
+    "name": "Explode Object",
+    "category": "Rhino",
+    "translation": "分解对象"
+  },
+  {
+    "name": "Hide Model Layer",
+    "category": "Rhino",
+    "translation": "隐藏模型图层"
+  },
+  {
+    "name": "Import Model Block Definition",
+    "category": "Rhino",
+    "translation": "导入模型块定义"
+  },
+  {
+    "name": "Model Block Definition",
+    "category": "Rhino",
+    "translation": "模型块定义"
+  },
+  {
+    "name": "Model Block Instance",
+    "category": "Rhino",
+    "translation": "模型块实例"
+  },
+  {
+    "name": "Model Earth Location",
+    "category": "Rhino",
+    "translation": "模型地球定位"
+  },
+  {
+    "name": "Model Layer",
+    "category": "Rhino",
+    "translation": "模型图层"
+  },
+  {
+    "name": "Query Model Block Definitions",
+    "category": "Rhino",
+    "translation": "查询模型块定义"
+  },
+  {
+    "name": "Query Model Layers",
+    "category": "Rhino",
+    "translation": "查询模型图层"
+  },
+  {
+    "name": "Query Model Location",
+    "category": "Rhino",
+    "translation": "查询模型位置"
+  },
+  {
+    "name": "Display Attributes",
+    "category": "Rhino",
+    "translation": "显示属性"
+  },
+  {
+    "name": "Display Colour",
+    "category": "Rhino",
+    "translation": "显示颜色"
+  },
+  {
+    "name": "Drafting Attributes",
+    "category": "Rhino",
+    "translation": "制图属性"
+  },
+  {
+    "name": "Model Object",
+    "category": "Rhino",
+    "translation": "模型对象"
+  },
+  {
+    "name": "Object Display Colour",
+    "category": "Rhino",
+    "translation": "对象显示颜色"
+  },
+  {
+    "name": "Object Linetype",
+    "category": "Rhino",
+    "translation": "对象线型"
+  },
+  {
+    "name": "Print Colour",
+    "category": "Rhino",
+    "translation": "打印颜色"
+  },
+  {
+    "name": "Print Width",
+    "category": "Rhino",
+    "translation": "打印线宽"
+  },
+  {
+    "name": "Query Model Objects",
+    "category": "Rhino",
+    "translation": "查询模型对象"
+  },
+  {
+    "name": "Render Attributes",
+    "category": "Rhino",
+    "translation": "渲染属性"
+  },
+  {
+    "name": "Render Material",
+    "category": "Rhino",
+    "translation": "渲染材质"
+  },
+  {
+    "name": "Viewport Overrides",
+    "category": "Rhino",
+    "translation": "视口覆盖设置"
+  },
+  {
+    "name": "Visibility Attributes",
+    "category": "Rhino",
+    "translation": "可见性属性"
+  },
+  {
+    "name": "Object Display Mode",
+    "category": "Rhino",
+    "translation": "对象显示模式"
+  },
+  {
+    "name": "Object Material",
+    "category": "Rhino",
+    "translation": "对象材质"
+  },
+  {
+    "name": "Object Print Colour",
+    "category": "Rhino",
+    "translation": "对象打印颜色"
+  },
+  {
+    "name": "Object Print Width",
+    "category": "Rhino",
+    "translation": "对象打印线宽"
+  },
+  {
+    "name": "Directional Light",
+    "category": "Rhino",
+    "translation": "平行光"
+  },
+  {
+    "name": "Import Model Environment",
+    "category": "Rhino",
+    "translation": "导入模型环境"
+  },
+  {
+    "name": "Import Model Material",
+    "category": "Rhino",
+    "translation": "导入模型材质"
+  },
+  {
+    "name": "Light Attributes",
+    "category": "Rhino",
+    "translation": "灯光属性"
+  },
+  {
+    "name": "Linear Light",
+    "category": "Rhino",
+    "translation": "线状光"
+  },
+  {
+    "name": "Model Basic Environment",
+    "category": "Rhino",
+    "translation": "模型基本环境"
+  },
+  {
+    "name": "Model Material",
+    "category": "Rhino",
+    "translation": "模型材质"
+  },
+  {
+    "name": "Point Light",
+    "category": "Rhino",
+    "translation": "点光源"
+  },
+  {
+    "name": "Query Model Environments",
+    "category": "Rhino",
+    "translation": "查询模型环境"
+  },
+  {
+    "name": "Query Model Lights",
+    "category": "Rhino",
+    "translation": "查询模型灯光"
+  },
+  {
+    "name": "Query Model Materials",
+    "category": "Rhino",
+    "translation": "查询模型材质"
+  },
+  {
+    "name": "Query Model Textures",
+    "category": "Rhino",
+    "translation": "查询模型纹理"
+  },
+  {
+    "name": "Query Render Options",
+    "category": "Rhino",
+    "translation": "查询渲染选项"
+  },
+  {
+    "name": "Rectangular Light",
+    "category": "Rhino",
+    "translation": "矩形光"
+  },
+  {
+    "name": "Skylight",
+    "category": "Rhino",
+    "translation": "天光"
+  },
+  {
+    "name": "Spotlight",
+    "category": "Rhino",
+    "translation": "聚光灯"
+  },
+  {
+    "name": "Sun",
+    "category": "Rhino",
+    "translation": "太阳"
+  },
+  {
+    "name": "Sun (Manual Control)",
+    "category": "Rhino",
+    "translation": "太阳（手动控制）"
+  },
+  {
+    "name": "Model View",
+    "category": "Rhino",
+    "translation": "模型视图"
+  },
+  {
+    "name": "Model Viewport",
+    "category": "Rhino",
+    "translation": "模型视口"
+  },
+  {
+    "name": "Query Layouts",
+    "category": "Rhino",
+    "translation": "查询布局"
+  },
+  {
+    "name": "Query Named Views",
+    "category": "Rhino",
+    "translation": "查询已命名视图"
+  },
+  {
+    "name": "Query Viewports",
+    "category": "Rhino",
+    "translation": "查询视口"
+  },
+  {
+    "name": "Zoom Extents",
+    "category": "Rhino",
+    "translation": "缩放至全部"
+  },
+  {
+    "name": "Addition",
+    "category": "Scalar",
+    "translation": "加法"
+  },
+  {
+    "name": "Division",
+    "category": "Scalar",
+    "translation": "除法"
+  },
+  {
+    "name": "Modulus",
+    "category": "Scalar",
+    "translation": "取模"
+  },
+  {
+    "name": "Multiplication",
+    "category": "Scalar",
+    "translation": "乘法"
+  },
+  {
+    "name": "Subtraction",
+    "category": "Scalar",
+    "translation": "减法"
+  },
+  {
+    "name": "Logarithm",
+    "category": "Scalar",
+    "translation": "对数"
+  },
+  {
+    "name": "Natural logarithm",
+    "category": "Scalar",
+    "translation": "自然对数"
+  },
+  {
+    "name": "Power",
+    "category": "Scalar",
+    "translation": "乘方"
+  },
+  {
+    "name": "Power of 10",
+    "category": "Scalar",
+    "translation": "10 的幂"
+  },
+  {
+    "name": "Power of 2",
+    "category": "Scalar",
+    "translation": "2 的幂"
+  },
+  {
+    "name": "Power of E",
+    "category": "Scalar",
+    "translation": "e 的幂"
+  },
+  {
+    "name": "ArcCosine",
+    "category": "Scalar",
+    "translation": "反余弦"
+  },
+  {
+    "name": "ArcSine",
+    "category": "Scalar",
+    "translation": "反正弦"
+  },
+  {
+    "name": "ArcTangent",
+    "category": "Scalar",
+    "translation": "反正切"
+  },
+  {
+    "name": "Cosine",
+    "category": "Scalar",
+    "translation": "余弦"
+  },
+  {
+    "name": "Sinc",
+    "category": "Scalar",
+    "translation": "Sinc 函数"
+  },
+  {
+    "name": "Sine",
+    "category": "Scalar",
+    "translation": "正弦"
+  },
+  {
+    "name": "Tangent",
+    "category": "Scalar",
+    "translation": "正切"
+  },
+  {
+    "name": "Mass Addition",
+    "category": "Scalar",
+    "translation": "批量相加"
+  },
+  {
+    "name": "Maximum",
+    "category": "Scalar",
+    "translation": "最大值"
+  },
+  {
+    "name": "Mean",
+    "category": "Scalar",
+    "translation": "均值"
+  },
+  {
+    "name": "Minimum",
+    "category": "Scalar",
+    "translation": "最小值"
+  },
+  {
+    "name": "Truncate",
+    "category": "Scalar",
+    "translation": "截尾"
+  },
+  {
+    "name": "Combine Data",
+    "category": "Sets",
+    "translation": "合并数据"
+  },
+  {
+    "name": "Cross Reference",
+    "category": "Sets",
+    "translation": "交叉引用"
+  },
+  {
+    "name": "Dispatch",
+    "category": "Sets",
+    "translation": "分流"
+  },
+  {
+    "name": "Insert Items",
+    "category": "Sets",
+    "translation": "插入项"
+  },
+  {
+    "name": "Item Index",
+    "category": "Sets",
+    "translation": "项索引"
+  },
+  {
+    "name": "List Item",
+    "category": "Sets",
+    "translation": "列表项"
+  },
+  {
+    "name": "List Length",
+    "category": "Sets",
+    "translation": "列表长度"
+  },
+  {
+    "name": "List item [OBSOLETE]",
+    "category": "Sets",
+    "translation": "列表项（已弃用）"
+  },
+  {
+    "name": "Longest List",
+    "category": "Sets",
+    "translation": "最长列表"
+  },
+  {
+    "name": "Null Item",
+    "category": "Sets",
+    "translation": "空项检测"
+  },
+  {
+    "name": "Partition List",
+    "category": "Sets",
+    "translation": "分段列表"
+  },
+  {
+    "name": "Pick'n'Choose",
+    "category": "Sets",
+    "translation": "按模式挑选"
+  },
+  {
+    "name": "Replace Items",
+    "category": "Sets",
+    "translation": "替换项"
+  },
+  {
+    "name": "Replace Nulls",
+    "category": "Sets",
+    "translation": "替换空值"
+  },
+  {
+    "name": "Reverse List",
+    "category": "Sets",
+    "translation": "反转列表"
+  },
+  {
+    "name": "Shift List",
+    "category": "Sets",
+    "translation": "偏移列表"
+  },
+  {
+    "name": "Shortest List",
+    "category": "Sets",
+    "translation": "最短列表"
+  },
+  {
+    "name": "Sift Pattern",
+    "category": "Sets",
+    "translation": "按模式筛分"
+  },
+  {
+    "name": "Sort List",
+    "category": "Sets",
+    "translation": "列表排序"
+  },
+  {
+    "name": "Split List",
+    "category": "Sets",
+    "translation": "拆分列表"
+  },
+  {
+    "name": "Sub List",
+    "category": "Sets",
+    "translation": "子列表"
+  },
+  {
+    "name": "Weave",
+    "category": "Sets",
+    "translation": "编织"
+  },
+  {
+    "name": "Char Sequence",
+    "category": "Sets",
+    "translation": "字符序列"
+  },
+  {
+    "name": "Cull Index",
+    "category": "Sets",
+    "translation": "按索引剔除"
+  },
+  {
+    "name": "Cull Nth",
+    "category": "Sets",
+    "translation": "每隔 N 项剔除"
+  },
+  {
+    "name": "Cull Pattern",
+    "category": "Sets",
+    "translation": "按模式剔除"
+  },
+  {
+    "name": "Duplicate Data",
+    "category": "Sets",
+    "translation": "复制数据"
+  },
+  {
+    "name": "Duplicate data [OBSOLETE]",
+    "category": "Sets",
+    "translation": "复制数据（已弃用）"
+  },
+  {
+    "name": "Fibonacci",
+    "category": "Sets",
+    "translation": "斐波那契数列"
+  },
+  {
+    "name": "Jitter",
+    "category": "Sets",
+    "translation": "打乱顺序"
+  },
+  {
+    "name": "Random",
+    "category": "Sets",
+    "translation": "随机数"
+  },
+  {
+    "name": "Random Reduce",
+    "category": "Sets",
+    "translation": "随机删减"
+  },
+  {
+    "name": "RandomEx",
+    "category": "Sets",
+    "translation": "随机数（扩展）"
+  },
+  {
+    "name": "Range",
+    "category": "Sets",
+    "translation": "范围等分"
+  },
+  {
+    "name": "Repeat Data",
+    "category": "Sets",
+    "translation": "重复数据"
+  },
+  {
+    "name": "Sequence",
+    "category": "Sets",
+    "translation": "自定义序列"
+  },
+  {
+    "name": "Series",
+    "category": "Sets",
+    "translation": "等差数列"
+  },
+  {
+    "name": "Split [OBSOLETE]",
+    "category": "Sets",
+    "translation": "拆分（已弃用）"
+  },
+  {
+    "name": "Stack Data",
+    "category": "Sets",
+    "translation": "堆叠数据"
+  },
+  {
+    "name": "Carthesian Product",
+    "category": "Sets",
+    "translation": "笛卡尔积"
+  },
+  {
+    "name": "Create Set",
+    "category": "Sets",
+    "translation": "创建集合"
+  },
+  {
+    "name": "Delete Consecutive",
+    "category": "Sets",
+    "translation": "删除连续重复"
+  },
+  {
+    "name": "Disjoint",
+    "category": "Sets",
+    "translation": "不相交判断"
+  },
+  {
+    "name": "Find similar member",
+    "category": "Sets",
+    "translation": "查找相似成员"
+  },
+  {
+    "name": "Key/Value Search",
+    "category": "Sets",
+    "translation": "键值查找"
+  },
+  {
+    "name": "Member Index",
+    "category": "Sets",
+    "translation": "成员索引"
+  },
+  {
+    "name": "Replace Members",
+    "category": "Sets",
+    "translation": "替换成员"
+  },
+  {
+    "name": "Set Difference",
+    "category": "Sets",
+    "translation": "差集"
+  },
+  {
+    "name": "Set Difference (S)",
+    "category": "Sets",
+    "translation": "对称差集"
+  },
+  {
+    "name": "Set Intersection",
+    "category": "Sets",
+    "translation": "交集"
+  },
+  {
+    "name": "Set Majority",
+    "category": "Sets",
+    "translation": "多数集"
+  },
+  {
+    "name": "Set Union",
+    "category": "Sets",
+    "translation": "并集"
+  },
+  {
+    "name": "SubSet",
+    "category": "Sets",
+    "translation": "子集判断"
+  },
+  {
+    "name": "Separate List [OBSOLETE]",
+    "category": "Sets",
+    "translation": "分离列表（已弃用）"
+  },
+  {
+    "name": "Characters",
+    "category": "Sets",
+    "translation": "拆分字符"
+  },
+  {
+    "name": "Concatenate",
+    "category": "Sets",
+    "translation": "连接字符串"
+  },
+  {
+    "name": "Format",
+    "category": "Sets",
+    "translation": "格式化文本"
+  },
+  {
+    "name": "Match Text",
+    "category": "Sets",
+    "translation": "文本匹配"
+  },
+  {
+    "name": "Replace Text",
+    "category": "Sets",
+    "translation": "替换文本"
+  },
+  {
+    "name": "Sort Text",
+    "category": "Sets",
+    "translation": "文本排序"
+  },
+  {
+    "name": "Text Case",
+    "category": "Sets",
+    "translation": "大小写转换"
+  },
+  {
+    "name": "Text Distance",
+    "category": "Sets",
+    "translation": "文本编辑距离"
+  },
+  {
+    "name": "Text Fragment",
+    "category": "Sets",
+    "translation": "截取文本"
+  },
+  {
+    "name": "Text Join",
+    "category": "Sets",
+    "translation": "合并文本"
+  },
+  {
+    "name": "Text Length",
+    "category": "Sets",
+    "translation": "文本长度"
+  },
+  {
+    "name": "Text On Surface",
+    "category": "Sets",
+    "translation": "曲面上文字"
+  },
+  {
+    "name": "Text Split",
+    "category": "Sets",
+    "translation": "分割文本"
+  },
+  {
+    "name": "Text Trim",
+    "category": "Sets",
+    "translation": "修剪文本首尾"
+  },
+  {
+    "name": "Clean Tree",
+    "category": "Sets",
+    "translation": "清理数据树"
+  },
+  {
+    "name": "Construct Path",
+    "category": "Sets",
+    "translation": "构造路径"
+  },
+  {
+    "name": "Deconstruct Path",
+    "category": "Sets",
+    "translation": "分解路径"
+  },
+  {
+    "name": "Entwine",
+    "category": "Sets",
+    "translation": "组合为树"
+  },
+  {
+    "name": "Explode Tree",
+    "category": "Sets",
+    "translation": "拆分数据树"
+  },
+  {
+    "name": "Flatten Tree",
+    "category": "Sets",
+    "translation": "拍平数据树"
+  },
+  {
+    "name": "Flip Matrix",
+    "category": "Sets",
+    "translation": "翻转矩阵"
+  },
+  {
+    "name": "Graft Tree",
+    "category": "Sets",
+    "translation": "嫁接数据树"
+  },
+  {
+    "name": "Match Tree",
+    "category": "Sets",
+    "translation": "匹配数据树"
+  },
+  {
+    "name": "Merge",
+    "category": "Sets",
+    "translation": "合并"
+  },
+  {
+    "name": "Merge 03",
+    "category": "Sets",
+    "translation": "合并 03"
+  },
+  {
+    "name": "Merge 04",
+    "category": "Sets",
+    "translation": "合并 04"
+  },
+  {
+    "name": "Merge 05",
+    "category": "Sets",
+    "translation": "合并 05"
+  },
+  {
+    "name": "Merge 06",
+    "category": "Sets",
+    "translation": "合并 06"
+  },
+  {
+    "name": "Merge 08",
+    "category": "Sets",
+    "translation": "合并 08"
+  },
+  {
+    "name": "Merge 10",
+    "category": "Sets",
+    "translation": "合并 10"
+  },
+  {
+    "name": "Merge Multiple",
+    "category": "Sets",
+    "translation": "多路合并"
+  },
+  {
+    "name": "Null Check",
+    "category": "Sets",
+    "translation": "空值检查"
+  },
+  {
+    "name": "Path Compare",
+    "category": "Sets",
+    "translation": "路径比较"
+  },
+  {
+    "name": "Path Mapper",
+    "category": "Sets",
+    "translation": "路径映射器"
+  },
+  {
+    "name": "Prune Tree",
+    "category": "Sets",
+    "translation": "修剪分支"
+  },
+  {
+    "name": "Relative Item",
+    "category": "Sets",
+    "translation": "相对项"
+  },
+  {
+    "name": "Relative Items",
+    "category": "Sets",
+    "translation": "相对多树项"
+  },
+  {
+    "name": "Replace Paths",
+    "category": "Sets",
+    "translation": "替换路径"
+  },
+  {
+    "name": "Shift Paths",
+    "category": "Sets",
+    "translation": "偏移路径"
+  },
+  {
+    "name": "Simplify Tree",
+    "category": "Sets",
+    "translation": "简化数据树"
+  },
+  {
+    "name": "Split Tree",
+    "category": "Sets",
+    "translation": "分割数据树"
+  },
+  {
+    "name": "Stream Filter",
+    "category": "Sets",
+    "translation": "数据流筛选器"
+  },
+  {
+    "name": "Stream Gate",
+    "category": "Sets",
+    "translation": "数据流分流闸"
+  },
+  {
+    "name": "Tree Branch",
+    "category": "Sets",
+    "translation": "提取树分支"
+  },
+  {
+    "name": "Tree Item",
+    "category": "Sets",
+    "translation": "提取树项"
+  },
+  {
+    "name": "Tree Statistics",
+    "category": "Sets",
+    "translation": "数据树统计"
+  },
+  {
+    "name": "Trim Tree",
+    "category": "Sets",
+    "translation": "收缩数据树层级"
+  },
+  {
+    "name": "Unflatten Tree",
+    "category": "Sets",
+    "translation": "还原数据树"
+  },
+  {
+    "name": "Area",
+    "category": "Surface",
+    "translation": "面积"
+  },
+  {
+    "name": "Area Moments",
+    "category": "Surface",
+    "translation": "面积矩"
+  },
+  {
+    "name": "Box Corners",
+    "category": "Surface",
+    "translation": "包围盒角点"
+  },
+  {
+    "name": "Box Properties",
+    "category": "Surface",
+    "translation": "长方体属性"
+  },
+  {
+    "name": "Brep Area",
+    "category": "Surface",
+    "translation": "Brep 面积"
+  },
+  {
+    "name": "Brep Area Moments",
+    "category": "Surface",
+    "translation": "Brep 面积矩"
+  },
+  {
+    "name": "Brep Closest Point",
+    "category": "Surface",
+    "translation": "Brep 最近点"
+  },
+  {
+    "name": "Brep Edges",
+    "category": "Surface",
+    "translation": "Brep 边缘"
+  },
+  {
+    "name": "Brep Topology",
+    "category": "Surface",
+    "translation": "Brep 拓扑"
+  },
+  {
+    "name": "Brep Volume",
+    "category": "Surface",
+    "translation": "Brep 体积"
+  },
+  {
+    "name": "Brep Volume Moments",
+    "category": "Surface",
+    "translation": "Brep 体积矩"
+  },
+  {
+    "name": "Brep Wireframe",
+    "category": "Surface",
+    "translation": "Brep 线框"
+  },
+  {
+    "name": "Deconstruct Box",
+    "category": "Surface",
+    "translation": "分解长方体"
+  },
+  {
+    "name": "Deconstruct Brep",
+    "category": "Surface",
+    "translation": "分解 Brep"
+  },
+  {
+    "name": "Dimensions",
+    "category": "Surface",
+    "translation": "曲面尺寸"
+  },
+  {
+    "name": "Evaluate Box",
+    "category": "Surface",
+    "translation": "长方体求值"
+  },
+  {
+    "name": "Evaluate Surface",
+    "category": "Surface",
+    "translation": "曲面求值"
+  },
+  {
+    "name": "Is Planar",
+    "category": "Surface",
+    "translation": "平面判断"
+  },
+  {
+    "name": "Osculating Circles",
+    "category": "Surface",
+    "translation": "密切圆"
+  },
+  {
+    "name": "Point In Brep",
+    "category": "Surface",
+    "translation": "点在 Brep 内判断"
+  },
+  {
+    "name": "Point In Breps",
+    "category": "Surface",
+    "translation": "点在多 Brep 内判断"
+  },
+  {
+    "name": "Point In Trim",
+    "category": "Surface",
+    "translation": "点在修剪面内判断"
+  },
+  {
+    "name": "Principal Curvature",
+    "category": "Surface",
+    "translation": "主曲率"
+  },
+  {
+    "name": "Shape In Brep",
+    "category": "Surface",
+    "translation": "形体在 Brep 内判断"
+  },
+  {
+    "name": "Surface Closest Point",
+    "category": "Surface",
+    "translation": "曲面最近点"
+  },
+  {
+    "name": "Surface Curvature",
+    "category": "Surface",
+    "translation": "曲面曲率"
+  },
+  {
+    "name": "Surface Inflection",
+    "category": "Surface",
+    "translation": "曲面反曲"
+  },
+  {
+    "name": "Surface Points",
+    "category": "Surface",
+    "translation": "曲面控制点"
+  },
+  {
+    "name": "Volume",
+    "category": "Surface",
+    "translation": "体积"
+  },
+  {
+    "name": "Volume Moments",
+    "category": "Surface",
+    "translation": "体积矩"
+  },
+  {
+    "name": "4Point Surface",
+    "category": "Surface",
+    "translation": "四点曲面"
+  },
+  {
+    "name": "Boundary Surfaces",
+    "category": "Surface",
+    "translation": "边界曲面"
+  },
+  {
+    "name": "Control Point Loft",
+    "category": "Surface",
+    "translation": "控制点放样"
+  },
+  {
+    "name": "Edge Surface",
+    "category": "Surface",
+    "translation": "边缘曲面"
+  },
+  {
+    "name": "Extrude",
+    "category": "Surface",
+    "translation": "挤出"
+  },
+  {
+    "name": "Extrude Along",
+    "category": "Surface",
+    "translation": "沿曲线挤出"
+  },
+  {
+    "name": "Extrude Angled",
+    "category": "Surface",
+    "translation": "带角度挤出"
+  },
+  {
+    "name": "Extrude Linear",
+    "category": "Surface",
+    "translation": "直线挤出"
+  },
+  {
+    "name": "Extrude Point",
+    "category": "Surface",
+    "translation": "挤出至点"
+  },
+  {
+    "name": "Fit Loft",
+    "category": "Surface",
+    "translation": "拟合放样"
+  },
+  {
+    "name": "Fragment Patch",
+    "category": "Surface",
+    "translation": "分片嵌面"
+  },
+  {
+    "name": "Loft",
+    "category": "Surface",
+    "translation": "放样"
+  },
+  {
+    "name": "Loft Options",
+    "category": "Surface",
+    "translation": "放样选项"
+  },
+  {
+    "name": "Network Surface",
+    "category": "Surface",
+    "translation": "网线曲面"
+  },
+  {
+    "name": "Patch",
+    "category": "Surface",
+    "translation": "嵌面"
+  },
+  {
+    "name": "Pipe",
+    "category": "Surface",
+    "translation": "圆管"
+  },
+  {
+    "name": "Pipe Variable",
+    "category": "Surface",
+    "translation": "变径圆管"
+  },
+  {
+    "name": "Rail Revolution",
+    "category": "Surface",
+    "translation": "沿轨旋转"
+  },
+  {
+    "name": "Revolution",
+    "category": "Surface",
+    "translation": "旋转成型"
+  },
+  {
+    "name": "Ruled Surface",
+    "category": "Surface",
+    "translation": "直纹曲面"
+  },
+  {
+    "name": "Sum Surface",
+    "category": "Surface",
+    "translation": "叠加曲面"
+  },
+  {
+    "name": "Surface From Points",
+    "category": "Surface",
+    "translation": "点阵生成曲面"
+  },
+  {
+    "name": "Sweep1",
+    "category": "Surface",
+    "translation": "单轨扫掠"
+  },
+  {
+    "name": "Sweep2",
+    "category": "Surface",
+    "translation": "双轨扫掠"
+  },
+  {
+    "name": "Bounding Box",
+    "category": "Surface",
+    "translation": "包围盒"
+  },
+  {
+    "name": "Bounding Box [OBSOLETE]",
+    "category": "Surface",
+    "translation": "包围盒（已弃用）"
+  },
+  {
+    "name": "Box 2Pt",
+    "category": "Surface",
+    "translation": "两点长方体"
+  },
+  {
+    "name": "Box 2Pt [OBSOLETE]",
+    "category": "Surface",
+    "translation": "两点长方体（已弃用）"
+  },
+  {
+    "name": "Box Rectangle",
+    "category": "Surface",
+    "translation": "矩形长方体"
+  },
+  {
+    "name": "Center Box",
+    "category": "Surface",
+    "translation": "中心长方体"
+  },
+  {
+    "name": "Cone",
+    "category": "Surface",
+    "translation": "圆锥"
+  },
+  {
+    "name": "Cone [OBSOLETE]",
+    "category": "Surface",
+    "translation": "圆锥（已弃用）"
+  },
+  {
+    "name": "Cylinder",
+    "category": "Surface",
+    "translation": "圆柱"
+  },
+  {
+    "name": "Domain Box",
+    "category": "Surface",
+    "translation": "区间长方体"
+  },
+  {
+    "name": "Plane Surface",
+    "category": "Surface",
+    "translation": "平面曲面"
+  },
+  {
+    "name": "Plane Through Box",
+    "category": "Surface",
+    "translation": "过长方体的平面"
+  },
+  {
+    "name": "Plane Through Shape",
+    "category": "Surface",
+    "translation": "过形体的平面"
+  },
+  {
+    "name": "Quad Sphere",
+    "category": "Surface",
+    "translation": "四边面球体"
+  },
+  {
+    "name": "Sphere",
+    "category": "Surface",
+    "translation": "球体"
+  },
+  {
+    "name": "Sphere 4Pt",
+    "category": "Surface",
+    "translation": "四点球体"
+  },
+  {
+    "name": "Sphere Fit",
+    "category": "Surface",
+    "translation": "拟合球体"
+  },
+  {
+    "name": "Mesh from SubD",
+    "category": "Surface",
+    "translation": "SubD 转网格"
+  },
+  {
+    "name": "Set SubD Edge Sharpness",
+    "category": "Surface",
+    "translation": "设置 SubD 边锐度"
+  },
+  {
+    "name": "SubD Box",
+    "category": "Surface",
+    "translation": "SubD 长方体"
+  },
+  {
+    "name": "SubD Control Polygon",
+    "category": "Surface",
+    "translation": "SubD 控制多边形"
+  },
+  {
+    "name": "SubD Edge Sharpness",
+    "category": "Surface",
+    "translation": "SubD 边锐度"
+  },
+  {
+    "name": "SubD Edge Tags",
+    "category": "Surface",
+    "translation": "SubD 边标记"
+  },
+  {
+    "name": "SubD Edges",
+    "category": "Surface",
+    "translation": "SubD 边"
+  },
+  {
+    "name": "SubD Faces",
+    "category": "Surface",
+    "translation": "SubD 面"
+  },
+  {
+    "name": "SubD To Brep",
+    "category": "Surface",
+    "translation": "SubD 转 Brep"
+  },
+  {
+    "name": "SubD Vertex Tags",
+    "category": "Surface",
+    "translation": "SubD 顶点标记"
+  },
+  {
+    "name": "SubD Vertices",
+    "category": "Surface",
+    "translation": "SubD 顶点"
+  },
+  {
+    "name": "SubD from Mesh",
+    "category": "Surface",
+    "translation": "网格转 SubD"
+  },
+  {
+    "name": "Brep Join",
+    "category": "Surface",
+    "translation": "组合 Brep"
+  },
+  {
+    "name": "Cap Holes",
+    "category": "Surface",
+    "translation": "封闭孔洞"
+  },
+  {
+    "name": "Cap Holes Ex",
+    "category": "Surface",
+    "translation": "封闭孔洞（扩展）"
+  },
+  {
+    "name": "Closed Edges",
+    "category": "Surface",
+    "translation": "闭合边"
+  },
+  {
+    "name": "Convex Edges",
+    "category": "Surface",
+    "translation": "凸边检测"
+  },
+  {
+    "name": "Copy Trim",
+    "category": "Surface",
+    "translation": "复制修剪"
+  },
+  {
+    "name": "Divide Surface",
+    "category": "Surface",
+    "translation": "细分曲面取点"
+  },
+  {
+    "name": "Divide Surface [OBSOLETE]",
+    "category": "Surface",
+    "translation": "细分曲面取点（已弃用）"
+  },
+  {
+    "name": "Edges from Directions",
+    "category": "Surface",
+    "translation": "按方向选边"
+  },
+  {
+    "name": "Edges from Faces",
+    "category": "Surface",
+    "translation": "按面选边"
+  },
+  {
+    "name": "Edges from Length",
+    "category": "Surface",
+    "translation": "按长度选边"
+  },
+  {
+    "name": "Edges from Linearity",
+    "category": "Surface",
+    "translation": "按直线度选边"
+  },
+  {
+    "name": "Edges from Points",
+    "category": "Surface",
+    "translation": "按点选边"
+  },
+  {
+    "name": "Fillet Edge",
+    "category": "Surface",
+    "translation": "边缘圆角"
+  },
+  {
+    "name": "Flip",
+    "category": "Surface",
+    "translation": "翻转曲面"
+  },
+  {
+    "name": "Isotrim",
+    "category": "Surface",
+    "translation": "提取子曲面"
+  },
+  {
+    "name": "Merge Faces",
+    "category": "Surface",
+    "translation": "合并面"
+  },
+  {
+    "name": "Offset Surface",
+    "category": "Surface",
+    "translation": "偏移曲面"
+  },
+  {
+    "name": "Offset Surface Loose",
+    "category": "Surface",
+    "translation": "松弛偏移曲面"
+  },
+  {
+    "name": "Retrim",
+    "category": "Surface",
+    "translation": "重新修剪"
+  },
+  {
+    "name": "Reverse Surface",
+    "category": "Surface",
+    "translation": "反转曲面"
+  },
+  {
+    "name": "Surface Frames",
+    "category": "Surface",
+    "translation": "曲面标架"
+  },
+  {
+    "name": "Surface Frames [OBSOLETE]",
+    "category": "Surface",
+    "translation": "曲面标架（已弃用）"
+  },
+  {
+    "name": "Transpose Surface",
+    "category": "Surface",
+    "translation": "转置曲面"
+  },
+  {
+    "name": "Untrim",
+    "category": "Surface",
+    "translation": "取消修剪"
+  },
+  {
+    "name": "Box Mapping",
+    "category": "Transform",
+    "translation": "长方体映射"
+  },
+  {
+    "name": "Camera Obscura",
+    "category": "Transform",
+    "translation": "暗箱成像"
+  },
+  {
+    "name": "Orient Direction",
+    "category": "Transform",
+    "translation": "按方向定位"
+  },
+  {
+    "name": "Project",
+    "category": "Transform",
+    "translation": "投影"
+  },
+  {
+    "name": "Project Along",
+    "category": "Transform",
+    "translation": "沿方向投影"
+  },
+  {
+    "name": "Rectangle Mapping",
+    "category": "Transform",
+    "translation": "矩形映射"
+  },
+  {
+    "name": "Scale",
+    "category": "Transform",
+    "translation": "缩放"
+  },
+  {
+    "name": "Scale NU",
+    "category": "Transform",
+    "translation": "非等比缩放"
+  },
+  {
+    "name": "Shear",
+    "category": "Transform",
+    "translation": "错切"
+  },
+  {
+    "name": "Shear Angle",
+    "category": "Transform",
+    "translation": "按角度错切"
+  },
+  {
+    "name": "Triangle Mapping",
+    "category": "Transform",
+    "translation": "三角形映射"
+  },
+  {
+    "name": "Curve Array",
+    "category": "Transform",
+    "translation": "沿曲线阵列"
+  },
+  {
+    "name": "Kaleidoscope",
+    "category": "Transform",
+    "translation": "万花筒"
+  },
+  {
+    "name": "Linear Array",
+    "category": "Transform",
+    "translation": "线性阵列"
+  },
+  {
+    "name": "Polar Array",
+    "category": "Transform",
+    "translation": "环形阵列"
+  },
+  {
+    "name": "Rectangular Array",
+    "category": "Transform",
+    "translation": "矩形阵列"
+  },
+  {
+    "name": "Mirror",
+    "category": "Transform",
+    "translation": "镜像"
+  },
+  {
+    "name": "Move",
+    "category": "Transform",
+    "translation": "移动"
+  },
+  {
+    "name": "Move Away From",
+    "category": "Transform",
+    "translation": "远离移动"
+  },
+  {
+    "name": "Move To Plane",
+    "category": "Transform",
+    "translation": "移至平面"
+  },
+  {
+    "name": "Orient",
+    "category": "Transform",
+    "translation": "定位"
+  },
+  {
+    "name": "Rotate",
+    "category": "Transform",
+    "translation": "旋转"
+  },
+  {
+    "name": "Rotate 3D",
+    "category": "Transform",
+    "translation": "三维旋转"
+  },
+  {
+    "name": "Rotate Axis",
+    "category": "Transform",
+    "translation": "绕轴旋转"
+  },
+  {
+    "name": "Rotate Axis [OBSOLETE]",
+    "category": "Transform",
+    "translation": "绕轴旋转（已弃用）"
+  },
+  {
+    "name": "Rotate Direction",
+    "category": "Transform",
+    "translation": "按方向旋转"
+  },
+  {
+    "name": "Sanity XForm",
+    "category": "Transform",
+    "translation": "变换检查"
+  },
+  {
+    "name": "Bend Deform",
+    "category": "Transform",
+    "translation": "弯曲变形"
+  },
+  {
+    "name": "Blend Box",
+    "category": "Transform",
+    "translation": "混接长方体"
+  },
+  {
+    "name": "Box Morph",
+    "category": "Transform",
+    "translation": "长方体变形"
+  },
+  {
+    "name": "Flow",
+    "category": "Transform",
+    "translation": "沿曲线流动"
+  },
+  {
+    "name": "Maelstrom",
+    "category": "Transform",
+    "translation": "漩涡变形"
+  },
+  {
+    "name": "Map to Surface",
+    "category": "Transform",
+    "translation": "映射至曲面"
+  },
+  {
+    "name": "Mirror Curve",
+    "category": "Transform",
+    "translation": "沿曲线镜像"
+  },
+  {
+    "name": "Mirror Surface",
+    "category": "Transform",
+    "translation": "沿曲面镜像"
+  },
+  {
+    "name": "Point Deform",
+    "category": "Transform",
+    "translation": "点变形"
+  },
+  {
+    "name": "Spatial Deform",
+    "category": "Transform",
+    "translation": "空间变形"
+  },
+  {
+    "name": "Spatial Deform (custom)",
+    "category": "Transform",
+    "translation": "空间变形（自定义）"
+  },
+  {
+    "name": "Splop",
+    "category": "Transform",
+    "translation": "沿面缠绕变形"
+  },
+  {
+    "name": "Sporph",
+    "category": "Transform",
+    "translation": "曲面间变形"
+  },
+  {
+    "name": "Stretch",
+    "category": "Transform",
+    "translation": "拉伸"
+  },
+  {
+    "name": "Surface Box",
+    "category": "Transform",
+    "translation": "曲面盒"
+  },
+  {
+    "name": "Surface Morph",
+    "category": "Transform",
+    "translation": "曲面变形"
+  },
+  {
+    "name": "Taper",
+    "category": "Transform",
+    "translation": "锥化"
+  },
+  {
+    "name": "Twist",
+    "category": "Transform",
+    "translation": "扭转"
+  },
+  {
+    "name": "Twisted Box",
+    "category": "Transform",
+    "translation": "扭曲长方体"
+  },
+  {
+    "name": "Compound",
+    "category": "Transform",
+    "translation": "复合变换"
+  },
+  {
+    "name": "Group",
+    "category": "Transform",
+    "translation": "编组"
+  },
+  {
+    "name": "Inverse Transform",
+    "category": "Transform",
+    "translation": "逆变换"
+  },
+  {
+    "name": "Merge Group",
+    "category": "Transform",
+    "translation": "合并组"
+  },
+  {
+    "name": "Named Group",
+    "category": "Transform",
+    "translation": "命名组"
+  },
+  {
+    "name": "Split",
+    "category": "Transform",
+    "translation": "拆解变换"
+  },
+  {
+    "name": "Split Group",
+    "category": "Transform",
+    "translation": "拆分组"
+  },
+  {
+    "name": "Transform",
+    "category": "Transform",
+    "translation": "变换"
+  },
+  {
+    "name": "Transform Matrix",
+    "category": "Transform",
+    "translation": "矩阵变换"
+  },
+  {
+    "name": "Ungroup",
+    "category": "Transform",
+    "translation": "解组"
+  },
+  {
+    "name": "Blend Colours",
+    "category": "Vector",
+    "translation": "混合颜色"
+  },
+  {
+    "name": "Multiplication",
+    "category": "Vector",
+    "translation": "颜色乘法"
+  },
+  {
+    "name": "Subtraction",
+    "category": "Vector",
+    "translation": "颜色减法"
+  },
+  {
+    "name": "Break Field",
+    "category": "Vector",
+    "translation": "分解场"
+  },
+  {
+    "name": "Direction Display",
+    "category": "Vector",
+    "translation": "场方向显示"
+  },
+  {
+    "name": "Evaluate Field",
+    "category": "Vector",
+    "translation": "场求值"
+  },
+  {
+    "name": "Field Line",
+    "category": "Vector",
+    "translation": "场线"
+  },
+  {
+    "name": "Line Charge",
+    "category": "Vector",
+    "translation": "线电荷场"
+  },
+  {
+    "name": "Merge Fields",
+    "category": "Vector",
+    "translation": "合并场"
+  },
+  {
+    "name": "Perpendicular Display",
+    "category": "Vector",
+    "translation": "垂直显示"
+  },
+  {
+    "name": "Point Charge",
+    "category": "Vector",
+    "translation": "点电荷场"
+  },
+  {
+    "name": "Scalar Display",
+    "category": "Vector",
+    "translation": "标量显示"
+  },
+  {
+    "name": "Spin Force",
+    "category": "Vector",
+    "translation": "旋转力场"
+  },
+  {
+    "name": "Tensor Display",
+    "category": "Vector",
+    "translation": "张量显示"
+  },
+  {
+    "name": "Vector Force",
+    "category": "Vector",
+    "translation": "向量力场"
+  },
+  {
+    "name": "Freeform Cloud",
+    "category": "Vector",
+    "translation": "自由形状点云"
+  },
+  {
+    "name": "Hexagonal",
+    "category": "Vector",
+    "translation": "六边形网格阵列"
+  },
+  {
+    "name": "Populate 2D",
+    "category": "Vector",
+    "translation": "二维随机布点"
+  },
+  {
+    "name": "Populate Geometry",
+    "category": "Vector",
+    "translation": "几何内随机布点"
+  },
+  {
+    "name": "Radial",
+    "category": "Vector",
+    "translation": "径向网格"
+  },
+  {
+    "name": "Rectangular",
+    "category": "Vector",
+    "translation": "矩形网格"
+  },
+  {
+    "name": "Spherical Cloud",
+    "category": "Vector",
+    "translation": "球形点云"
+  },
+  {
+    "name": "Square",
+    "category": "Vector",
+    "translation": "方形网格"
+  },
+  {
+    "name": "Triangular",
+    "category": "Vector",
+    "translation": "三角形网格阵列"
+  },
+  {
+    "name": "Adjust Plane",
+    "category": "Vector",
+    "translation": "调整平面"
+  },
+  {
+    "name": "Align Plane",
+    "category": "Vector",
+    "translation": "对齐平面"
+  },
+  {
+    "name": "Align Planes",
+    "category": "Vector",
+    "translation": "批量对齐平面"
+  },
+  {
+    "name": "Construct Plane",
+    "category": "Vector",
+    "translation": "构造平面"
+  },
+  {
+    "name": "Deconstruct Plane",
+    "category": "Vector",
+    "translation": "分解平面"
+  },
+  {
+    "name": "Flip Plane",
+    "category": "Vector",
+    "translation": "翻转平面"
+  },
+  {
+    "name": "Line + Line",
+    "category": "Vector",
+    "translation": "两线定平面"
+  },
+  {
+    "name": "Line + Pt",
+    "category": "Vector",
+    "translation": "线与点定平面"
+  },
+  {
+    "name": "Plane 3Pt",
+    "category": "Vector",
+    "translation": "三点定平面"
+  },
+  {
+    "name": "Plane Closest Point",
+    "category": "Vector",
+    "translation": "平面最近点"
+  },
+  {
+    "name": "Plane Coordinates",
+    "category": "Vector",
+    "translation": "平面坐标"
+  },
+  {
+    "name": "Plane Fit",
+    "category": "Vector",
+    "translation": "拟合平面"
+  },
+  {
+    "name": "Plane Normal",
+    "category": "Vector",
+    "translation": "法向平面"
+  },
+  {
+    "name": "Plane Offset",
+    "category": "Vector",
+    "translation": "偏移平面"
+  },
+  {
+    "name": "Plane Origin",
+    "category": "Vector",
+    "translation": "设置平面原点"
+  },
+  {
+    "name": "Rotate Plane",
+    "category": "Vector",
+    "translation": "旋转平面"
+  },
+  {
+    "name": "XY Plane",
+    "category": "Vector",
+    "translation": "XY 平面"
+  },
+  {
+    "name": "XZ Plane",
+    "category": "Vector",
+    "translation": "XZ 平面"
+  },
+  {
+    "name": "YZ Plane",
+    "category": "Vector",
+    "translation": "YZ 平面"
+  },
+  {
+    "name": "Barycentric",
+    "category": "Vector",
+    "translation": "重心坐标点"
+  },
+  {
+    "name": "Closest Point",
+    "category": "Vector",
+    "translation": "最近点"
+  },
+  {
+    "name": "Closest Points",
+    "category": "Vector",
+    "translation": "多个最近点"
+  },
+  {
+    "name": "Construct Point",
+    "category": "Vector",
+    "translation": "构造点"
+  },
+  {
+    "name": "Coordinate Mask",
+    "category": "Vector",
+    "translation": "坐标掩码"
+  },
+  {
+    "name": "Cull Duplicates",
+    "category": "Vector",
+    "translation": "剔除重复点"
+  },
+  {
+    "name": "Deconstruct",
+    "category": "Vector",
+    "translation": "分解点"
+  },
+  {
+    "name": "Deconstruct Point",
+    "category": "Vector",
+    "translation": "分解点"
+  },
+  {
+    "name": "Distance",
+    "category": "Vector",
+    "translation": "距离"
+  },
+  {
+    "name": "Grid Hexagonal [OBSOLETE]",
+    "category": "Vector",
+    "translation": "六边形网格（已弃用）"
+  },
+  {
+    "name": "Grid Rectangular [OBSOLETE]",
+    "category": "Vector",
+    "translation": "矩形网格（已弃用）"
+  },
+  {
+    "name": "Numbers to Points",
+    "category": "Vector",
+    "translation": "数值转点"
+  },
+  {
+    "name": "Point Cloud Attributes",
+    "category": "Vector",
+    "translation": "点云属性"
+  },
+  {
+    "name": "Point Cloud Closest Point",
+    "category": "Vector",
+    "translation": "点云最近点"
+  },
+  {
+    "name": "Point Cylindrical",
+    "category": "Vector",
+    "translation": "柱坐标点"
+  },
+  {
+    "name": "Point Groups",
+    "category": "Vector",
+    "translation": "点分组"
+  },
+  {
+    "name": "Point Oriented",
+    "category": "Vector",
+    "translation": "平面定位点"
+  },
+  {
+    "name": "Point Polar",
+    "category": "Vector",
+    "translation": "极坐标点"
+  },
+  {
+    "name": "Points to Numbers",
+    "category": "Vector",
+    "translation": "点转数值"
+  },
+  {
+    "name": "Project Point",
+    "category": "Vector",
+    "translation": "投影点"
+  },
+  {
+    "name": "Pull Point",
+    "category": "Vector",
+    "translation": "拉回点"
+  },
+  {
+    "name": "Reduce Point Cloud",
+    "category": "Vector",
+    "translation": "精简点云"
+  },
+  {
+    "name": "Sort Along Curve",
+    "category": "Vector",
+    "translation": "沿曲线排序"
+  },
+  {
+    "name": "Sort Points",
+    "category": "Vector",
+    "translation": "点排序"
+  },
+  {
+    "name": "Text Tag",
+    "category": "Vector",
+    "translation": "文字标签"
+  },
+  {
+    "name": "Text Tag 3D",
+    "category": "Vector",
+    "translation": "三维文字标签"
+  },
+  {
+    "name": "To Polar",
+    "category": "Vector",
+    "translation": "转极坐标"
+  },
+  {
+    "name": "Addition",
+    "category": "Vector",
+    "translation": "向量加法"
+  },
+  {
+    "name": "Amplitude",
+    "category": "Vector",
+    "translation": "设定向量长度"
+  },
+  {
+    "name": "Angle",
+    "category": "Vector",
+    "translation": "夹角"
+  },
+  {
+    "name": "Cross Product",
+    "category": "Vector",
+    "translation": "向量积"
+  },
+  {
+    "name": "Deconstruct Vector",
+    "category": "Vector",
+    "translation": "分解向量"
+  },
+  {
+    "name": "Divide",
+    "category": "Vector",
+    "translation": "向量除法"
+  },
+  {
+    "name": "Dot Product",
+    "category": "Vector",
+    "translation": "点积"
+  },
+  {
+    "name": "Mass Addition",
+    "category": "Vector",
+    "translation": "批量相加"
+  },
+  {
+    "name": "Multiply",
+    "category": "Vector",
+    "translation": "向量乘法"
+  },
+  {
+    "name": "Reverse",
+    "category": "Vector",
+    "translation": "反向"
+  },
+  {
+    "name": "Rotate",
+    "category": "Vector",
+    "translation": "旋转向量"
+  },
+  {
+    "name": "Solar Incidence",
+    "category": "Vector",
+    "translation": "太阳入射向量"
+  },
+  {
+    "name": "Unit Vector",
+    "category": "Vector",
+    "translation": "单位向量"
+  },
+  {
+    "name": "Unit X",
+    "category": "Vector",
+    "translation": "X 单位向量"
+  },
+  {
+    "name": "Unit Y",
+    "category": "Vector",
+    "translation": "Y 单位向量"
+  },
+  {
+    "name": "Unit Z",
+    "category": "Vector",
+    "translation": "Z 单位向量"
+  },
+  {
+    "name": "Vector 2Pt",
+    "category": "Vector",
+    "translation": "两点向量"
+  },
+  {
+    "name": "Vector Length",
+    "category": "Vector",
+    "translation": "向量长度"
+  },
+  {
+    "name": "Vector XYZ",
+    "category": "Vector",
+    "translation": "XYZ 向量"
+  },
+  {
+    "name": "Example",
+    "category": "X",
+    "translation": "示例"
+  },
+  {
+    "name": "Scribble",
+    "category": "Params",
+    "translation": "手写标注"
+  },
+  {
+    "name": "Custom Preview",
+    "category": "Display",
+    "translation": "自定义预览"
+  },
+  {
+    "name": "Mesh Box",
+    "category": "Mesh",
+    "translation": "网格长方体"
+  },
+  {
+    "name": "Mesh Brep",
+    "category": "Mesh",
+    "translation": "Brep 网格化"
+  },
+  {
+    "name": "Populate 3D",
+    "category": "Vector",
+    "translation": "三维随机布点"
+  },
+  {
+    "name": "Box Array",
+    "category": "Transform",
+    "translation": "长方体阵列"
+  },
+  {
+    "name": "removeDuplicatePts",
+    "category": "Kangaroo2",
+    "translation": "移除重复点"
+  },
+  {
+    "name": "Refine",
+    "category": "Kangaroo2",
+    "translation": "网格细化"
+  },
+  {
+    "name": "interconnectPoints",
+    "category": "Kangaroo2",
+    "translation": "点两两连线"
+  },
+  {
+    "name": "Solver",
+    "category": "Kangaroo2",
+    "translation": "求解器"
+  },
+  {
+    "name": "Soft & Hard Solver",
+    "category": "Kangaroo2",
+    "translation": "软硬目标求解器"
+  },
+  {
+    "name": "BouncySolver",
+    "category": "Kangaroo2",
+    "translation": "动量求解器"
+  },
+  {
+    "name": "StepSolver",
+    "category": "Kangaroo2",
+    "translation": "单步求解器"
+  },
+  {
+    "name": "ZombieSolver",
+    "category": "Kangaroo2",
+    "translation": "静默求解器"
+  },
+  {
+    "name": "Bipartite",
+    "category": "Kangaroo2",
+    "translation": "二分着色"
+  },
+  {
+    "name": "ByParent",
+    "category": "Kangaroo2",
+    "translation": "按父面细化"
+  },
+  {
+    "name": "Checkerboard",
+    "category": "Kangaroo2",
+    "translation": "棋盘格着色"
+  },
+  {
+    "name": "Diagonalize",
+    "category": "Kangaroo2",
+    "translation": "对角化网格"
+  },
+  {
+    "name": "DotDisplay",
+    "category": "Kangaroo2",
+    "translation": "圆点显示"
+  },
+  {
+    "name": "removeDuplicateLines",
+    "category": "Kangaroo2",
+    "translation": "移除重复线"
+  },
+  {
+    "name": "FaceFaceOffset",
+    "category": "Kangaroo2",
+    "translation": "面面偏移"
+  },
+  {
+    "name": "FoldAngle",
+    "category": "Kangaroo2",
+    "translation": "折叠角"
+  },
+  {
+    "name": "HingePoints",
+    "category": "Kangaroo2",
+    "translation": "铰链点"
+  },
+  {
+    "name": "Combine&Clean",
+    "category": "Kangaroo2",
+    "translation": "合并并清理网格"
+  },
+  {
+    "name": "MeshCorners",
+    "category": "Kangaroo2",
+    "translation": "网格角点"
+  },
+  {
+    "name": "MeshDirection",
+    "category": "Kangaroo2",
+    "translation": "网格方向"
+  },
+  {
+    "name": "MeshMap",
+    "category": "Kangaroo2",
+    "translation": "网格映射"
+  },
+  {
+    "name": "MeshTurn",
+    "category": "Kangaroo2",
+    "translation": "旋转顶点顺序"
+  },
+  {
+    "name": "Möbius Transformation",
+    "category": "Kangaroo2",
+    "translation": "莫比乌斯变换"
+  },
+  {
+    "name": "MorphToMesh",
+    "category": "Transform",
+    "translation": "映射变形到网格"
+  },
+  {
+    "name": "MultiPipe",
+    "category": "Surface",
+    "translation": "多管成型"
+  },
+  {
+    "name": "NakedVertices",
+    "category": "Kangaroo2",
+    "translation": "裸露顶点"
+  },
+  {
+    "name": "PlanarityAnalysis",
+    "category": "Kangaroo2",
+    "translation": "平面度分析"
+  },
+  {
+    "name": "RefineStrips",
+    "category": "Kangaroo2",
+    "translation": "条带细分"
+  },
+  {
+    "name": "SplitAtCorners",
+    "category": "Kangaroo2",
+    "translation": "在拐角处分割"
+  },
+  {
+    "name": "Stripper",
+    "category": "Kangaroo2",
+    "translation": "网格分条"
+  },
+  {
+    "name": "SubD Fuse",
+    "category": "Surface",
+    "translation": "SubD 融合"
+  },
+  {
+    "name": "TangentCircles",
+    "category": "Kangaroo2",
+    "translation": "相切圆"
+  },
+  {
+    "name": "Unroller",
+    "category": "Kangaroo2",
+    "translation": "条带展开"
+  },
+  {
+    "name": "VertexNeighbours",
+    "category": "Kangaroo2",
+    "translation": "相邻顶点"
+  },
+  {
+    "name": "WarpWeft",
+    "category": "Kangaroo2",
+    "translation": "经纬分离"
+  },
+  {
+    "name": "SimpleRemesh",
+    "category": "Kangaroo2",
+    "translation": "简易重划网格"
+  },
+  {
+    "name": "Simple",
+    "category": "Kangaroo2",
+    "translation": "简单目标边长"
+  },
+  {
+    "name": "TriRemesh",
+    "category": "Mesh",
+    "translation": "三角重划网格"
+  },
+  {
+    "name": "AlignFaces",
+    "category": "Kangaroo2",
+    "translation": "面对齐"
+  },
+  {
+    "name": "Anchor",
+    "category": "Kangaroo2",
+    "translation": "锚点"
+  },
+  {
+    "name": "AnchorXYZ",
+    "category": "Kangaroo2",
+    "translation": "按轴锚定"
+  },
+  {
+    "name": "Angle",
+    "category": "Kangaroo2",
+    "translation": "角度"
+  },
+  {
+    "name": "AngleSnap",
+    "category": "Kangaroo2",
+    "translation": "角度吸附"
+  },
+  {
+    "name": "Beam",
+    "category": "Kangaroo2",
+    "translation": "梁"
+  },
+  {
+    "name": "Bomb",
+    "category": "Kangaroo2",
+    "translation": "爆炸"
+  },
+  {
+    "name": "ClampAngle",
+    "category": "Kangaroo2",
+    "translation": "限定角度"
+  },
+  {
+    "name": "ClampLength",
+    "category": "Kangaroo2",
+    "translation": "限定长度"
+  },
+  {
+    "name": "CoCircular",
+    "category": "Kangaroo2",
+    "translation": "共圆"
+  },
+  {
+    "name": "Coincident",
+    "category": "Kangaroo2",
+    "translation": "重合"
+  },
+  {
+    "name": "CoLinear",
+    "category": "Kangaroo2",
+    "translation": "共线"
+  },
+  {
+    "name": "Collide2d",
+    "category": "Kangaroo2",
+    "translation": "二维碰撞"
+  },
+  {
+    "name": "Collider",
+    "category": "Kangaroo2",
+    "translation": "碰撞体"
+  },
+  {
+    "name": "Concentric",
+    "category": "Kangaroo2",
+    "translation": "轴对齐（同心）"
+  },
+  {
+    "name": "Conicalize",
+    "category": "Kangaroo2",
+    "translation": "锥形化"
+  },
+  {
+    "name": "ConstantTension",
+    "category": "Kangaroo2",
+    "translation": "恒定张力"
+  },
+  {
+    "name": "CoPlanar",
+    "category": "Kangaroo2",
+    "translation": "共面"
+  },
+  {
+    "name": "CoSpherical",
+    "category": "Kangaroo2",
+    "translation": "共球"
+  },
+  {
+    "name": "CurvePointCollide",
+    "category": "Kangaroo2",
+    "translation": "曲线与点碰撞"
+  },
+  {
+    "name": "CurveCollide",
+    "category": "Kangaroo2",
+    "translation": "曲线碰撞"
+  },
+  {
+    "name": "CyclicQuad",
+    "category": "Kangaroo2",
+    "translation": "圆内接四边形"
+  },
+  {
+    "name": "Developablize",
+    "category": "Kangaroo2",
+    "translation": "可展化"
+  },
+  {
+    "name": "Direction",
+    "category": "Kangaroo2",
+    "translation": "方向对齐"
+  },
+  {
+    "name": "DynamicWeight1d",
+    "category": "Kangaroo2",
+    "translation": "线动态自重"
+  },
+  {
+    "name": "EdgeLengths",
+    "category": "Kangaroo2",
+    "translation": "网格边长"
+  },
+  {
+    "name": "EqualAngle",
+    "category": "Kangaroo2",
+    "translation": "等角"
+  },
+  {
+    "name": "EqualLength",
+    "category": "Kangaroo2",
+    "translation": "等长"
+  },
+  {
+    "name": "Floor",
+    "category": "Kangaroo2",
+    "translation": "地面"
+  },
+  {
+    "name": "FloorFriction",
+    "category": "Kangaroo2",
+    "translation": "摩擦地面"
+  },
+  {
+    "name": "G2",
+    "category": "Kangaroo2",
+    "translation": "G2 连续"
+  },
+  {
+    "name": "Show",
+    "category": "Kangaroo2",
+    "translation": "显示"
+  },
+  {
+    "name": "Grab",
+    "category": "Kangaroo2",
+    "translation": "抓取"
+  },
+  {
+    "name": "Isothermic",
+    "category": "Kangaroo2",
+    "translation": "等温网格"
+  },
+  {
+    "name": "LengthRatio",
+    "category": "Kangaroo2",
+    "translation": "长度比"
+  },
+  {
+    "name": "LiveSoap",
+    "category": "Kangaroo2",
+    "translation": "动态肥皂膜"
+  },
+  {
+    "name": "NoFoldThrough",
+    "category": "Kangaroo2",
+    "translation": "防止穿插折叠"
+  },
+  {
+    "name": "ImageCircles",
+    "category": "Kangaroo2",
+    "translation": "图像圆堆积"
+  },
+  {
+    "name": "LengthSnap",
+    "category": "Kangaroo2",
+    "translation": "长度吸附"
+  },
+  {
+    "name": "MagnetSnap",
+    "category": "Kangaroo2",
+    "translation": "磁吸点"
+  },
+  {
+    "name": "OnCurve",
+    "category": "Kangaroo2",
+    "translation": "点在曲线上"
+  },
+  {
+    "name": "OnMesh",
+    "category": "Kangaroo2",
+    "translation": "点在网格上"
+  },
+  {
+    "name": "OnPlane",
+    "category": "Kangaroo2",
+    "translation": "点在平面上"
+  },
+  {
+    "name": "Planarize",
+    "category": "Kangaroo2",
+    "translation": "平面化"
+  },
+  {
+    "name": "Hinge",
+    "category": "Kangaroo2",
+    "translation": "铰链"
+  },
+  {
+    "name": "PlasticAnchor",
+    "category": "Kangaroo2",
+    "translation": "塑性锚点"
+  },
+  {
+    "name": "PlasticHinge",
+    "category": "Kangaroo2",
+    "translation": "塑性铰链"
+  },
+  {
+    "name": "PlasticLength",
+    "category": "Kangaroo2",
+    "translation": "塑性长度"
+  },
+  {
+    "name": "PolygonArea",
+    "category": "Kangaroo2",
+    "translation": "多边形面积"
+  },
+  {
+    "name": "Pressure",
+    "category": "Kangaroo2",
+    "translation": "压力"
+  },
+  {
+    "name": "RigidBody",
+    "category": "Kangaroo2",
+    "translation": "刚体"
+  },
+  {
+    "name": "RigidPointSet",
+    "category": "Kangaroo2",
+    "translation": "刚性点集"
+  },
+  {
+    "name": "Rod",
+    "category": "Kangaroo2",
+    "translation": "弹性杆"
+  },
+  {
+    "name": "Smooth",
+    "category": "Kangaroo2",
+    "translation": "光顺"
+  },
+  {
+    "name": "SoapFilm",
+    "category": "Kangaroo2",
+    "translation": "肥皂膜"
+  },
+  {
+    "name": "SoftBodyCollide",
+    "category": "Kangaroo2",
+    "translation": "软体碰撞"
+  },
+  {
+    "name": "RigidBodyCollide",
+    "category": "Kangaroo2",
+    "translation": "刚体碰撞"
+  },
+  {
+    "name": "SolidPlaneCollide",
+    "category": "Kangaroo2",
+    "translation": "实体与平面碰撞"
+  },
+  {
+    "name": "SolidPointCollide",
+    "category": "Kangaroo2",
+    "translation": "实体与点碰撞"
+  },
+  {
+    "name": "SphereCollide",
+    "category": "Kangaroo2",
+    "translation": "球体碰撞"
+  },
+  {
+    "name": "Length(Line)",
+    "category": "Kangaroo2",
+    "translation": "长度（线）"
+  },
+  {
+    "name": "Length(Pts)",
+    "category": "Kangaroo2",
+    "translation": "长度（点）"
+  },
+  {
+    "name": "Support",
+    "category": "Kangaroo2",
+    "translation": "支座"
+  },
+  {
+    "name": "TangentialSmooth",
+    "category": "Kangaroo2",
+    "translation": "切向光顺"
+  },
+  {
+    "name": "TangentIncircles",
+    "category": "Kangaroo2",
+    "translation": "相切内切圆"
+  },
+  {
+    "name": "Transform",
+    "category": "Kangaroo2",
+    "translation": "变换约束"
+  },
+  {
+    "name": "Load",
+    "category": "Kangaroo2",
+    "translation": "荷载"
+  },
+  {
+    "name": "VertexLoads",
+    "category": "Kangaroo2",
+    "translation": "顶点荷载"
+  },
+  {
+    "name": "Volume",
+    "category": "Kangaroo2",
+    "translation": "体积"
+  },
+  {
+    "name": "Wind",
+    "category": "Kangaroo2",
+    "translation": "风荷载"
+  },
+  {
+    "name": "Fitness Landscape",
+    "category": "Params",
+    "translation": "适应度地形"
+  },
+  {
+    "name": "Gene Pool",
+    "category": "Params",
+    "translation": "基因池"
+  },
+  {
+    "name": "Galapagos",
+    "category": "Params",
+    "translation": "遗传算法求解器"
+  },
+  {
+    "name": "Number Set",
+    "category": "Params",
+    "translation": "数值集"
+  },
+  {
+    "name": "GhPython Script",
+    "category": "Maths",
+    "translation": "GhPython 脚本"
+  },
+  {
+    "name": "GhPython Script (Legacy)",
+    "category": "Maths",
+    "translation": "GhPython 脚本（旧版）"
+  },
+  {
+    "name": "Marshalling signal parameter",
+    "category": "Params",
+    "translation": "封送信号参数"
   }
 ]
